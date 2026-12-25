@@ -1,0 +1,27 @@
+name: render
+on:
+  workflow_dispatch:
+    inputs:
+      note:
+        description: Catatan render
+        required: false
+        default: test
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cek alat render
+        run: |
+          ffmpeg -version | head -1
+          node --version
+          python3 --version
+      - name: Render tes
+        run: |
+          ffmpeg -y -f lavfi -i color=c=0x1a1a2e:s=1080x1920:r=30:d=3 -c:v libx264 -pix_fmt yuv420p -movflags +faststart test-render.mp4
+          ls -lh test-render.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: test-render
+          path: test-render.mp4
