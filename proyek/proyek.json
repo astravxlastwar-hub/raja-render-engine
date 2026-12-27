@@ -18,10 +18,9 @@
    "kalimat": [
     0
    ],
-   "cerita": "Pagi mendung habis hujan di gang RT. Kecoa bermunculan dari saluran dan pintu rumah, warga kaget.",
+   "cerita": "Pagi mendung habis hujan semalam, hujan sudah reda, tanah basah dan genangan sisa di gang RT. Kecoa bermunculan dari saluran dan pintu rumah, warga kaget.",
    "dunia": "kampung",
    "cahaya": "mendung",
-   "cuaca": "gerimis",
    "figuran": 3,
    "ubah": {
     "buang": [
@@ -326,7 +325,6 @@
    "cerita": "Pak RT lari terbirit-birit, kecoa terbang mengejar tepat di belakang kepalanya.",
    "dunia": "kampung",
    "cahaya": "mendung",
-   "cuaca": "gerimis",
    "ubah": {
     "tambah": [
      [
@@ -3580,10 +3578,9 @@
    "kalimat": [
     20
    ],
-   "cerita": "Musim hujan datang lagi. Kecoa mendekati pintu rumah, teknisi Rentokil menghadangnya.",
+   "cerita": "Musim hujan, pagi mendung tanpa hujan turun. Kecoa mendekati pintu rumah, teknisi Rentokil menghadangnya.",
    "dunia": "perumahan",
    "cahaya": "mendung",
-   "cuaca": "hujan",
    "ubah": {
     "buang": [
      "mobil1",
@@ -3725,8 +3722,8 @@
    "sfx": [
     [
      "@hujan",
-     "tuang_air",
-     0.45
+     "pop",
+     0.4
     ]
    ]
   },
