@@ -1,0 +1,4 @@
+node_modules/
+.kerja/
+*.mp4
+!hasil/preview-senyap.mp4

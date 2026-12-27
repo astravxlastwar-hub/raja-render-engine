@@ -1,0 +1,61 @@
+// Preset material. Satu material dunia dipakai bersama semua aset (1 program shader, 1 larik tekstur).
+// tex = nama tekstur, m = meter per ulangan, c = warna bawaan, c2 = warna topeng, nrm = kuat relief, spec/gloss = kilap, metal = pantulan langit.
+export const MAT = {
+  polos: { tex: 'polos', m: 1, c: '#ffffff', nrm: 0, spec: .05, gloss: 12 },
+  tembok: { tex: 'cat', m: 2.4, c: '#f4deb0', nrm: .35, spec: .03, gloss: 8 },
+  kayu: { tex: 'kayu', m: .9, c: '#b98250', nrm: .5, spec: .12, gloss: 18 },
+  papan: { tex: 'papan', m: .9, c: '#a87248', nrm: .7, spec: .09, gloss: 14 },
+  bata: { tex: 'bata', m: 1.0, c: '#b8603f', c2: '#d8cbb8', nrm: .8, spec: .03, gloss: 8 },
+  beton: { tex: 'beton', m: 1.8, c: '#b9b4aa', nrm: .5, spec: .04, gloss: 10 },
+  keramik: { tex: 'keramik', m: 1.2, c: '#f3f0ea', c2: '#b9b2a6', nrm: .5, spec: .5, gloss: 60 },
+  tegel: { tex: 'tegel', m: .8, c: '#f2e6cc', c2: '#8a4a3a', nrm: .4, spec: .3, gloss: 40 },
+  genteng: { tex: 'cat', m: .8, c: '#c96a40', nrm: .5, spec: .06, gloss: 12 },
+  seng: { tex: 'seng', m: 1.0, c: '#aeb8bd', c2: '#9a6a4a', nrm: 1.0, spec: .3, gloss: 24, metal: .25 },
+  rumbia: { tex: 'rumbia', m: 1.4, c: '#8f7550', nrm: 1.0, spec: .02, gloss: 6 },
+  gedek: { tex: 'gedek', m: .7, c: '#d9b679', c2: '#c79c5c', nrm: .9, spec: .07, gloss: 14 },
+  bambu: { tex: 'bambu', m: .5, c: '#cdb56a', c2: '#8f7a3e', nrm: .9, spec: .16, gloss: 24 },
+  logam: { tex: 'logam', m: .6, c: '#c9d2d8', nrm: .3, spec: .7, gloss: 50, metal: .55 },
+  besi: { tex: 'catbesi', m: .8, c: '#3a4a52', nrm: .3, spec: .35, gloss: 34, metal: .08 },
+  catmobil: { tex: 'polos', m: 1, c: '#d83a34', nrm: 0, spec: .9, gloss: 90, metal: .22 },
+  aspal: { tex: 'aspal', m: 1.3, c: '#5e6066', c2: '#8a8c90', nrm: .6, spec: .05, gloss: 10 },
+  paving: { tex: 'paving', m: 1.6, c: '#c8bba6', nrm: .7, spec: .04, gloss: 10 },
+  conblock: { tex: 'conblock', m: 1.2, c: '#b7a898', nrm: .7, spec: .04, gloss: 10 },
+  cobble: { tex: 'cobble', m: 1.9, c: '#cabfa9', nrm: .9, spec: .07, gloss: 14 },
+  tanah: { tex: 'tanah', m: 2.0, c: '#c9a274', nrm: .7, spec: .02, gloss: 6 },
+  rumput: { tex: 'rumput', m: 2.2, c: '#82b04c', c2: '#a7c661', nrm: .5, spec: .02, gloss: 6 },
+  pasir: { tex: 'pasir', m: 2.4, c: '#efd9a6', nrm: .5, spec: .04, gloss: 10 },
+  batu: { tex: 'batu', m: 1.4, c: '#a39c92', nrm: .9, spec: .05, gloss: 10 },
+  kulitpohon: { tex: 'kulitpohon', m: .8, c: '#8f6545', nrm: 1.0, spec: .02, gloss: 6 },
+  daun: { tex: 'daun', m: 1.1, c: '#5f9a3f', nrm: .8, spec: .09, gloss: 16 },
+  kain: { tex: 'kain', m: .5, c: '#e8e2d6', nrm: .35, spec: .02, gloss: 6 },
+  karpet: { tex: 'karpet', m: .8, c: '#b5533f', nrm: .5, spec: .01, gloss: 4 },
+  plastik: { tex: 'polos', m: 1, c: '#e0483a', nrm: 0, spec: .4, gloss: 36 },
+  karet: { tex: 'catbesi', m: .5, c: '#2b2a30', nrm: .4, spec: .1, gloss: 12 },
+  kaca: { tex: 'kaca', m: 1.6, c: '#5b7f8c', nrm: 0, spec: .8, gloss: 90, metal: .35 },
+  marmer: { tex: 'marmer', m: 1.6, c: '#f1ece4', nrm: .2, spec: .6, gloss: 70 },
+  parket: { tex: 'parket', m: 1.6, c: '#c08a55', nrm: .4, spec: .25, gloss: 30 },
+  kertas: { tex: 'polos', m: .5, c: '#fbf6ea', nrm: .1, spec: .02, gloss: 6 },
+  kulit: { tex: 'kulit', m: .5, c: '#8a4f34', nrm: .6, spec: .25, gloss: 26 },
+  batik: { tex: 'batik', m: .5, c: '#6b3a26', c2: '#e8c98a', nrm: 0, spec: .03, gloss: 6 },
+  kardus: { tex: 'kardus', m: .6, c: '#c99f6a', nrm: .4, spec: .02, gloss: 6 },
+  makanan: { tex: 'cat', m: .3, c: '#d9a441', nrm: .5, spec: .3, gloss: 28 },
+  // ---- material dunia cerita (fantasi, horor, sejarah, masa depan)
+  balok: { tex: 'balok', m: 1.8, c: '#a89f8f', c2: '#7f8a62', nrm: 1.0, spec: .05, gloss: 10 },
+  andesit: { tex: 'andesit', m: 1.5, c: '#7b7872', c2: '#9aa184', nrm: 1.0, spec: .05, gloss: 10 },
+  kayutua: { tex: 'kayutua', m: 1.1, c: '#6f5a4a', c2: '#8d8a7c', nrm: 1.0, spec: .03, gloss: 8 },
+  pasirbatu: { tex: 'pasirbatu', m: 2.0, c: '#d8b682', nrm: .8, spec: .03, gloss: 8 },
+  sirap: { tex: 'sirap', m: 1.5, c: '#6d5140', c2: '#6f8052', nrm: 1.0, spec: .04, gloss: 8 },
+  salju: { tex: 'salju', m: 2.2, c: '#f3f7fc', nrm: .5, spec: .2, gloss: 24 },
+  lumut: { tex: 'lumut', m: 1.0, c: '#6d8f3f', nrm: .9, spec: .02, gloss: 6 },
+  lava: { tex: 'lava', m: 1.6, c: '#3a2622', c2: '#ff7a1e', nrm: 1.0, spec: .1, gloss: 14 },
+  ukir: { tex: 'ukir', m: .8, c: '#8a5a34', c2: '#d9a94a', nrm: 1.0, spec: .2, gloss: 24 },
+  emas: { tex: 'catbesi', m: .5, c: '#e8b23a', nrm: .25, spec: 1.0, gloss: 46, metal: .6 },
+  tulang: { tex: 'cat', m: .4, c: '#e9dfc6', nrm: .5, spec: .12, gloss: 16 },
+  kristal: { tex: 'kaca', m: 1.1, c: '#7fd8ff', nrm: 0, spec: 1.0, gloss: 90, metal: .3 },
+  kainkibar: { tex: 'kain', m: .5, c: '#e8e2d6', nrm: .35, spec: .02, gloss: 6 }, // kain yang berkibar sendiri; em = berat kibaran (0 di tali/tiang .. 1 di ujung bebas; negatif = kibaran ke arah x)
+  nyala: { tex: 'polos', m: 1, c: '#ffb03e', nrm: 0, spec: 0, gloss: 8 }, // lidah api kecil (lilin, obor): menari dan menyala sendiri, tanpa em
+  busa: { tex: 'salju', m: 2.2, c: '#ffffff', nrm: .5, spec: .2, gloss: 24 }, // buih air terjun/air mancur: bergolak sendiri
+  jendela: { tex: 'polos', m: 1, c: '#ffffff', nrm: 0, spec: .1, gloss: 40 }, // kaca jendela kendaraan: pemandangan di luar berjalan. em = jenis (1 kereta, 2 bus, 3 pesawat) + laju/100
+  airjatuh: { tex: 'cat', m: 1.0, c: '#7fd0e6', nrm: .2, spec: .5, gloss: 40 }, // air mengalir ke bawah (bergerak sendiri)
+};
+export const MATS = Object.keys(MAT), MI = Object.fromEntries(MATS.map((k, i) => [k, i]));

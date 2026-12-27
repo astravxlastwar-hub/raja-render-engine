@@ -1,0 +1,256 @@
+{
+ "versi": 1,
+ "dibuat": "2026-12-27T13:32:46.586Z",
+ "sidik_naskah": "6d2e9c2353a201",
+ "topik": "promosi rentokil.id hama kecoa musim hujan di RT",
+ "kalimat": 23,
+ "kata": 183,
+ "butuh": [
+  {
+   "id": "pop_b",
+   "nama": "Pop",
+   "kategori": "dramatis",
+   "latar": false,
+   "pakai": "pop",
+   "prompt": null,
+   "durasi": 1,
+   "keras": 0.4,
+   "titik": [
+    {
+     "kata": 5,
+     "x": "muncul",
+     "t": 1.62
+    }
+   ],
+   "alasan": "Pagi ini di RT-ku, kecoa muncul di mana-mana."
+  },
+  {
+   "id": "kepak_sayap",
+   "nama": "Kepakan sayap",
+   "kategori": "gerak",
+   "latar": false,
+   "pakai": null,
+   "prompt": "Wings flapping away, small, moving into distance, no music, no voice",
+   "durasi": 1.5,
+   "keras": 0.45,
+   "titik": [
+    {
+     "kata": 13,
+     "x": "terbang",
+     "t": 4.46
+    },
+    {
+     "kata": 144,
+     "x": "terbang",
+     "t": 56.36
+    }
+   ],
+   "alasan": "Pak RT lari, ada kecoa terbang."
+  },
+  {
+   "id": "lari_b",
+   "nama": "Lari kencang",
+   "kategori": "gerak",
+   "latar": false,
+   "pakai": null,
+   "prompt": "Cartoon quick running feet, short, no music, no voice",
+   "durasi": 1.5,
+   "keras": 0.45,
+   "titik": [
+    {
+     "kata": 10,
+     "x": "lari",
+     "t": 3.36
+    },
+    {
+     "kata": 27,
+     "x": "lari",
+     "t": 10.45
+    },
+    {
+     "kata": 43,
+     "x": "kabur",
+     "t": 15.9
+    }
+   ],
+   "alasan": "Pak RT lari, ada kecoa terbang."
+  },
+  {
+   "id": "teriak",
+   "nama": "Teriakan",
+   "kategori": "manusia",
+   "latar": false,
+   "pakai": null,
+   "prompt": "Distant cartoon scream, comedic, no words, no music",
+   "durasi": 1.5,
+   "keras": 0.4,
+   "titik": [
+    {
+     "kata": 26,
+     "x": "teriakteriak",
+     "t": 9.62
+    }
+   ],
+   "alasan": "Tetangga keluar rumah teriak-teriak, lari kayak dikejar monster."
+  },
+  {
+   "id": "kunci",
+   "nama": "Kunci diputar",
+   "kategori": "benda",
+   "latar": false,
+   "pakai": null,
+   "prompt": "Keys jingling and lock turning, no music, no voice",
+   "durasi": 1.5,
+   "keras": 0.5,
+   "titik": [
+    {
+     "kata": 39,
+     "x": "pintu",
+     "t": 14.46
+    }
+   ],
+   "alasan": "Ada yang naik kursi, ada yang buru-buru kunci pintu, kucing pun ikut kabur."
+  },
+  {
+   "id": "kucing_meong",
+   "nama": "Kucing mengeong",
+   "kategori": "hewan",
+   "latar": false,
+   "pakai": null,
+   "prompt": "Single short cat meow, close and clean, no music, no voice",
+   "durasi": 1.5,
+   "keras": 0.5,
+   "titik": [
+    {
+     "kata": 40,
+     "x": "kucing",
+     "t": 15.2
+    }
+   ],
+   "alasan": "Ada yang naik kursi, ada yang buru-buru kunci pintu, kucing pun ikut kabur."
+  },
+  {
+   "id": "sapu_b",
+   "nama": "Menyapu",
+   "kategori": "benda",
+   "latar": false,
+   "pakai": "sapu",
+   "prompt": null,
+   "durasi": 2,
+   "keras": 0.4,
+   "titik": [
+    {
+     "kata": 65,
+     "x": "menyapu",
+     "t": 25.72
+    }
+   ],
+   "alasan": "Tapi yang tenang cuma ibuku, tetap menyapu teras."
+  },
+  {
+   "id": "hujan_l",
+   "nama": "Hujan",
+   "kategori": "latar",
+   "latar": true,
+   "pakai": null,
+   "prompt": "Steady rain on roof and ground, seamless, no music, no voice",
+   "durasi": 10,
+   "keras": 0.4,
+   "titik": [
+    {
+     "kata": 84,
+     "x": "hujan",
+     "t": 33.56
+    },
+    {
+     "kata": 173,
+     "x": "hujan",
+     "t": 68.66
+    }
+   ],
+   "alasan": "Semalam hujan deras, saluran air naik, tempat sembunyi kecoa kebanjiran."
+  },
+  {
+   "id": "kunyah_b",
+   "nama": "Mengunyah",
+   "kategori": "makan",
+   "latar": false,
+   "pakai": "kunyah",
+   "prompt": "Mouth chewing crunchy food, close, no music, no voice",
+   "durasi": 1.5,
+   "keras": 0.45,
+   "titik": [
+    {
+     "kata": 136,
+     "x": "makan",
+     "t": 53.7
+    }
+   ],
+   "alasan": "Dan kaki mereka baru saja lewat saluran kotor, lalu jalan di meja dan alat makan kita."
+  }
+ ],
+ "sepi": [
+  {
+   "n": 3,
+   "teks": "Bu RT ayun sapu, kecoanya malah hinggap di kepalanya."
+  },
+  {
+   "n": 6,
+   "teks": "Bapak-bapak semprot sana-sini, yang kena malah sandal tetangga."
+  },
+  {
+   "n": 9,
+   "teks": "Aku tanya, Bu, kok nggak panik?"
+  },
+  {
+   "n": 10,
+   "teks": "Ibu jawab, mereka bukan datang buat main."
+  },
+  {
+   "n": 11,
+   "teks": "Mereka lagi ngungsi."
+  },
+  {
+   "n": 14,
+   "teks": "Masalahnya, yang kelihatan cuma sebagian."
+  },
+  {
+   "n": 15,
+   "teks": "Di celah gelap bisa ada kapsul telur berisi belasan sampai puluhan anak."
+  },
+  {
+   "n": 18,
+   "teks": "Ibu tutup celahnya, keringkan dapur, lalu panggil teknisi Rentokil."
+  },
+  {
+   "n": 19,
+   "teks": "Akhirnya warga tenang lagi."
+  },
+  {
+   "n": 20,
+   "teks": "Pak RT duduk lemas, Bu RT masih pegang sapu, Sari kecewa teman mainnya hilang."
+  },
+  {
+   "n": 22,
+   "teks": "Lindungi rumahmu."
+  },
+  {
+   "n": 23,
+   "teks": "Rentokil.id."
+  }
+ ],
+ "lewat": [],
+ "flow": null,
+ "sisa": null,
+ "tampil": null,
+ "izin": null,
+ "pasang": true,
+ "riwayat": [
+  {
+   "apa": "rencana",
+   "kapan": "2026-12-27T13:32:46.601Z",
+   "butuh": 9,
+   "baru": 6
+  }
+ ]
+}

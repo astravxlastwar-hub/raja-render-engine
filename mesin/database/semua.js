@@ -1,0 +1,24 @@
+// Muat semua kelompok database. File baru: tambahkan satu baris di sini.
+import './objects/kampung.js';
+import './objects/kota.js';
+import './objects/interior.js';
+import './objects/alam.js';
+import './objects/kendaraan.js';
+import './objects/kecil.js';
+import './objects/fantasi.js';
+import './objects/horor.js'; import './objects/hewan.js'; import './objects/fasilitas.js'; import './objects/kerja.js';
+import './objects/nusantara.js';
+import './objects/antariksa.js';
+import './objects/kuno.js';
+import './objects/eropa.js';
+import './objects/kolonial.js';
+import './objects/angker.js';
+import './objects/bedah.js'; import './objects/gerak_bantu.js'; import './objects/hiburan.js'; import './objects/berjalan.js'; import './objects/mesin.js'; import './objects/alat_berat.js'; import './objects/tempat_harian.js'; import './character_animations/klip_lanjut.js';
+import './objects/wahana.js'; import './objects/budaya.js'; import './objects/pelengkap.js'; import './objects/bergerak.js'; import './objects/ramai.js';
+import './complete_scenes/indonesia.js';
+import './complete_scenes/kota.js';
+import './complete_scenes/interior.js';
+import './complete_scenes/alam.js';
+import './complete_scenes/cerita.js'; import './complete_scenes/umum.js'; import './complete_scenes/hiburan.js'; import './complete_scenes/jalan.js'; import './complete_scenes/lengkap.js';
+import t_warung_kuah_js from './tambahan/warung_kuah.js'; import { alat as a_t_warung_kuah_js } from '../engines/asset_manager/alat.js'; t_warung_kuah_js(a_t_warung_kuah_js);
+import t_kota_angka_js from './tambahan/kota_angka.js'; import { alat as a_t_kota_angka_js } from '../engines/asset_manager/alat.js'; t_kota_angka_js(a_t_kota_angka_js);

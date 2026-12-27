@@ -1,0 +1,7 @@
+{
+  "name": "stickman-dunia-3d",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": { "three": "0.170.0", "three-mesh-bvh": "0.10.1", "esbuild": "0.28.2", "playwright-core": "1.63.0" }
+}
