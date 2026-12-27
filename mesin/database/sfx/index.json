@@ -1,0 +1,802 @@
+{
+ "versi": 1,
+ "sfx": [
+  {
+   "id": "kursi_geser",
+   "nama": "Kursi digeser",
+   "kategori": "dalam ruangan",
+   "tag": [
+    "kursi",
+    "geser",
+    "duduk",
+    "chair",
+    "furniture"
+   ],
+   "sumber": "sintesis prosedural (bawaan paket)",
+   "file": "database/sfx/kursi_geser.mp3",
+   "durasi": 1.2,
+   "format": "mp3 44.1 kHz stereo",
+   "loop": false,
+   "sidik": "801850b89f3d",
+   "dibuat": "2026-12-26",
+   "dipakai": 0
+  },
+  {
+   "id": "pagar_buka",
+   "nama": "Pagar besi dibuka",
+   "kategori": "dalam ruangan",
+   "tag": [
+    "pagar",
+    "gerbang",
+    "buka",
+    "gate"
+   ],
+   "sumber": "sintesis prosedural (bawaan paket)",
+   "file": "database/sfx/pagar_buka.mp3",
+   "durasi": 0.95,
+   "format": "mp3 44.1 kHz stereo",
+   "loop": false,
+   "sidik": "6c2650a7aad6",
+   "dibuat": "2026-12-26",
+   "dipakai": 0
+  },
+  {
+   "id": "pintu_buka",
+   "nama": "Pintu dibuka",
+   "kategori": "dalam ruangan",
+   "tag": [
+    "pintu",
+    "buka",
+    "door",
+    "open"
+   ],
+   "sumber": "sintesis prosedural (bawaan paket)",
+   "file": "database/sfx/pintu_buka.mp3",
+   "durasi": 1.45,
+   "format": "mp3 44.1 kHz stereo",
+   "loop": false,
+   "sidik": "8976778471f5",
+   "dibuat": "2026-12-26",
+   "dipakai": 0
+  },
+  {
+   "id": "pintu_tutup",
+   "nama": "Pintu ditutup",
+   "kategori": "dalam ruangan",
+   "tag": [
+    "pintu",
+    "tutup",
+    "door",
+    "close"
+   ],
+   "sumber": "sintesis prosedural (bawaan paket)",
+   "file": "database/sfx/pintu_tutup.mp3",
+   "durasi": 0.75,
+   "format": "mp3 44.1 kHz stereo",
+   "loop": false,
+   "sidik": "bc75d614b29f",
+   "dibuat": "2026-12-26",
+   "dipakai": 0
+  },
+  {
+   "id": "ambil_benda",
+   "nama": "Mengambil benda",
+   "kategori": "interaksi",
+   "tag": [
+    "ambil",
+    "angkat",
+    "pegang",
+    "pickup"
+   ],
+   "sumber": "sintesis prosedural (bawaan paket)",
+   "file": "database/sfx/ambil_benda.mp3",
+   "durasi": 0.32,
+   "format": "mp3 44.1 kHz stereo",
+   "loop": false,
+   "sidik": "976574ee9fbf",
+   "dibuat": "2026-12-26",
+   "dipakai": 0
+  },
+  {
+   "id": "benda_jatuh",
+   "nama": "Benda jatuh",
+   "kategori": "interaksi",
+   "tag": [
+    "jatuh",
+    "benda",
+    "drop"
+   ],
+   "sumber": "sintesis prosedural (bawaan paket)",
+   "file": "database/sfx/benda_jatuh.mp3",
+   "durasi": 0.87,
+   "format": "mp3 44.1 kHz stereo",
+   "loop": false,
+   "sidik": "c4051cba68c7",
+   "dibuat": "2026-12-26",
+   "dipakai": 0
+  },
+  {
+   "id": "kaca_pecah",
+   "nama": "Kaca pecah",
+   "kategori": "interaksi",
+   "tag": [
+    "kaca",
+    "pecah",
+    "gelas",
+    "glass",
+    "break"
+   ],
+   "sumber": "sintesis prosedural (bawaan paket)",
+   "file": "database/sfx/kaca_pecah.mp3",
+   "durasi": 1.05,
+   "format": "mp3 44.1 kHz stereo",
+   "loop": false,
+   "sidik": "6ff821a86ade",
+   "dibuat": "2026-12-26",
+   "dipakai": 0
+  },
+  {
+   "id": "ketik",
+   "nama": "Mengetik",
+   "kategori": "interaksi",
+   "tag": [
+    "ketik",
+    "keyboard",
+    "laptop",
+    "komputer",
+    "typing"
+   ],
+   "sumber": "sintesis prosedural (bawaan paket)",
+   "file": "database/sfx/ketik.mp3",
+   "durasi": 1.9,
+   "format": "mp3 44.1 kHz stereo",
+   "loop": false,
+   "sidik": "3c07f56e7b69",
+   "dibuat": "2026-12-26",
+   "dipakai": 0
+  },
+  {
+   "id": "notif_hp",
+   "nama": "Notifikasi HP",
+   "kategori": "interaksi",
+   "tag": [
+    "hp",
+    "notifikasi",
+    "pesan",
+    "phone",
+    "chat"
+   ],
+   "sumber": "sintesis prosedural (bawaan paket)",
+   "file": "database/sfx/notif_hp.mp3",
+   "durasi": 1.1,
+   "format": "mp3 44.1 kHz stereo",
+   "loop": false,
+   "sidik": "43778e741dbe",
+   "dibuat": "2026-12-26",
+   "dipakai": 0
+  },
+  {
+   "id": "sapu",
+   "nama": "Menyapu",
+   "kategori": "interaksi",
+   "tag": [
+    "sapu",
+    "menyapu",
+    "broom",
+    "sweep"
+   ],
+   "sumber": "sintesis prosedural (bawaan paket)",
+   "file": "database/sfx/sapu.mp3",
+   "durasi": 1.6,
+   "format": "mp3 44.1 kHz stereo",
+   "loop": false,
+   "sidik": "eb78e64b997f",
+   "dibuat": "2026-12-26",
+   "dipakai": 0
+  },
+  {
+   "id": "taruh_gelas",
+   "nama": "Menaruh gelas",
+   "kategori": "interaksi",
+   "tag": [
+    "taruh",
+    "gelas",
+    "cangkir",
+    "meja",
+    "cup"
+   ],
+   "sumber": "sintesis prosedural (bawaan paket)",
+   "file": "database/sfx/taruh_gelas.mp3",
+   "durasi": 0.34,
+   "format": "mp3 44.1 kHz stereo",
+   "loop": false,
+   "sidik": "b2cd13830c1a",
+   "dibuat": "2026-12-26",
+   "dipakai": 0
+  },
+  {
+   "id": "tuang_air",
+   "nama": "Menuang air",
+   "kategori": "interaksi",
+   "tag": [
+    "tuang",
+    "air",
+    "minum",
+    "pour"
+   ],
+   "sumber": "sintesis prosedural (bawaan paket)",
+   "file": "database/sfx/tuang_air.mp3",
+   "durasi": 2.2,
+   "format": "mp3 44.1 kHz stereo",
+   "loop": false,
+   "sidik": "b62cbca7f6e7",
+   "dibuat": "2026-12-26",
+   "dipakai": 0
+  },
+  {
+   "id": "kunyah",
+   "nama": "Mengunyah",
+   "kategori": "karakter",
+   "tag": [
+    "makan",
+    "kunyah",
+    "eat",
+    "chew"
+   ],
+   "sumber": "sintesis prosedural (bawaan paket)",
+   "file": "database/sfx/kunyah.mp3",
+   "durasi": 1.35,
+   "format": "mp3 44.1 kHz stereo",
+   "loop": false,
+   "sidik": "b5a839660d42",
+   "dibuat": "2026-12-26",
+   "dipakai": 0
+  },
+  {
+   "id": "langkah_kayu_1",
+   "nama": "Langkah di lantai kayu 1",
+   "kategori": "karakter",
+   "tag": [
+    "langkah",
+    "kayu",
+    "parket",
+    "rumah",
+    "footsteps"
+   ],
+   "sumber": "sintesis prosedural (bawaan paket)",
+   "kelompok": "langkah_kayu",
+   "file": "database/sfx/langkah_kayu_1.mp3",
+   "durasi": 0.28,
+   "format": "mp3 44.1 kHz stereo",
+   "loop": false,
+   "sidik": "3588ad074f9d",
+   "dibuat": "2026-12-26",
+   "dipakai": 0
+  },
+  {
+   "id": "langkah_kayu_2",
+   "nama": "Langkah di lantai kayu 2",
+   "kategori": "karakter",
+   "tag": [
+    "langkah",
+    "kayu",
+    "parket",
+    "rumah",
+    "footsteps"
+   ],
+   "sumber": "sintesis prosedural (bawaan paket)",
+   "kelompok": "langkah_kayu",
+   "file": "database/sfx/langkah_kayu_2.mp3",
+   "durasi": 0.28,
+   "format": "mp3 44.1 kHz stereo",
+   "loop": false,
+   "sidik": "1450e596f115",
+   "dibuat": "2026-12-26",
+   "dipakai": 0
+  },
+  {
+   "id": "langkah_kayu_3",
+   "nama": "Langkah di lantai kayu 3",
+   "kategori": "karakter",
+   "tag": [
+    "langkah",
+    "kayu",
+    "parket",
+    "rumah",
+    "footsteps"
+   ],
+   "sumber": "sintesis prosedural (bawaan paket)",
+   "kelompok": "langkah_kayu",
+   "file": "database/sfx/langkah_kayu_3.mp3",
+   "durasi": 0.28,
+   "format": "mp3 44.1 kHz stereo",
+   "loop": false,
+   "sidik": "048709a38af5",
+   "dibuat": "2026-12-26",
+   "dipakai": 0
+  },
+  {
+   "id": "langkah_kayu_4",
+   "nama": "Langkah di lantai kayu 4",
+   "kategori": "karakter",
+   "tag": [
+    "langkah",
+    "kayu",
+    "parket",
+    "rumah",
+    "footsteps"
+   ],
+   "sumber": "sintesis prosedural (bawaan paket)",
+   "kelompok": "langkah_kayu",
+   "file": "database/sfx/langkah_kayu_4.mp3",
+   "durasi": 0.28,
+   "format": "mp3 44.1 kHz stereo",
+   "loop": false,
+   "sidik": "daecf121a85d",
+   "dibuat": "2026-12-26",
+   "dipakai": 0
+  },
+  {
+   "id": "langkah_keras_1",
+   "nama": "Langkah di jalan keras 1",
+   "kategori": "karakter",
+   "tag": [
+    "langkah",
+    "jalan",
+    "aspal",
+    "beton",
+    "trotoar",
+    "footsteps",
+    "keramik"
+   ],
+   "sumber": "sintesis prosedural (bawaan paket)",
+   "kelompok": "langkah_keras",
+   "file": "database/sfx/langkah_keras_1.mp3",
+   "durasi": 0.31,
+   "format": "mp3 44.1 kHz stereo",
+   "loop": false,
+   "sidik": "6e8edb2f8737",
+   "dibuat": "2026-12-26",
+   "dipakai": 0
+  },
+  {
+   "id": "langkah_keras_2",
+   "nama": "Langkah di jalan keras 2",
+   "kategori": "karakter",
+   "tag": [
+    "langkah",
+    "jalan",
+    "aspal",
+    "beton",
+    "trotoar",
+    "footsteps",
+    "keramik"
+   ],
+   "sumber": "sintesis prosedural (bawaan paket)",
+   "kelompok": "langkah_keras",
+   "file": "database/sfx/langkah_keras_2.mp3",
+   "durasi": 0.31,
+   "format": "mp3 44.1 kHz stereo",
+   "loop": false,
+   "sidik": "58e478105ed5",
+   "dibuat": "2026-12-26",
+   "dipakai": 0
+  },
+  {
+   "id": "langkah_keras_3",
+   "nama": "Langkah di jalan keras 3",
+   "kategori": "karakter",
+   "tag": [
+    "langkah",
+    "jalan",
+    "aspal",
+    "beton",
+    "trotoar",
+    "footsteps",
+    "keramik"
+   ],
+   "sumber": "sintesis prosedural (bawaan paket)",
+   "kelompok": "langkah_keras",
+   "file": "database/sfx/langkah_keras_3.mp3",
+   "durasi": 0.31,
+   "format": "mp3 44.1 kHz stereo",
+   "loop": false,
+   "sidik": "254c25b5185c",
+   "dibuat": "2026-12-26",
+   "dipakai": 0
+  },
+  {
+   "id": "langkah_keras_4",
+   "nama": "Langkah di jalan keras 4",
+   "kategori": "karakter",
+   "tag": [
+    "langkah",
+    "jalan",
+    "aspal",
+    "beton",
+    "trotoar",
+    "footsteps",
+    "keramik"
+   ],
+   "sumber": "sintesis prosedural (bawaan paket)",
+   "kelompok": "langkah_keras",
+   "file": "database/sfx/langkah_keras_4.mp3",
+   "durasi": 0.31,
+   "format": "mp3 44.1 kHz stereo",
+   "loop": false,
+   "sidik": "fd37cff62b6c",
+   "dibuat": "2026-12-26",
+   "dipakai": 0
+  },
+  {
+   "id": "langkah_rumput_1",
+   "nama": "Langkah di rumput 1",
+   "kategori": "karakter",
+   "tag": [
+    "langkah",
+    "rumput",
+    "taman",
+    "footsteps"
+   ],
+   "sumber": "sintesis prosedural (bawaan paket)",
+   "kelompok": "langkah_rumput",
+   "file": "database/sfx/langkah_rumput_1.mp3",
+   "durasi": 0.33,
+   "format": "mp3 44.1 kHz stereo",
+   "loop": false,
+   "sidik": "af8de84bdf46",
+   "dibuat": "2026-12-26",
+   "dipakai": 0
+  },
+  {
+   "id": "langkah_rumput_2",
+   "nama": "Langkah di rumput 2",
+   "kategori": "karakter",
+   "tag": [
+    "langkah",
+    "rumput",
+    "taman",
+    "footsteps"
+   ],
+   "sumber": "sintesis prosedural (bawaan paket)",
+   "kelompok": "langkah_rumput",
+   "file": "database/sfx/langkah_rumput_2.mp3",
+   "durasi": 0.33,
+   "format": "mp3 44.1 kHz stereo",
+   "loop": false,
+   "sidik": "38b1295b3007",
+   "dibuat": "2026-12-26",
+   "dipakai": 0
+  },
+  {
+   "id": "langkah_rumput_3",
+   "nama": "Langkah di rumput 3",
+   "kategori": "karakter",
+   "tag": [
+    "langkah",
+    "rumput",
+    "taman",
+    "footsteps"
+   ],
+   "sumber": "sintesis prosedural (bawaan paket)",
+   "kelompok": "langkah_rumput",
+   "file": "database/sfx/langkah_rumput_3.mp3",
+   "durasi": 0.33,
+   "format": "mp3 44.1 kHz stereo",
+   "loop": false,
+   "sidik": "4c27f59ef025",
+   "dibuat": "2026-12-26",
+   "dipakai": 0
+  },
+  {
+   "id": "langkah_rumput_4",
+   "nama": "Langkah di rumput 4",
+   "kategori": "karakter",
+   "tag": [
+    "langkah",
+    "rumput",
+    "taman",
+    "footsteps"
+   ],
+   "sumber": "sintesis prosedural (bawaan paket)",
+   "kelompok": "langkah_rumput",
+   "file": "database/sfx/langkah_rumput_4.mp3",
+   "durasi": 0.33,
+   "format": "mp3 44.1 kHz stereo",
+   "loop": false,
+   "sidik": "88539bbc8108",
+   "dibuat": "2026-12-26",
+   "dipakai": 0
+  },
+  {
+   "id": "langkah_tanah_1",
+   "nama": "Langkah di tanah 1",
+   "kategori": "karakter",
+   "tag": [
+    "langkah",
+    "tanah",
+    "kerikil",
+    "kampung",
+    "footsteps"
+   ],
+   "sumber": "sintesis prosedural (bawaan paket)",
+   "kelompok": "langkah_tanah",
+   "file": "database/sfx/langkah_tanah_1.mp3",
+   "durasi": 0.3,
+   "format": "mp3 44.1 kHz stereo",
+   "loop": false,
+   "sidik": "33fdef8aa70a",
+   "dibuat": "2026-12-26",
+   "dipakai": 0
+  },
+  {
+   "id": "langkah_tanah_2",
+   "nama": "Langkah di tanah 2",
+   "kategori": "karakter",
+   "tag": [
+    "langkah",
+    "tanah",
+    "kerikil",
+    "kampung",
+    "footsteps"
+   ],
+   "sumber": "sintesis prosedural (bawaan paket)",
+   "kelompok": "langkah_tanah",
+   "file": "database/sfx/langkah_tanah_2.mp3",
+   "durasi": 0.3,
+   "format": "mp3 44.1 kHz stereo",
+   "loop": false,
+   "sidik": "78599b96445c",
+   "dibuat": "2026-12-26",
+   "dipakai": 0
+  },
+  {
+   "id": "langkah_tanah_3",
+   "nama": "Langkah di tanah 3",
+   "kategori": "karakter",
+   "tag": [
+    "langkah",
+    "tanah",
+    "kerikil",
+    "kampung",
+    "footsteps"
+   ],
+   "sumber": "sintesis prosedural (bawaan paket)",
+   "kelompok": "langkah_tanah",
+   "file": "database/sfx/langkah_tanah_3.mp3",
+   "durasi": 0.3,
+   "format": "mp3 44.1 kHz stereo",
+   "loop": false,
+   "sidik": "f03044df921c",
+   "dibuat": "2026-12-26",
+   "dipakai": 0
+  },
+  {
+   "id": "langkah_tanah_4",
+   "nama": "Langkah di tanah 4",
+   "kategori": "karakter",
+   "tag": [
+    "langkah",
+    "tanah",
+    "kerikil",
+    "kampung",
+    "footsteps"
+   ],
+   "sumber": "sintesis prosedural (bawaan paket)",
+   "kelompok": "langkah_tanah",
+   "file": "database/sfx/langkah_tanah_4.mp3",
+   "durasi": 0.3,
+   "format": "mp3 44.1 kHz stereo",
+   "loop": false,
+   "sidik": "e3595934d949",
+   "dibuat": "2026-12-26",
+   "dipakai": 0
+  },
+  {
+   "id": "mendarat",
+   "nama": "Mendarat dari lompatan",
+   "kategori": "karakter",
+   "tag": [
+    "lompat",
+    "mendarat",
+    "jatuh",
+    "landing",
+    "jump"
+   ],
+   "sumber": "sintesis prosedural (bawaan paket)",
+   "file": "database/sfx/mendarat.mp3",
+   "durasi": 0.57,
+   "format": "mp3 44.1 kHz stereo",
+   "loop": false,
+   "sidik": "15d238b69793",
+   "dibuat": "2026-12-26",
+   "dipakai": 0
+  },
+  {
+   "id": "seruput",
+   "nama": "Menyeruput minuman",
+   "kategori": "karakter",
+   "tag": [
+    "minum",
+    "kopi",
+    "teh",
+    "sip",
+    "drink"
+   ],
+   "sumber": "sintesis prosedural (bawaan paket)",
+   "file": "database/sfx/seruput.mp3",
+   "durasi": 1.0,
+   "format": "mp3 44.1 kHz stereo",
+   "loop": false,
+   "sidik": "a6cef0bbcdbc",
+   "dibuat": "2026-12-26",
+   "dipakai": 0
+  },
+  {
+   "id": "klakson_motor",
+   "nama": "Klakson motor",
+   "kategori": "kota",
+   "tag": [
+    "klakson",
+    "motor",
+    "horn"
+   ],
+   "sumber": "sintesis prosedural (bawaan paket)",
+   "file": "database/sfx/klakson_motor.mp3",
+   "durasi": 0.42,
+   "format": "mp3 44.1 kHz stereo",
+   "loop": false,
+   "sidik": "e7f37031580c",
+   "dibuat": "2026-12-26",
+   "dipakai": 0
+  },
+  {
+   "id": "mobil_lewat",
+   "nama": "Mobil lewat",
+   "kategori": "kota",
+   "tag": [
+    "mobil",
+    "lewat",
+    "kendaraan",
+    "car"
+   ],
+   "sumber": "sintesis prosedural (bawaan paket)",
+   "file": "database/sfx/mobil_lewat.mp3",
+   "durasi": 2.4,
+   "format": "mp3 44.1 kHz stereo",
+   "loop": false,
+   "sidik": "04f57bbf2e96",
+   "dibuat": "2026-12-26",
+   "dipakai": 0
+  },
+  {
+   "id": "motor_lewat",
+   "nama": "Motor lewat",
+   "kategori": "kota",
+   "tag": [
+    "motor",
+    "lewat",
+    "kendaraan",
+    "motorcycle"
+   ],
+   "sumber": "sintesis prosedural (bawaan paket)",
+   "file": "database/sfx/motor_lewat.mp3",
+   "durasi": 2.1,
+   "format": "mp3 44.1 kHz stereo",
+   "loop": false,
+   "sidik": "986aa4636a45",
+   "dibuat": "2026-12-26",
+   "dipakai": 0
+  },
+  {
+   "id": "ding",
+   "nama": "Ding",
+   "kategori": "transisi",
+   "tag": [
+    "ding",
+    "ide",
+    "benar",
+    "bell"
+   ],
+   "sumber": "sintesis prosedural (bawaan paket)",
+   "file": "database/sfx/ding.mp3",
+   "durasi": 0.95,
+   "format": "mp3 44.1 kHz stereo",
+   "loop": false,
+   "sidik": "61d714d442dc",
+   "dibuat": "2026-12-26",
+   "dipakai": 0
+  },
+  {
+   "id": "impact",
+   "nama": "Impact",
+   "kategori": "transisi",
+   "tag": [
+    "impact",
+    "dentum",
+    "kaget"
+   ],
+   "sumber": "sintesis prosedural (bawaan paket)",
+   "file": "database/sfx/impact.mp3",
+   "durasi": 0.85,
+   "format": "mp3 44.1 kHz stereo",
+   "loop": false,
+   "sidik": "a73e9ca973a0",
+   "dibuat": "2026-12-26",
+   "dipakai": 0
+  },
+  {
+   "id": "pop",
+   "nama": "Pop",
+   "kategori": "transisi",
+   "tag": [
+    "pop",
+    "muncul",
+    "teks"
+   ],
+   "sumber": "sintesis prosedural (bawaan paket)",
+   "file": "database/sfx/pop.mp3",
+   "durasi": 0.16,
+   "format": "mp3 44.1 kHz stereo",
+   "loop": false,
+   "sidik": "37ba6b929a3e",
+   "dibuat": "2026-12-26",
+   "dipakai": 0
+  },
+  {
+   "id": "swipe",
+   "nama": "Swipe",
+   "kategori": "transisi",
+   "tag": [
+    "swipe",
+    "geser",
+    "kertas"
+   ],
+   "sumber": "sintesis prosedural (bawaan paket)",
+   "file": "database/sfx/swipe.mp3",
+   "durasi": 0.42,
+   "format": "mp3 44.1 kHz stereo",
+   "loop": false,
+   "sidik": "0415c68ab7a5",
+   "dibuat": "2026-12-26",
+   "dipakai": 0
+  },
+  {
+   "id": "whoosh",
+   "nama": "Whoosh ringan",
+   "kategori": "transisi",
+   "tag": [
+    "whoosh",
+    "kamera",
+    "pindah",
+    "transition"
+   ],
+   "sumber": "sintesis prosedural (bawaan paket)",
+   "file": "database/sfx/whoosh.mp3",
+   "durasi": 0.4,
+   "format": "mp3 44.1 kHz stereo",
+   "loop": false,
+   "sidik": "e637088e157f",
+   "dibuat": "2026-12-26",
+   "dipakai": 0
+  },
+  {
+   "id": "whoosh_berat",
+   "nama": "Whoosh berat",
+   "kategori": "transisi",
+   "tag": [
+    "whoosh",
+    "berat",
+    "cinematic"
+   ],
+   "sumber": "sintesis prosedural (bawaan paket)",
+   "file": "database/sfx/whoosh_berat.mp3",
+   "durasi": 1.1,
+   "format": "mp3 44.1 kHz stereo",
+   "loop": false,
+   "sidik": "f397f35d5c06",
+   "dibuat": "2026-12-26",
+   "dipakai": 0
+  }
+ ]
+}

@@ -1,0 +1,4009 @@
+{
+ "judul": "Kecoa Naik Saat Hujan — Rentokil.id",
+ "rasio": [
+  "9:16"
+ ],
+ "preview": {
+  "dari": 0,
+  "lama": 10
+ },
+ "subtitle": {
+  "on": true,
+  "maks": 5
+ },
+ "ekor": 0.9,
+ "adegan": [
+  {
+   "id": "buka-rt",
+   "kalimat": [
+    0
+   ],
+   "cerita": "Pagi mendung habis hujan di gang RT. Kecoa bermunculan dari saluran dan pintu rumah, warga kaget.",
+   "dunia": "kampung",
+   "cahaya": "mendung",
+   "cuaca": "gerimis",
+   "figuran": 3,
+   "ubah": {
+    "buang": [
+     "gerobak1",
+     "warung1",
+     "jemuran1",
+     "sumur1",
+     "pohon_pisang1",
+     "pohon_pisang2",
+     "hutan_latar1",
+     "hutan_latar2",
+     "gunung1",
+     "bangku_taman1",
+     "gubuk1"
+    ],
+    "tambah": [
+     [
+      "saluran_banjir",
+      -1.7,
+      -1.15,
+      8,
+      {
+       "s": 0.85
+      },
+      "saluran1"
+     ],
+     [
+      "kecoa",
+      -1.5,
+      -0.7,
+      40,
+      {
+       "s": 0.74,
+       "sederhana": 1
+      },
+      "kecoa1"
+     ],
+     [
+      "kecoa",
+      -0.4,
+      -0.9,
+      -30,
+      {
+       "s": 0.66,
+       "sederhana": 1
+      },
+      "kecoa2"
+     ],
+     [
+      "kecoa",
+      0.7,
+      -0.6,
+      70,
+      {
+       "s": 0.78,
+       "sederhana": 1
+      },
+      "kecoa3"
+     ],
+     [
+      "kecoa",
+      1.6,
+      -1,
+      -60,
+      {
+       "s": 0.62,
+       "sederhana": 1
+      },
+      "kecoa4"
+     ]
+    ]
+   },
+   "aktor": {
+    "aku": {
+     "pemeran": "utama",
+     "di": [
+      0,
+      0.75,
+      0
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         -0.25,
+         0.55,
+         0
+        ],
+        "cepat": 1.1
+       }
+      ],
+      [
+       "@kecoa-0.1",
+       "wajah",
+       "syok"
+      ],
+      [
+       "@muncul",
+       "tunjuk"
+      ]
+     ]
+    },
+    "pakrt": {
+     "pemeran": "pak_rt",
+     "di": [
+      -1.35,
+      0.15,
+      30
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0.2,
+       "mundur",
+       {
+        "ke": [
+         -1.7,
+         0.55,
+         20
+        ],
+        "cepat": 1.4
+       }
+      ],
+      [
+       "@mana",
+       "takut"
+      ]
+     ]
+    },
+    "sari": {
+     "pemeran": "sari",
+     "di": [
+      1.15,
+      0.35,
+      -20
+     ],
+     "wajah": "gembira",
+     "aksi": [
+      [
+       0,
+       "riang",
+       {
+        "ke": [
+         0.85,
+         0.15,
+         -40
+        ],
+        "cepat": 1.5
+       }
+      ]
+     ]
+    },
+    "ibu": {
+     "pemeran": "ibu_rumah",
+     "di": [
+      1.85,
+      -0.55,
+      -15
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "pakai",
+       {
+        "benda": "sapuibu",
+        "klip": "sapu",
+        "lama": 3
+       }
+      ]
+     ]
+    }
+   },
+   "benda": {
+    "sapuibu": {
+     "aset": "sapu",
+     "di": "ibu.r"
+    }
+   },
+   "gerak": {
+    "kecoa1": [
+     [
+      0,
+      -1.5,
+      -0.7,
+      40
+     ],
+     [
+      1.2,
+      -0.9,
+      -0.1,
+      55
+     ],
+     [
+      2.6,
+      -0.35,
+      0.35,
+      30
+     ]
+    ],
+    "kecoa2": [
+     [
+      0,
+      -0.4,
+      -0.9,
+      -30
+     ],
+     [
+      1.4,
+      0.15,
+      -0.25,
+      20
+     ],
+     [
+      2.6,
+      0.55,
+      0.2,
+      45
+     ]
+    ],
+    "kecoa3": [
+     [
+      0,
+      0.7,
+      -0.6,
+      70
+     ],
+     [
+      1.3,
+      1.25,
+      -0.05,
+      80
+     ],
+     [
+      2.6,
+      1.7,
+      0.4,
+      60
+     ]
+    ],
+    "kecoa4": [
+     [
+      0,
+      1.6,
+      -1,
+      -60
+     ],
+     [
+      1.5,
+      1.05,
+      -0.45,
+      -80
+     ],
+     [
+      2.6,
+      0.6,
+      -0.05,
+      -50
+     ]
+    ]
+   },
+   "kamera": [
+    {
+     "jenis": "lebar",
+     "target": [
+      "aku"
+     ],
+     "sudut": -8,
+     "bingkai": 3.2,
+     "gerak": "orbit_kanan+maju",
+     "tinggi": 10,
+     "zum": [
+      [
+       "@kecoa",
+       1.14
+      ]
+     ],
+     "hentak": [
+      [
+       "@muncul",
+       0.5
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@muncul",
+     "pop",
+     0.55
+    ]
+   ]
+  },
+  {
+   "id": "pak-rt-lari",
+   "kalimat": [
+    1
+   ],
+   "cerita": "Pak RT lari terbirit-birit, kecoa terbang mengejar tepat di belakang kepalanya.",
+   "dunia": "kampung",
+   "cahaya": "mendung",
+   "cuaca": "gerimis",
+   "ubah": {
+    "tambah": [
+     [
+      "kecoa",
+      -1.9,
+      0.1,
+      90,
+      {
+       "s": 0.85,
+       "terbang": 1
+      },
+      "kecoaT"
+     ]
+    ]
+   },
+   "aktor": {
+    "pakrt": {
+     "pemeran": "pak_rt",
+     "di": [
+      -1.55,
+      0.35,
+      90
+     ],
+     "wajah": "takut",
+     "aksi": [
+      [
+       0,
+       "lari",
+       {
+        "ke": [
+         1.75,
+         0.55,
+         90
+        ],
+        "cepat": 2.6
+       }
+      ],
+      [
+       "@terbang-0.1",
+       "wajah",
+       "syok"
+      ]
+     ]
+    },
+    "aku": {
+     "pemeran": "utama",
+     "di": [
+      -0.4,
+      1.15,
+      55
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "pakrt",
+        "ikut": 1
+       }
+      ],
+      [
+       "@lari",
+       "tunjuk"
+      ]
+     ]
+    }
+   },
+   "gerak": {
+    "kecoaT": [
+     [
+      0,
+      -1.95,
+      0.1,
+      90,
+      1.35
+     ],
+     [
+      0.8,
+      -0.7,
+      0.28,
+      90,
+      1.5
+     ],
+     [
+      1.6,
+      0.65,
+      0.45,
+      90,
+      1.42
+     ],
+     [
+      2.35,
+      1.55,
+      0.6,
+      90,
+      1.55
+     ]
+    ]
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "pakrt"
+     ],
+     "sudut": -24,
+     "bingkai": 2.15,
+     "gerak": "ikuti+orbit_kanan",
+     "tinggi": 8,
+     "zum": [
+      [
+       "@terbang",
+       1.15
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@terbang",
+     "whoosh",
+     0.6
+    ]
+   ]
+  },
+  {
+   "id": "bu-rt-sapu",
+   "kalimat": [
+    2
+   ],
+   "cerita": "Bu RT mengayun sapu membabi buta, kecoanya malah hinggap santai di atas kepalanya.",
+   "dunia": "kampung",
+   "cahaya": "mendung",
+   "ubah": {
+    "tambah": [
+     [
+      "kecoa",
+      1.35,
+      -0.35,
+      -70,
+      {
+       "s": 0.9,
+       "terbang": 1
+      },
+      "kecoaT"
+     ]
+    ]
+   },
+   "aktor": {
+    "burt": {
+     "pemeran": "bu_rt",
+     "di": [
+      0.1,
+      0.35,
+      0
+     ],
+     "wajah": "marah",
+     "aksi": [
+      [
+       0,
+       "pakai",
+       {
+        "benda": "sapu1",
+        "klip": "sapu",
+        "lama": 2.2
+       }
+      ],
+      [
+       "@hinggap-0.1",
+       "wajah",
+       "syok"
+      ],
+      [
+       "@kepalanya",
+       "takut"
+      ]
+     ]
+    },
+    "aku": {
+     "pemeran": "utama",
+     "di": [
+      -0.95,
+      0.85,
+      35
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "burt",
+        "ikut": 1
+       }
+      ],
+      [
+       "@hinggap",
+       "tutup_muka"
+      ]
+     ]
+    }
+   },
+   "benda": {
+    "sapu1": {
+     "aset": "sapu",
+     "di": "burt.r"
+    }
+   },
+   "gerak": {
+    "kecoaT": [
+     [
+      0,
+      1.35,
+      -0.35,
+      -70,
+      1.65
+     ],
+     [
+      0.9,
+      0.75,
+      0.05,
+      -95,
+      1.85
+     ],
+     [
+      1.75,
+      0.12,
+      0.33,
+      -90,
+      1.54
+     ],
+     [
+      2.8,
+      0.1,
+      0.35,
+      -90,
+      1.52
+     ]
+    ]
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "burt"
+     ],
+     "sudut": 18,
+     "bingkai": 2,
+     "gerak": "orbit_kiri+maju",
+     "tinggi": 7,
+     "zum": [
+      [
+       "@hinggap",
+       1.18
+      ]
+     ],
+     "hentak": [
+      [
+       "@hinggap",
+       0.6
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     0.15,
+     "sapu",
+     0.5
+    ],
+    [
+     "@hinggap",
+     "pop",
+     0.6
+    ]
+   ]
+  },
+  {
+   "id": "tetangga-teriak",
+   "kalimat": [
+    3
+   ],
+   "cerita": "Tetangga keluar rumah teriak-teriak, lari ke segala arah kayak dikejar monster.",
+   "dunia": "kampung",
+   "cahaya": "mendung",
+   "figuran": 4,
+   "ubah": {
+    "tambah": [
+     [
+      "kecoa",
+      -0.2,
+      -0.5,
+      20,
+      {
+       "s": 0.68,
+       "sederhana": 1
+      },
+      "kecoa1"
+     ],
+     [
+      "kecoa",
+      0.9,
+      -0.8,
+      -40,
+      {
+       "s": 0.64,
+       "terbang": 1,
+       "sederhana": 1
+      },
+      "kecoaT"
+     ]
+    ]
+   },
+   "aktor": {
+    "warga1": {
+     "pemeran": "bapak",
+     "di": [
+      -1.5,
+      -0.5,
+      65
+     ],
+     "wajah": "takut",
+     "aksi": [
+      [
+       0,
+       "lari",
+       {
+        "ke": [
+         1.15,
+         0.7,
+         90
+        ],
+        "cepat": 2.5
+       }
+      ],
+      [
+       "@teriak",
+       "angkat_tangan"
+      ]
+     ]
+    },
+    "warga2": {
+     "pemeran": "mbak",
+     "di": [
+      1.45,
+      -0.45,
+      -65
+     ],
+     "wajah": "takut",
+     "aksi": [
+      [
+       0.15,
+       "lari",
+       {
+        "ke": [
+         -1.65,
+         0.8,
+         -90
+        ],
+        "cepat": 2.6
+       }
+      ],
+      [
+       "@monster-0.2",
+       "wajah",
+       "syok"
+      ]
+     ]
+    },
+    "warga3": {
+     "pemeran": "nenek",
+     "di": [
+      0.25,
+      -0.75,
+      10
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0.3,
+       "lari",
+       {
+        "ke": [
+         0.95,
+         0.95,
+         35
+        ],
+        "cepat": 2
+       }
+      ]
+     ]
+    }
+   },
+   "gerak": {
+    "kecoa1": [
+     [
+      0,
+      -0.2,
+      -0.5,
+      20
+     ],
+     [
+      1.5,
+      0.35,
+      0.15,
+      45
+     ],
+     [
+      3.1,
+      0.9,
+      0.65,
+      35
+     ]
+    ],
+    "kecoaT": [
+     [
+      0,
+      0.9,
+      -0.8,
+      -40,
+      1.5
+     ],
+     [
+      1.5,
+      0.1,
+      -0.1,
+      -80,
+      1.7
+     ],
+     [
+      3.1,
+      -0.8,
+      0.45,
+      -70,
+      1.45
+     ]
+    ]
+   },
+   "kamera": [
+    {
+     "jenis": "lebar",
+     "target": [
+      "warga1"
+     ],
+     "sudut": 14,
+     "bingkai": 3.2,
+     "gerak": "orbit_kiri+maju",
+     "tinggi": 12,
+     "goyang": 0.35,
+     "zum": [
+      [
+       "@monster",
+       1.13
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@teriak",
+     "whoosh_berat",
+     0.55
+    ],
+    [
+     "@monster",
+     "impact",
+     0.45
+    ]
+   ]
+  },
+  {
+   "id": "naik-kursi",
+   "dari": 12.26,
+   "cerita": "Satu tetangga naik ke atas kursi plastik, kecoa berputar-putar di bawahnya.",
+   "dunia": "kampung",
+   "cahaya": "mendung",
+   "ubah": {
+    "tambah": [
+     [
+      "kursi_kayu",
+      0.15,
+      0.1,
+      0,
+      {
+       "s": 1.15
+      },
+      "kursi1"
+     ],
+     [
+      "kecoa",
+      -0.65,
+      0.55,
+      80,
+      {
+       "s": 0.72,
+       "sederhana": 1
+      },
+      "kecoa1"
+     ]
+    ]
+   },
+   "aktor": {
+    "warga2": {
+     "pemeran": "mbak",
+     "di": [
+      0.15,
+      0.12,
+      0
+     ],
+     "wajah": "takut",
+     "aksi": [
+      [
+       0,
+       "goyang"
+      ],
+      [
+       "@kursi-0.1",
+       "wajah",
+       "syok"
+      ],
+      [
+       0.7,
+       "tunjuk"
+      ]
+     ],
+     "y": 0.52
+    },
+    "aku": {
+     "pemeran": "utama",
+     "di": [
+      -1,
+      0.95,
+      40
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "warga2",
+        "ikut": 1
+       }
+      ]
+     ]
+    }
+   },
+   "gerak": {
+    "kecoa1": [
+     [
+      0,
+      -0.65,
+      0.55,
+      80
+     ],
+     [
+      0.6,
+      0.05,
+      0.72,
+      95
+     ],
+     [
+      1.15,
+      0.75,
+      0.5,
+      130
+     ]
+    ]
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "warga2"
+     ],
+     "sudut": -18,
+     "bingkai": 2.4,
+     "gerak": "orbit_kanan+maju",
+     "tinggi": 6
+    }
+   ],
+   "sfx": [
+    [
+     0.1,
+     "kursi_geser",
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "kunci-pintu",
+   "dari": 13.48,
+   "cerita": "Tetangga lain buru-buru menutup dan mengunci pintu rumahnya.",
+   "dunia": "kampung",
+   "cahaya": "mendung",
+   "ubah": {
+    "tambah": [
+     [
+      "pintu_kayu",
+      0.55,
+      -0.75,
+      0,
+      {},
+      "pintu1"
+     ],
+     [
+      "kecoa",
+      -0.85,
+      0.15,
+      75,
+      {
+       "s": 0.6,
+       "sederhana": 1
+      },
+      "kecoa1"
+     ]
+    ]
+   },
+   "aktor": {
+    "warga1": {
+     "pemeran": "bapak",
+     "di": [
+      -0.15,
+      -0.1,
+      115
+     ],
+     "wajah": "tegang",
+     "aksi": [
+      [
+       0,
+       "lari",
+       {
+        "ke": [
+         0.35,
+         -0.35,
+         150
+        ],
+        "cepat": 2.2
+       }
+      ],
+      [
+       "+0.05",
+       "tutup",
+       {
+        "benda": "pintu1"
+       }
+      ],
+      [
+       "@pintu",
+       "sentuh",
+       {
+        "ke": [
+         0.72,
+         1,
+         -0.62
+        ],
+        "lama": 0.7
+       }
+      ]
+     ]
+    }
+   },
+   "gerak": {
+    "kecoa1": [
+     [
+      0,
+      -0.85,
+      0.15,
+      75
+     ],
+     [
+      0.9,
+      -0.15,
+      -0.05,
+      85
+     ],
+     [
+      1.65,
+      0.3,
+      -0.3,
+      120
+     ]
+    ]
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "warga1"
+     ],
+     "sudut": 22,
+     "bingkai": 2.3,
+     "gerak": "ikuti+orbit_kiri",
+     "tinggi": 7
+    }
+   ],
+   "sfx": [
+    [
+     "@pintu",
+     "pintu_tutup",
+     0.65
+    ]
+   ]
+  },
+  {
+   "id": "kucing-kabur",
+   "dari": 15.2,
+   "cerita": "Kucing kampung pun ikut kabur, dikejar kecoa dari belakang.",
+   "dunia": "kampung",
+   "cahaya": "mendung",
+   "ubah": {
+    "tambah": [
+     [
+      "kecoa",
+      -1.75,
+      0.62,
+      90,
+      {
+       "s": 0.66,
+       "sederhana": 1
+      },
+      "kecoa1"
+     ]
+    ]
+   },
+   "aktor": {
+    "kucing": {
+     "pemeran": "kucing",
+     "di": [
+      -1.25,
+      0.55,
+      90
+     ],
+     "wajah": "takut",
+     "aksi": [
+      [
+       0,
+       "lari",
+       {
+        "ke": [
+         1.45,
+         0.72,
+         90
+        ],
+        "cepat": 3.2
+       }
+      ]
+     ]
+    },
+    "sari": {
+     "pemeran": "sari",
+     "di": [
+      0.4,
+      1.2,
+      -30
+     ],
+     "wajah": "tawa",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "kucing",
+        "ikut": 1
+       }
+      ],
+      [
+       "@kabur",
+       "tepuk"
+      ]
+     ]
+    }
+   },
+   "gerak": {
+    "kecoa1": [
+     [
+      0,
+      -1.75,
+      0.62,
+      90
+     ],
+     [
+      0.75,
+      -0.25,
+      0.72,
+      90
+     ],
+     [
+      1.45,
+      1.35,
+      0.82,
+      90
+     ]
+    ]
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "kucing"
+     ],
+     "sudut": 34,
+     "bingkai": 2.1,
+     "gerak": "ikuti+orbit_kanan",
+     "tinggi": 5
+    }
+   ],
+   "sfx": [
+    [
+     "@kabur",
+     "whoosh",
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "semprot-sandal",
+   "kalimat": [
+    5
+   ],
+   "cerita": "Bapak-bapak menyemprot sana-sini, yang kena malah sandal tetangga sampai basah.",
+   "dunia": "kampung",
+   "cahaya": "mendung",
+   "ubah": {
+    "tambah": [
+     [
+      "sandal",
+      0.4,
+      0.8,
+      -25,
+      {
+       "s": 1.5,
+       "basah": 1
+      },
+      "sandal1"
+     ],
+     [
+      "kecoa",
+      1.45,
+      -0.25,
+      -110,
+      {
+       "s": 0.56,
+       "sederhana": 1
+      },
+      "kecoa1"
+     ]
+    ]
+   },
+   "aktor": {
+    "warga1": {
+     "pemeran": "bapak",
+     "di": [
+      -0.75,
+      0.25,
+      72
+     ],
+     "wajah": "marah",
+     "aksi": [
+      [
+       0,
+       "pakai",
+       {
+        "benda": "kaleng1",
+        "klip": "semprot",
+        "lama": 3
+       }
+      ],
+      [
+       "@sandal-0.1",
+       "wajah",
+       "kaget"
+      ]
+     ]
+    },
+    "warga4": {
+     "pemeran": "pegawai",
+     "di": [
+      -0.05,
+      -0.55,
+      55
+     ],
+     "wajah": "tegang",
+     "aksi": [
+      [
+       0.25,
+       "pakai",
+       {
+        "benda": "kaleng2",
+        "klip": "semprot",
+        "lama": 2.6
+       }
+      ]
+     ]
+    },
+    "warga2": {
+     "pemeran": "mbak",
+     "di": [
+      1.25,
+      0.75,
+      -55
+     ],
+     "wajah": "marah",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "warga1",
+        "ikut": 1
+       }
+      ],
+      [
+       "@sandal",
+       "kacak_pinggang"
+      ]
+     ]
+    }
+   },
+   "benda": {
+    "kaleng1": {
+     "aset": "kaleng_semprot",
+     "di": "warga1.r",
+     "skala": 1.7
+    },
+    "kaleng2": {
+     "aset": "kaleng_semprot",
+     "di": "warga4.r",
+     "skala": 1.7
+    }
+   },
+   "gerak": {
+    "kecoa1": [
+     [
+      0,
+      1.45,
+      -0.25,
+      -110
+     ],
+     [
+      1.5,
+      0.85,
+      0.05,
+      -130
+     ],
+     [
+      3.1,
+      0.25,
+      0.3,
+      -100
+     ]
+    ]
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "warga1"
+     ],
+     "sudut": 26,
+     "bingkai": 2.35,
+     "gerak": "orbit_kiri+maju",
+     "tinggi": 8,
+     "zum": [
+      [
+       "@sandal",
+       1.12
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@semprot",
+     "swipe",
+     0.5
+    ],
+    [
+     "@sandal",
+     "pop",
+     0.45
+    ]
+   ]
+  },
+  {
+   "id": "sari-kejar",
+   "kalimat": [
+    6
+   ],
+   "cerita": "Sari malah kejar-kejaran sama kecoa sambil ketawa-ketawa, kayak main petak umpet.",
+   "dunia": "kampung",
+   "cahaya": "pagi",
+   "ubah": {
+    "tambah": [
+     [
+      "kecoa",
+      -0.5,
+      0.32,
+      82,
+      {
+       "s": 0.8
+      },
+      "kecoa1"
+     ]
+    ]
+   },
+   "aktor": {
+    "sari": {
+     "pemeran": "sari",
+     "di": [
+      -1.15,
+      0.45,
+      85
+     ],
+     "wajah": "tawa",
+     "aksi": [
+      [
+       0,
+       "lari",
+       {
+        "ke": [
+         1.1,
+         0.65,
+         90
+        ],
+        "cepat": 2.3
+       }
+      ],
+      [
+       "@ketawa",
+       "wajah",
+       "gembira"
+      ]
+     ]
+    },
+    "aku": {
+     "pemeran": "utama",
+     "di": [
+      -1.5,
+      1.7,
+      45
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "sari",
+        "ikut": 1
+       }
+      ],
+      [
+       "@kejar",
+       "tepuk"
+      ]
+     ]
+    }
+   },
+   "gerak": {
+    "kecoa1": [
+     [
+      0,
+      -0.5,
+      0.32,
+      82
+     ],
+     [
+      0.8,
+      0.3,
+      0.5,
+      88
+     ],
+     [
+      1.6,
+      1,
+      0.68,
+      92
+     ],
+     [
+      2.4,
+      1.5,
+      0.9,
+      70
+     ],
+     [
+      3.05,
+      1.72,
+      1.05,
+      55
+     ]
+    ]
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "sari"
+     ],
+     "sudut": -22,
+     "bingkai": 2.1,
+     "gerak": "ikuti+orbit_kanan",
+     "tinggi": 7,
+     "zum": [
+      [
+       "@ketawa",
+       1.12
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@kejar",
+     "pop",
+     0.45
+    ]
+   ]
+  },
+  {
+   "id": "ibu-tenang",
+   "kalimat": [
+    7
+   ],
+   "tenang": 1,
+   "cerita": "Di tengah kekacauan, cuma Ibu yang tenang, tetap menyapu teras seperti biasa.",
+   "dunia": "kampung",
+   "cahaya": "pagi",
+   "figuran": 4,
+   "ubah": {
+    "tambah": [
+     [
+      "kecoa",
+      -1.5,
+      0.7,
+      85,
+      {
+       "s": 0.53,
+       "sederhana": 1
+      },
+      "kecoa1"
+     ]
+    ]
+   },
+   "aktor": {
+    "ibu": {
+     "pemeran": "ibu_rumah",
+     "di": [
+      0.35,
+      -0.35,
+      8
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "pakai",
+       {
+        "benda": "sapuibu",
+        "klip": "sapu",
+        "lama": 2.6
+       }
+      ]
+     ]
+    },
+    "pakrt": {
+     "pemeran": "pak_rt",
+     "di": [
+      1.7,
+      0.55,
+      -90
+     ],
+     "wajah": "takut",
+     "aksi": [
+      [
+       0.2,
+       "lari",
+       {
+        "ke": [
+         -1.8,
+         0.85,
+         -90
+        ],
+        "cepat": 2.6
+       }
+      ]
+     ]
+    }
+   },
+   "benda": {
+    "sapuibu": {
+     "aset": "sapu",
+     "di": "ibu.r"
+    }
+   },
+   "gerak": {
+    "kecoa1": [
+     [
+      0,
+      -1.5,
+      0.7,
+      85
+     ],
+     [
+      1.3,
+      -0.2,
+      0.85,
+      90
+     ],
+     [
+      2.5,
+      1.15,
+      0.75,
+      85
+     ]
+    ]
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "ibu"
+     ],
+     "sudut": -14,
+     "bingkai": 2.4,
+     "gerak": "orbit_kanan+maju",
+     "tinggi": 7
+    }
+   ],
+   "sfx": [
+    [
+     "@menyapu",
+     "sapu",
+     0.55
+    ]
+   ]
+  },
+  {
+   "id": "aku-tanya",
+   "kalimat": [
+    8
+   ],
+   "cerita": "Aku mendekati Ibu dengan wajah bingung: Bu, kok nggak panik?",
+   "dunia": "kampung",
+   "cahaya": "pagi",
+   "aktor": {
+    "aku": {
+     "pemeran": "utama",
+     "di": [
+      -0.85,
+      0.45,
+      70
+     ],
+     "wajah": "bingung",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         -0.32,
+         0.15,
+         72
+        ],
+        "cepat": 1.2
+       }
+      ],
+      [
+       "@tanya",
+       "pikir"
+      ],
+      [
+       "@panik",
+       "angkat_bahu"
+      ]
+     ]
+    },
+    "ibu": {
+     "pemeran": "ibu_rumah",
+     "di": [
+      0.38,
+      -0.1,
+      -55
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "pakai",
+       {
+        "benda": "sapuibu",
+        "klip": "sapu",
+        "lama": 1.9
+       }
+      ],
+      [
+       "@Bu",
+       "hadap",
+       {
+        "ke": "aku"
+       }
+      ]
+     ]
+    }
+   },
+   "benda": {
+    "sapuibu": {
+     "aset": "sapu",
+     "di": "ibu.r"
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "aku",
+      "ibu"
+     ],
+     "sudut": -10,
+     "bingkai": 2.45,
+     "gerak": "orbit_kiri+maju",
+     "tinggi": 7,
+     "pinggir": 0.62,
+     "zum": [
+      [
+       "@panik",
+       1.12
+      ]
+     ]
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "ibu-jawab",
+   "kalimat": [
+    9
+   ],
+   "cerita": "Ibu berhenti menyapu, menunjuk kecoa yang lewat: mereka bukan datang buat main.",
+   "dunia": "kampung",
+   "cahaya": "pagi",
+   "ubah": {
+    "tambah": [
+     [
+      "kecoa",
+      -1.35,
+      0.75,
+      88,
+      {
+       "s": 0.7,
+       "sederhana": 1
+      },
+      "kecoa1"
+     ]
+    ]
+   },
+   "aktor": {
+    "ibu": {
+     "pemeran": "ibu_rumah",
+     "di": [
+      0.3,
+      0.05,
+      -18
+     ],
+     "wajah": "yakin",
+     "aksi": [
+      [
+       0,
+       "jelaskan"
+      ],
+      [
+       "@mereka",
+       "tunjuk"
+      ],
+      [
+       "@main",
+       "geleng"
+      ]
+     ]
+    },
+    "aku": {
+     "pemeran": "utama",
+     "di": [
+      -0.42,
+      0.55,
+      48
+     ],
+     "wajah": "pikir",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "ibu",
+        "ikut": 1
+       }
+      ],
+      [
+       "@jawab",
+       "angguk"
+      ]
+     ]
+    }
+   },
+   "gerak": {
+    "kecoa1": [
+     [
+      0,
+      -1.35,
+      0.75,
+      88
+     ],
+     [
+      1.2,
+      -0.15,
+      0.9,
+      90
+     ],
+     [
+      2.25,
+      1.05,
+      0.8,
+      85
+     ]
+    ]
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "ibu",
+      "aku"
+     ],
+     "sudut": -26,
+     "bingkai": 2.5,
+     "gerak": "orbit_kanan+maju",
+     "tinggi": 7,
+     "pinggir": 0.62,
+     "zum": [
+      [
+       "@main",
+       1.12
+      ]
+     ]
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "mereka-ngungsi",
+   "kalimat": [
+    10
+   ],
+   "cerita": "Barisan kecoa berjalan dari saluran menuju pintu rumah, seperti rombongan pengungsi.",
+   "dunia": "kampung",
+   "cahaya": "mendung",
+   "ubah": {
+    "tambah": [
+     [
+      "saluran_banjir",
+      -1.55,
+      -0.55,
+      12,
+      {
+       "s": 0.8
+      },
+      "saluran1"
+     ],
+     [
+      "kecoa",
+      -1.15,
+      0.15,
+      75,
+      {
+       "s": 0.72,
+       "sederhana": 1
+      },
+      "kecoa1"
+     ],
+     [
+      "kecoa",
+      -1.45,
+      -0.05,
+      80,
+      {
+       "s": 0.62,
+       "sederhana": 1
+      },
+      "kecoa2"
+     ],
+     [
+      "kecoa",
+      -1.7,
+      -0.28,
+      85,
+      {
+       "s": 0.56,
+       "sederhana": 1
+      },
+      "kecoa3"
+     ],
+     [
+      "kecoa",
+      -0.8,
+      0.35,
+      70,
+      {
+       "s": 0.66,
+       "sederhana": 1
+      },
+      "kecoa4"
+     ]
+    ]
+   },
+   "aktor": {
+    "ibu": {
+     "pemeran": "ibu_rumah",
+     "di": [
+      1.15,
+      0.75,
+      -55
+     ],
+     "wajah": "yakin",
+     "aksi": [
+      [
+       0,
+       "tunjuk"
+      ]
+     ]
+    },
+    "aku": {
+     "pemeran": "utama",
+     "di": [
+      0.55,
+      1.05,
+      -35
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": [
+         -0.6,
+         0.2,
+         0
+        ],
+        "ikut": 1
+       }
+      ]
+     ]
+    }
+   },
+   "gerak": {
+    "kecoa1": [
+     [
+      0,
+      -1.15,
+      0.15,
+      75
+     ],
+     [
+      1.35,
+      0.35,
+      0.45,
+      80
+     ]
+    ],
+    "kecoa2": [
+     [
+      0,
+      -1.45,
+      -0.05,
+      80
+     ],
+     [
+      1.35,
+      0.05,
+      0.25,
+      82
+     ]
+    ],
+    "kecoa3": [
+     [
+      0,
+      -1.7,
+      -0.28,
+      85
+     ],
+     [
+      1.35,
+      -0.25,
+      0.02,
+      85
+     ]
+    ],
+    "kecoa4": [
+     [
+      0,
+      -0.8,
+      0.35,
+      70
+     ],
+     [
+      1.35,
+      0.7,
+      0.62,
+      75
+     ]
+    ]
+   },
+   "kamera": [
+    {
+     "jenis": "detail",
+     "target": [
+      "kecoa1"
+     ],
+     "sudut": -28,
+     "bingkai": 1.6,
+     "gerak": "ikuti+orbit_kanan",
+     "tinggi": 16,
+     "zum": [
+      [
+       "@ngungsi",
+       1.12
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@ngungsi",
+     "pop",
+     0.45
+    ]
+   ]
+  },
+  {
+   "id": "hujan-saluran",
+   "kalimat": [
+    11
+   ],
+   "cerita": "Semalam hujan deras. Air saluran naik dan membanjiri tempat sembunyi kecoa, mereka kabur ke atas.",
+   "dunia": "kampung",
+   "cahaya": {
+    "dasar": "mendung",
+    "k": 0.72
+   },
+   "cuaca": "hujan",
+   "ubah": {
+    "tambah": [
+     [
+      "saluran_banjir",
+      0,
+      -0.35,
+      0,
+      {
+       "s": 1,
+       "air": 0.42
+      },
+      "saluran1"
+     ],
+     [
+      "kecoa",
+      -0.7,
+      0.42,
+      65,
+      {
+       "s": 0.64,
+       "sederhana": 1
+      },
+      "kecoa1"
+     ],
+     [
+      "kecoa",
+      0.55,
+      0.5,
+      -55,
+      {
+       "s": 0.56,
+       "sederhana": 1
+      },
+      "kecoa2"
+     ],
+     [
+      "kecoa",
+      0.05,
+      0.15,
+      20,
+      {
+       "s": 0.51,
+       "terbang": 1,
+       "sederhana": 1
+      },
+      "kecoaT"
+     ]
+    ]
+   },
+   "aktor": {},
+   "gerak": {
+    "kecoa1": [
+     [
+      0,
+      -0.7,
+      0.42,
+      65
+     ],
+     [
+      1.8,
+      -0.05,
+      0.85,
+      45
+     ],
+     [
+      3.9,
+      0.75,
+      1.1,
+      55
+     ]
+    ],
+    "kecoa2": [
+     [
+      0,
+      0.55,
+      0.5,
+      -55
+     ],
+     [
+      1.8,
+      1.05,
+      0.9,
+      -35
+     ],
+     [
+      3.9,
+      1.55,
+      1.2,
+      -45
+     ]
+    ],
+    "kecoaT": [
+     [
+      0,
+      0.05,
+      0.15,
+      20,
+      0.75
+     ],
+     [
+      1.8,
+      0.45,
+      0.55,
+      35,
+      1.25
+     ],
+     [
+      3.9,
+      0.95,
+      0.95,
+      30,
+      1.6
+     ]
+    ]
+   },
+   "kamera": [
+    {
+     "jenis": "lebar",
+     "target": [
+      "saluran1"
+     ],
+     "sudut": -18,
+     "bingkai": 2.7,
+     "gerak": "melesat+orbit_kanan",
+     "tinggi": 24,
+     "irama": "sentak",
+     "zum": [
+      [
+       "@naik",
+       1.12
+      ]
+     ]
+    },
+    {
+     "t": "@kebanjiran-0.2",
+     "jenis": "detail",
+     "target": [
+      "kecoa1"
+     ],
+     "sudut": 16,
+     "tinggi": 18,
+     "bingkai": 1,
+     "gerak": "ikuti+orbit_kiri",
+     "peralihan": 0.55
+    }
+   ],
+   "sfx": [
+    [
+     "@deras",
+     "tuang_air",
+     0.5
+    ],
+    [
+     "@kebanjiran",
+     "whoosh",
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "kabur-dapur",
+   "dari": 37.62,
+   "cerita": "Kecoa kabur ke tempat kering: masuk dapur lewat bawah pintu, menuju meja makan.",
+   "dunia": "dapur",
+   "cahaya": "ruang_siang",
+   "ubah": {
+    "tambah": [
+     [
+      "kecoa",
+      1.55,
+      1.15,
+      -115,
+      {
+       "s": 0.64,
+       "sederhana": 1
+      },
+      "kecoa1"
+     ],
+     [
+      "kecoa",
+      1.15,
+      1.45,
+      -95,
+      {
+       "s": 0.53,
+       "sederhana": 1
+      },
+      "kecoa2"
+     ]
+    ]
+   },
+   "aktor": {
+    "aku": {
+     "pemeran": "utama",
+     "di": [
+      -1.35,
+      0.95,
+      55
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "intip"
+      ],
+      [
+       "@dapur",
+       "tunjuk"
+      ]
+     ]
+    }
+   },
+   "gerak": {
+    "kecoa1": [
+     [
+      0,
+      1.55,
+      1.15,
+      -115
+     ],
+     [
+      1.2,
+      0.75,
+      0.65,
+      -125
+     ],
+     [
+      2.45,
+      0.28,
+      0.32,
+      -110
+     ]
+    ],
+    "kecoa2": [
+     [
+      0,
+      1.15,
+      1.45,
+      -95
+     ],
+     [
+      1.2,
+      0.45,
+      0.95,
+      -105
+     ],
+     [
+      2.45,
+      -0.15,
+      0.55,
+      -90
+     ]
+    ]
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "kecoa1"
+     ],
+     "sudut": -24,
+     "bingkai": 1.6,
+     "gerak": "ikuti+orbit_kanan",
+     "tinggi": 15,
+     "zum": [
+      [
+       "@dapur",
+       1.12
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@kabur",
+     "whoosh",
+     0.45
+    ]
+   ]
+  },
+  {
+   "id": "kabur-kamar-mandi",
+   "dari": 40.05,
+   "cerita": "Sebagian lagi muncul di kamar mandi, berjalan di tepi bak dan wastafel.",
+   "dunia": "kamar_mandi",
+   "cahaya": "ruang_siang",
+   "ubah": {
+    "tambah": [
+     [
+      "kecoa",
+      -1.15,
+      -0.55,
+      70,
+      {
+       "s": 0.64,
+       "sederhana": 1
+      },
+      "kecoa1"
+     ],
+     [
+      "kecoa",
+      0.85,
+      -1.25,
+      -35,
+      {
+       "s": 0.54,
+       "sederhana": 1
+      },
+      "kecoa2"
+     ]
+    ]
+   },
+   "aktor": {
+    "sari": {
+     "pemeran": "sari",
+     "di": [
+      1.35,
+      1.15,
+      -115
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "mundur",
+       {
+        "ke": [
+         1.65,
+         1.55,
+         -115
+        ],
+        "cepat": 1.3
+       }
+      ],
+      [
+       "@mandi",
+       "tunjuk"
+      ]
+     ]
+    }
+   },
+   "gerak": {
+    "kecoa1": [
+     [
+      0,
+      -1.15,
+      -0.55,
+      70
+     ],
+     [
+      0.95,
+      -0.35,
+      -0.15,
+      80
+     ]
+    ],
+    "kecoa2": [
+     [
+      0,
+      0.85,
+      -1.25,
+      -35
+     ],
+     [
+      0.95,
+      0.35,
+      -0.85,
+      -55
+     ]
+    ]
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "kecoa1"
+     ],
+     "sudut": 20,
+     "bingkai": 1.6,
+     "gerak": "ikuti+orbit_kiri",
+     "tinggi": 14
+    }
+   ],
+   "sfx": [
+    [
+     "@mandi",
+     "pop",
+     0.45
+    ]
+   ]
+  },
+  {
+   "id": "celah-lemari",
+   "dari": 40.96,
+   "cerita": "Dan yang paling susah dilihat: mereka masuk ke celah gelap di samping lemari.",
+   "dunia": "dapur",
+   "cahaya": {
+    "dasar": "ruang_siang",
+    "k": 0.82
+   },
+   "ubah": {
+    "buang": [
+     "rak_toko1",
+     "meja1",
+     "kursi1",
+     "kursi2",
+     "kursi3",
+     "piring_nasi1",
+     "gelas_teh1"
+    ],
+    "tambah": [
+     [
+      "lemari",
+      -0.95,
+      -1.3,
+      14,
+      {},
+      "lemari1"
+     ],
+     [
+      "celah_gelap",
+      0.15,
+      -1.55,
+      0,
+      {
+       "s": 1.05
+      },
+      "celah1"
+     ],
+     [
+      "kecoa",
+      0.95,
+      -0.55,
+      -125,
+      {
+       "s": 0.64,
+       "sederhana": 1
+      },
+      "kecoa1"
+     ]
+    ]
+   },
+   "aktor": {},
+   "gerak": {
+    "kecoa1": [
+     [
+      0,
+      0.95,
+      -0.55,
+      -125
+     ],
+     [
+      0.7,
+      0.42,
+      -1.05,
+      -150
+     ],
+     [
+      1.3,
+      0.16,
+      -1.42,
+      180
+     ]
+    ]
+   },
+   "kamera": [
+    {
+     "jenis": "detail",
+     "target": [
+      "celah1"
+     ],
+     "sudut": -16,
+     "bingkai": 1.7,
+     "gerak": "melesat+orbit_kanan",
+     "tinggi": 10,
+     "irama": "sentak"
+    }
+   ],
+   "sfx": [
+    [
+     "@celah",
+     "swipe",
+     0.45
+    ]
+   ]
+  },
+  {
+   "id": "cuma-sebagian",
+   "kalimat": [
+    13
+   ],
+   "cerita": "Satu kecoa terlihat jelas di depan celah, tapi mata-mata lain mengintip dari gelap di belakangnya.",
+   "dunia": "dapur",
+   "cahaya": {
+    "dasar": "ruang_malam",
+    "k": 0.85
+   },
+   "ubah": {
+    "buang": [
+     "rak_toko1",
+     "meja1",
+     "kursi1",
+     "kursi2",
+     "kursi3"
+    ],
+    "tambah": [
+     [
+      "celah_gelap",
+      0,
+      -1.35,
+      0,
+      {
+       "s": 1.35
+      },
+      "celah1"
+     ],
+     [
+      "kecoa",
+      -0.35,
+      -0.35,
+      35,
+      {
+       "s": 0.7,
+       "sederhana": 1
+      },
+      "kecoa1"
+     ]
+    ]
+   },
+   "aktor": {
+    "aku": {
+     "pemeran": "utama",
+     "di": [
+      1.55,
+      1.05,
+      -60
+     ],
+     "wajah": "tegang",
+     "aksi": [
+      [
+       0,
+       "intip"
+      ],
+      [
+       "@sebagian-0.1",
+       "wajah",
+       "syok"
+      ]
+     ]
+    }
+   },
+   "gerak": {
+    "kecoa1": [
+     [
+      0,
+      -0.35,
+      -0.35,
+      35
+     ],
+     [
+      1.2,
+      0.05,
+      -0.55,
+      15
+     ],
+     [
+      2.3,
+      0.3,
+      -0.85,
+      -25
+     ]
+    ]
+   },
+   "kamera": [
+    {
+     "jenis": "detail",
+     "target": [
+      "kecoa1"
+     ],
+     "sudut": 14,
+     "bingkai": 1.5,
+     "gerak": "orbit_kiri+maju",
+     "tinggi": 9,
+     "zum": [
+      [
+       "@sebagian",
+       1.16
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@Masalahnya",
+     "impact",
+     0.4
+    ]
+   ]
+  },
+  {
+   "id": "kapsul-telur",
+   "kalimat": [
+    14
+   ],
+   "cerita": "Di dalam celah gelap ada kapsul telur, anak-anak kecoa kecil sudah berkeliaran di sekitarnya.",
+   "dunia": "dapur",
+   "cahaya": {
+    "dasar": "ruang_malam",
+    "k": 0.9
+   },
+   "ubah": {
+    "buang": [
+     "rak_toko1",
+     "meja1",
+     "kursi1",
+     "kursi2",
+     "kursi3",
+     "piring_nasi1",
+     "gelas_teh1"
+    ],
+    "tambah": [
+     [
+      "celah_gelap",
+      0,
+      -1.5,
+      0,
+      {
+       "s": 1.5
+      },
+      "celah1"
+     ],
+     [
+      "kapsul_telur",
+      0.05,
+      -0.55,
+      25,
+      {
+       "s": 1.35,
+       "anak": 9
+      },
+      "kapsul1"
+     ]
+    ]
+   },
+   "aktor": {},
+   "kamera": [
+    {
+     "jenis": "detail",
+     "target": [
+      "kapsul1"
+     ],
+     "sudut": -20,
+     "bingkai": 0.55,
+     "gerak": "orbit_kanan+maju",
+     "tinggi": 20,
+     "zum": [
+      [
+       "@puluhan",
+       1.14
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@kapsul",
+     "pop",
+     0.5
+    ],
+    [
+     "@puluhan",
+     "ding",
+     0.4
+    ]
+   ]
+  },
+  {
+   "id": "kaki-saluran",
+   "dari": 49.34,
+   "cerita": "Kaki kecoa baru saja melewati saluran kotor yang penuh sampah dan air keruh.",
+   "dunia": "kampung",
+   "cahaya": "mendung",
+   "ubah": {
+    "tambah": [
+     [
+      "saluran_banjir",
+      0,
+      -0.3,
+      0,
+      {
+       "s": 1.1,
+       "air": 0.36
+      },
+      "saluran1"
+     ],
+     [
+      "kecoa",
+      -1.15,
+      0.42,
+      82,
+      {
+       "s": 0.62,
+       "sederhana": 1
+      },
+      "kecoa1"
+     ]
+    ]
+   },
+   "aktor": {},
+   "gerak": {
+    "kecoa1": [
+     [
+      0,
+      -1.15,
+      0.42,
+      82
+     ],
+     [
+      1.4,
+      -0.15,
+      0.55,
+      88
+     ],
+     [
+      2.7,
+      0.95,
+      0.62,
+      85
+     ]
+    ]
+   },
+   "kamera": [
+    {
+     "jenis": "detail",
+     "target": [
+      "kecoa1"
+     ],
+     "sudut": -26,
+     "bingkai": 1.25,
+     "gerak": "ikuti+orbit_kanan",
+     "tinggi": 13,
+     "zum": [
+      [
+       "@kotor",
+       1.12
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@kotor",
+     "tuang_air",
+     0.45
+    ]
+   ]
+  },
+  {
+   "id": "jejak-meja",
+   "dari": 52.05,
+   "cerita": "Lalu kaki yang sama berjalan di atas meja makan, meninggalkan jejak bakteri di dekat piring dan sendok.",
+   "dunia": "dapur",
+   "cahaya": "ruang_siang",
+   "ubah": {
+    "tambah": [
+     [
+      "jejak_bakteri",
+      -0.05,
+      0.28,
+      12,
+      {
+       "s": 0.85,
+       "y": 0.6
+      },
+      "jejak1"
+     ],
+     [
+      "kecoa",
+      -0.55,
+      0.32,
+      78,
+      {
+       "s": 0.52
+      },
+      "kecoa1"
+     ]
+    ]
+   },
+   "aktor": {
+    "aku": {
+     "pemeran": "utama",
+     "di": [
+      1.15,
+      0.95,
+      -65
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": [
+         0.2,
+         0.1,
+         0
+        ],
+        "ikut": 1
+       }
+      ],
+      [
+       "@makan",
+       "tutup_hidung"
+      ]
+     ]
+    }
+   },
+   "gerak": {
+    "kecoa1": [
+     [
+      0,
+      -0.55,
+      0.32,
+      78,
+      0.6
+     ],
+     [
+      1,
+      0.05,
+      0.18,
+      85,
+      0.6
+     ],
+     [
+      1.95,
+      0.62,
+      0.05,
+      95,
+      0.6
+     ]
+    ]
+   },
+   "kamera": [
+    {
+     "jenis": "detail",
+     "target": [
+      "kecoa1"
+     ],
+     "sudut": 18,
+     "bingkai": 0.95,
+     "gerak": "ikuti+orbit_kiri",
+     "tinggi": 32,
+     "zum": [
+      [
+       "@meja",
+       1.12
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@meja",
+     "taruh_gelas",
+     0.45
+    ]
+   ]
+  },
+  {
+   "id": "ibu-tak-semprot",
+   "kalimat": [
+    16
+   ],
+   "cerita": "Ibu menggeleng, tidak ikut menyemprot kecoa terbang seperti bapak-bapak di belakangnya.",
+   "dunia": "kampung",
+   "cahaya": "pagi",
+   "ubah": {
+    "tambah": [
+     [
+      "kecoa",
+      -1.55,
+      -0.15,
+      85,
+      {
+       "s": 0.6,
+       "terbang": 1,
+       "sederhana": 1
+      },
+      "kecoaT"
+     ]
+    ]
+   },
+   "aktor": {
+    "ibu": {
+     "pemeran": "ibu_rumah",
+     "di": [
+      -0.25,
+      0.45,
+      12
+     ],
+     "wajah": "yakin",
+     "aksi": [
+      [
+       0,
+       "geleng"
+      ],
+      [
+       "@menyemprot",
+       "tolak"
+      ],
+      [
+       "@terbang",
+       "tunjuk"
+      ]
+     ]
+    },
+    "warga1": {
+     "pemeran": "bapak",
+     "di": [
+      1.05,
+      -0.35,
+      -35
+     ],
+     "wajah": "marah",
+     "aksi": [
+      [
+       0.15,
+       "pakai",
+       {
+        "benda": "kaleng1",
+        "klip": "semprot",
+        "lama": 1.9
+       }
+      ]
+     ]
+    }
+   },
+   "benda": {
+    "kaleng1": {
+     "aset": "kaleng_semprot",
+     "di": "warga1.r",
+     "skala": 1.2
+    }
+   },
+   "gerak": {
+    "kecoaT": [
+     [
+      0,
+      -1.55,
+      -0.15,
+      85,
+      1.55
+     ],
+     [
+      1,
+      -0.25,
+      0.25,
+      90,
+      1.75
+     ],
+     [
+      2,
+      1.05,
+      0.45,
+      88,
+      1.6
+     ]
+    ]
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "ibu"
+     ],
+     "sudut": -18,
+     "bingkai": 2.35,
+     "gerak": "orbit_kanan+maju",
+     "tinggi": 8,
+     "zum": [
+      [
+       "@terbang",
+       1.12
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@terbang",
+     "whoosh",
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "tutup-celah",
+   "dari": 57.18,
+   "cerita": "Ibu menutup celah persembunyian kecoa dengan papan, rapat sampai tidak ada jalan masuk.",
+   "dunia": "dapur",
+   "cahaya": "ruang_siang",
+   "ubah": {
+    "buang": [
+     "rak_toko1",
+     "meja1",
+     "kursi1",
+     "kursi2",
+     "kursi3",
+     "piring_nasi1",
+     "gelas_teh1"
+    ],
+    "tambah": [
+     [
+      "celah_gelap",
+      0.35,
+      -1.45,
+      0,
+      {
+       "s": 1.2
+      },
+      "celah1"
+     ],
+     [
+      "papan_tutup",
+      -0.55,
+      -0.85,
+      0,
+      {
+       "s": 1.15
+      },
+      "papan1"
+     ]
+    ]
+   },
+   "aktor": {
+    "ibu": {
+     "pemeran": "ibu_rumah",
+     "di": [
+      -0.35,
+      -0.35,
+      55
+     ],
+     "wajah": "yakin",
+     "aksi": [
+      [
+       0,
+       "sentuh",
+       {
+        "ke": [
+         0.1,
+         0.75,
+         -1.05
+        ],
+        "lama": 1.1
+       }
+      ],
+      [
+       "@celahnya",
+       "angguk"
+      ]
+     ]
+    }
+   },
+   "gerak": {
+    "papan1": [
+     [
+      0,
+      -0.55,
+      -0.85,
+      0
+     ],
+     [
+      0.55,
+      0.05,
+      -1.12,
+      0
+     ],
+     [
+      1.1,
+      0.35,
+      -1.18,
+      0
+     ]
+    ]
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "ibu",
+      "celah1"
+     ],
+     "sudut": 20,
+     "bingkai": 2.9,
+     "gerak": "orbit_kiri+maju",
+     "tinggi": 8,
+     "pinggir": 0.62
+    }
+   ],
+   "sfx": [
+    [
+     "@tutup",
+     "pintu_tutup",
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "keringkan-dapur",
+   "dari": 58.36,
+   "cerita": "Ibu mengelap dan mengeringkan meja dapur sampai bersih, jejak bakteri hilang.",
+   "dunia": "dapur",
+   "cahaya": "ruang_siang",
+   "aktor": {
+    "ibu": {
+     "pemeran": "ibu_rumah",
+     "di": [
+      0.9,
+      0.8,
+      135
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "pakai",
+       {
+        "benda": "lap1",
+        "klip": "setrika",
+        "lama": 1.15
+       }
+      ]
+     ]
+    },
+    "sari": {
+     "pemeran": "sari",
+     "di": [
+      -1.05,
+      0.75,
+      55
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "ibu",
+        "ikut": 1
+       }
+      ],
+      [
+       "@dapur",
+       "jempol"
+      ]
+     ]
+    }
+   },
+   "benda": {
+    "lap1": {
+     "aset": "kain_lap",
+     "di": "ibu.r",
+     "skala": 1.3
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "ibu"
+     ],
+     "sudut": 46,
+     "bingkai": 2.2,
+     "gerak": "orbit_kanan+maju",
+     "tinggi": 12
+    }
+   ],
+   "sfx": [
+    [
+     "@keringkan",
+     "swipe",
+     0.45
+    ]
+   ]
+  },
+  {
+   "id": "panggil-teknisi",
+   "dari": 59.5,
+   "cerita": "Ibu memanggil teknisi Rentokil. Teknisi berseragam merah datang membawa tangki semprot, Ibu menyambutnya.",
+   "dunia": "kampung",
+   "cahaya": "pagi",
+   "ubah": {
+    "tambah": [
+     [
+      "tangki_semprot",
+      1.55,
+      0.55,
+      -35,
+      {},
+      "tangki1"
+     ]
+    ]
+   },
+   "aktor": {
+    "ibu": {
+     "pemeran": "ibu_rumah",
+     "di": [
+      -0.55,
+      0.35,
+      55
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "panggil"
+      ],
+      [
+       "@teknisi",
+       "lambai"
+      ]
+     ]
+    },
+    "teknisi": {
+     "pemeran": "teknisi_rentokil",
+     "di": [
+      1.85,
+      0.35,
+      -88
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         0.35,
+         0.4,
+         -72
+        ],
+        "cepat": 1.7
+       }
+      ],
+      [
+       "@Rentokil",
+       "jempol"
+      ]
+     ]
+    },
+    "aku": {
+     "pemeran": "utama",
+     "di": [
+      -1.25,
+      0.95,
+      45
+     ],
+     "wajah": "gembira",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "teknisi",
+        "ikut": 1
+       }
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "lebar",
+     "target": [
+      "ibu",
+      "teknisi"
+     ],
+     "sudut": -14,
+     "bingkai": 3.5,
+     "gerak": "orbit_kanan+maju",
+     "tinggi": 9,
+     "pinggir": 0.62,
+     "zum": [
+      [
+       "@teknisi",
+       1.1
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@panggil",
+     "pop",
+     0.45
+    ],
+    [
+     "@Rentokil",
+     "ding",
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "warga-tenang",
+   "kalimat": [
+    18
+   ],
+   "tenang": 1,
+   "cerita": "Gang RT kembali tenang dan cerah. Warga berjalan santai, tidak ada lagi yang teriak.",
+   "dunia": "kampung",
+   "cahaya": "pagi",
+   "figuran": 6,
+   "aktor": {
+    "ibu": {
+     "pemeran": "ibu_rumah",
+     "di": [
+      0.15,
+      0.25,
+      10
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         0.55,
+         0.45,
+         35
+        ],
+        "cepat": 1
+       }
+      ]
+     ]
+    },
+    "sari": {
+     "pemeran": "sari",
+     "di": [
+      -0.75,
+      0.65,
+      40
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         -0.3,
+         0.8,
+         55
+        ],
+        "cepat": 1.1
+       }
+      ]
+     ]
+    },
+    "aku": {
+     "pemeran": "utama",
+     "di": [
+      1.15,
+      0.85,
+      -35
+     ],
+     "wajah": "puas",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "ibu",
+        "ikut": 1
+       }
+      ],
+      [
+       "@tenang",
+       "angguk"
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "lebar",
+     "target": [
+      "ibu"
+     ],
+     "sudut": 16,
+     "bingkai": 3.4,
+     "gerak": "orbit_kiri+maju",
+     "tinggi": 10
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "pak-rt-lemas",
+   "dari": 63.12,
+   "cerita": "Pak RT duduk lemas di pos ronda, Bu RT masih memegang sapu seperti senjata.",
+   "dunia": "kampung",
+   "cahaya": "pagi",
+   "ubah": {
+    "tambah": [
+     [
+      "kursi_kayu",
+      -0.55,
+      0.05,
+      12,
+      {},
+      "kursi1"
+     ]
+    ]
+   },
+   "aktor": {
+    "pakrt": {
+     "pemeran": "pak_rt",
+     "di": "kursi1.duduk",
+     "wajah": "datar",
+     "aksi": [
+      [
+       0,
+       "duduk",
+       {
+        "di": "kursi1.duduk",
+        "langsung": 1
+       }
+      ],
+      [
+       "@lemas",
+       "ngos_ngosan"
+      ]
+     ]
+    },
+    "burt": {
+     "pemeran": "bu_rt",
+     "di": [
+      0.35,
+      0.3,
+      -28
+     ],
+     "wajah": "tegang",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "pakrt",
+        "ikut": 1
+       }
+      ],
+      [
+       "@sapu",
+       "kacak_pinggang"
+      ]
+     ]
+    }
+   },
+   "benda": {
+    "sapu1": {
+     "aset": "sapu",
+     "di": "burt.r"
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "pakrt",
+      "burt"
+     ],
+     "sudut": -18,
+     "bingkai": 2.3,
+     "gerak": "orbit_kanan+maju",
+     "tinggi": 8,
+     "pinggir": 0.62,
+     "zum": [
+      [
+       "@lemas",
+       1.12
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@lemas",
+     "benda_jatuh",
+     0.4
+    ]
+   ]
+  },
+  {
+   "id": "sari-kecewa",
+   "dari": 66.18,
+   "cerita": "Sari kecewa, teman mainnya sudah hilang. Ibu menghiburnya.",
+   "dunia": "kampung",
+   "cahaya": "pagi",
+   "ubah": {
+    "tambah": [
+     [
+      "kecoa",
+      1.55,
+      0.95,
+      95,
+      {
+       "s": 0.46,
+       "sederhana": 1
+      },
+      "kecoa1"
+     ]
+    ]
+   },
+   "aktor": {
+    "sari": {
+     "pemeran": "sari",
+     "di": [
+      -0.25,
+      0.45,
+      25
+     ],
+     "wajah": "kecewa",
+     "aksi": [
+      [
+       0,
+       "sedih"
+      ],
+      [
+       "@hilang",
+       "usap_mata"
+      ]
+     ]
+    },
+    "ibu": {
+     "pemeran": "ibu_rumah",
+     "di": [
+      0.42,
+      0.3,
+      -35
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "sari",
+        "ikut": 1
+       }
+      ],
+      [
+       "@kecewa",
+       "tepuk"
+      ]
+     ]
+    }
+   },
+   "gerak": {
+    "kecoa1": [
+     [
+      0,
+      1.55,
+      0.95,
+      95
+     ],
+     [
+      1.1,
+      2.05,
+      1.05,
+      92
+     ],
+     [
+      2.2,
+      2.6,
+      1.15,
+      90
+     ]
+    ]
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "sari",
+      "ibu"
+     ],
+     "sudut": 14,
+     "bingkai": 2,
+     "gerak": "orbit_kiri+maju",
+     "tinggi": 7,
+     "pinggir": 0.62
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "id": "musim-hujan",
+   "kalimat": [
+    20
+   ],
+   "cerita": "Musim hujan datang lagi. Kecoa mendekati pintu rumah, teknisi Rentokil menghadangnya.",
+   "dunia": "perumahan",
+   "cahaya": "mendung",
+   "cuaca": "hujan",
+   "ubah": {
+    "buang": [
+     "mobil1",
+     "kucing1"
+    ],
+    "tambah": [
+     [
+      "kecoa",
+      -1.45,
+      0.85,
+      70,
+      {
+       "s": 0.72,
+       "sederhana": 1
+      },
+      "kecoa1"
+     ],
+     [
+      "kecoa",
+      -0.95,
+      1.25,
+      55,
+      {
+       "s": 0.6,
+       "sederhana": 1
+      },
+      "kecoa2"
+     ]
+    ]
+   },
+   "aktor": {
+    "teknisi": {
+     "pemeran": "teknisi_rentokil",
+     "di": [
+      0.25,
+      -0.55,
+      -18
+     ],
+     "wajah": "yakin",
+     "aksi": [
+      [
+       0,
+       "tolak"
+      ],
+      [
+       "@jangan",
+       "tunjuk"
+      ],
+      [
+       "@rumahmu",
+       "geleng"
+      ]
+     ]
+    },
+    "ibu": {
+     "pemeran": "ibu_rumah",
+     "di": [
+      1.05,
+      -0.35,
+      -40
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "teknisi",
+        "ikut": 1
+       }
+      ],
+      [
+       "@pindah",
+       "angguk"
+      ]
+     ]
+    }
+   },
+   "gerak": {
+    "kecoa1": [
+     [
+      0,
+      -1.45,
+      0.85,
+      70
+     ],
+     [
+      1.4,
+      -0.75,
+      0.55,
+      60
+     ],
+     [
+      2.7,
+      -0.35,
+      0.3,
+      45
+     ]
+    ],
+    "kecoa2": [
+     [
+      0,
+      -0.95,
+      1.25,
+      55
+     ],
+     [
+      1.4,
+      -0.35,
+      0.95,
+      50
+     ],
+     [
+      2.7,
+      0.05,
+      0.7,
+      40
+     ]
+    ]
+   },
+   "kamera": [
+    {
+     "jenis": "lebar",
+     "target": [
+      "teknisi"
+     ],
+     "sudut": -16,
+     "bingkai": 3.6,
+     "gerak": "orbit_kanan+maju",
+     "tinggi": 10,
+     "zum": [
+      [
+       "@jangan",
+       1.1
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@hujan",
+     "tuang_air",
+     0.45
+    ]
+   ]
+  },
+  {
+   "id": "lindungi-rumah",
+   "kalimat": [
+    21
+   ],
+   "cerita": "Teknisi menyemprot celah dan sudut dapur dengan terarah, Ibu memberi jempol.",
+   "dunia": "dapur",
+   "cahaya": "ruang_siang",
+   "ubah": {
+    "buang": [
+     "rak_toko1",
+     "kursi1",
+     "kursi2",
+     "kursi3"
+    ],
+    "tambah": [
+     [
+      "celah_gelap",
+      1.15,
+      -1.5,
+      -12,
+      {
+       "s": 0.95
+      },
+      "celah1"
+     ],
+     [
+      "tangki_semprot",
+      -1.25,
+      0.55,
+      35,
+      {},
+      "tangki1"
+     ]
+    ]
+   },
+   "aktor": {
+    "teknisi": {
+     "pemeran": "teknisi_rentokil",
+     "di": [
+      0.55,
+      -0.68,
+      55
+     ],
+     "wajah": "yakin",
+     "aksi": [
+      [
+       0,
+       "pakai",
+       {
+        "benda": "kaleng1",
+        "klip": "semprot",
+        "lama": 1.5
+       }
+      ]
+     ]
+    },
+    "ibu": {
+     "pemeran": "ibu_rumah",
+     "di": [
+      -1.35,
+      0.95,
+      45
+     ],
+     "wajah": "gembira",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "teknisi",
+        "ikut": 1
+       }
+      ],
+      [
+       "@rumahmu",
+       "jempol"
+      ]
+     ]
+    }
+   },
+   "benda": {
+    "kaleng1": {
+     "aset": "kaleng_semprot",
+     "di": "teknisi.r",
+     "skala": 1.6
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "teknisi"
+     ],
+     "sudut": -32,
+     "bingkai": 2.6,
+     "gerak": "orbit_kanan+maju",
+     "tinggi": 9
+    }
+   ],
+   "sfx": [
+    [
+     "@Lindungi",
+     "swipe",
+     0.45
+    ]
+   ]
+  },
+  {
+   "id": "cta-rentokil",
+   "kalimat": [
+    22
+   ],
+   "cerita": "Papan Rentokil.id di tengah gang. Teknisi, Ibu, Sari, dan Pak RT melambai; kecoa terakhir kabur menjauh.",
+   "dunia": "kampung",
+   "cahaya": "pagi",
+   "figuran": 4,
+   "ubah": {
+    "tambah": [
+     [
+      "papan_rentokil",
+      0,
+      -1.3,
+      0,
+      {
+       "s": 1.15
+      },
+      "papan1"
+     ],
+     [
+      "kecoa",
+      1.35,
+      0.95,
+      92,
+      {
+       "s": 0.5,
+       "sederhana": 1
+      },
+      "kecoa1"
+     ]
+    ]
+   },
+   "aktor": {
+    "teknisi": {
+     "pemeran": "teknisi_rentokil",
+     "di": [
+      -1.35,
+      0.15,
+      18
+     ],
+     "wajah": "gembira",
+     "aksi": [
+      [
+       0,
+       "lambai"
+      ],
+      [
+       0.9,
+       "jempol"
+      ]
+     ]
+    },
+    "ibu": {
+     "pemeran": "ibu_rumah",
+     "di": [
+      1.35,
+      0.15,
+      -18
+     ],
+     "wajah": "gembira",
+     "aksi": [
+      [
+       0.15,
+       "lambai"
+      ]
+     ]
+    },
+    "sari": {
+     "pemeran": "sari",
+     "di": [
+      0.55,
+      0.95,
+      -8
+     ],
+     "wajah": "tawa",
+     "aksi": [
+      [
+       0,
+       "riang",
+       {
+        "ke": [
+         0.3,
+         0.72,
+         0
+        ],
+        "cepat": 1.2
+       }
+      ],
+      [
+       0.8,
+       "sorak"
+      ]
+     ]
+    },
+    "pakrt": {
+     "pemeran": "pak_rt",
+     "di": [
+      -0.55,
+      0.95,
+      8
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0.25,
+       "lambai"
+      ]
+     ]
+    }
+   },
+   "gerak": {
+    "kecoa1": [
+     [
+      0,
+      1.35,
+      0.95,
+      92
+     ],
+     [
+      1.1,
+      2,
+      1.05,
+      90
+     ],
+     [
+      2.2,
+      2.7,
+      1.15,
+      90
+     ]
+    ]
+   },
+   "kamera": [
+    {
+     "jenis": "lebar",
+     "target": [
+      "papan1"
+     ],
+     "sudut": 0,
+     "bingkai": 4.7,
+     "gerak": "melesat+orbit_kanan",
+     "tinggi": 9,
+     "irama": "sentak",
+     "zum": [
+      [
+       0.25,
+       1.12
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     0.2,
+     "ding",
+     0.65
+    ],
+    [
+     1,
+     "pop",
+     0.45
+    ]
+   ]
+  }
+ ],
+ "thumbnail": null
+}
