@@ -60,7 +60,7 @@ function supra(A) {
   const rodaGrup = [];
   for (const s of [-1, 1]) for (const z of [1.45, -1.45]) {
     const w = G(s * 0.84, 0.37, z, g); rodaGrup.push(w);
-    add(tor(0.27, 0.105, Math.PI * 2, 128), S('', '#17171c', 0.85), 0, 0, 0, w, [0, Math.PI / 2, 0]);
+    add(new THREE.TorusGeometry(0.27, 0.105, 64, 128), S('', '#17171c', 0.85), 0, 0, 0, w, [0, Math.PI / 2, 0]);
     add(cy(0.19, 0.19, 0.05, 96), S('', '#8a8f99', 0.3, { m: 0.85, env: 1.4 }), 0, 0, 0, w, [0, 0, Math.PI / 2]);
     add(bx(0.07, 0.16, 0.1, 1, 0.02), S('', '#d8231c', 0.35), s * 0.03, 0.1, -0.13, w); // kaliper
     for (let i = 0; i < 5; i++) add(bx(0.055, 0.52, 0.085, 1, 0.02), S('', '#c9ccd4', 0.25, { m: 0.85, env: 1.5 }), s * 0.045, 0, 0, w, [i * Math.PI * 2 / 5, 0, 0]);
