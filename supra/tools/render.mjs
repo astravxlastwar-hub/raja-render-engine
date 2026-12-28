@@ -12,6 +12,8 @@
 import http from 'node:http'; import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import crypto from 'node:crypto';
 import { spawn, spawnSync } from 'node:child_process'; import { fileURLToPath } from 'node:url';
 const SINI = path.dirname(fileURLToPath(import.meta.url)), AKAR = fs.existsSync(path.join(SINI, 'web')) ? SINI : path.resolve(SINI, '..');
+// Aset biner (tekstur/font) disimpan sebagai .b64 di repo; pulihkan dulu sebelum render.
+{ const jalan = (d) => { for (const n of fs.readdirSync(d)) { const p = path.join(d, n); if (fs.statSync(p).isDirectory()) jalan(p); else if (n.endsWith('.b64')) { const t = p.slice(0, -4); if (!fs.existsSync(t)) fs.writeFileSync(t, Buffer.from(fs.readFileSync(p, 'utf8'), 'base64')); } } }; jalan(path.join(AKAR, 'web')); }
 const arg = (n) => { const i = process.argv.indexOf('--' + n); return i < 0 ? undefined : (process.argv[i + 1] || '').startsWith('--') || process.argv[i + 1] === undefined ? true : process.argv[i + 1]; };
 const MAC = process.platform === 'darwin', WIN = process.platform === 'win32', HOME = os.homedir();
 const mati = (m) => { console.error('\n✗ ' + m + '\n'); process.exit(1); };
