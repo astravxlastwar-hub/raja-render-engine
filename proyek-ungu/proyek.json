@@ -1,0 +1,4014 @@
+{
+ "judul": "Di Kota Ini, Semua Jadi Ungu",
+ "rasio": [
+  "9:16"
+ ],
+ "preview": {
+  "dari": 0,
+  "lama": 10
+ },
+ "subtitle": {
+  "on": true,
+  "maks": 5
+ },
+ "ekor": 0.9,
+ "adegan": [
+  {
+   "id": "hook-ungu",
+   "kalimat": [
+    0
+   ],
+   "cerita": "Kota serba ungu: rumah ungu, mobil ungu, warga ungu, aku baju hitam di tengah menoleh bingung.",
+   "dunia": "perumahan",
+   "cahaya": "pagi",
+   "ubah": {
+    "opsi": {
+     "rumah1": {
+      "warna": "#8b3fd9",
+      "aksen": "#5e2596"
+     },
+     "rumah2": {
+      "warna": "#a55eea"
+     },
+     "rumah3": {
+      "warna": "#7a34c4"
+     },
+     "mobil1": {
+      "warna": "#8b3fd9"
+     },
+     "pagar_besi1": {
+      "warna": "#8b3fd9"
+     },
+     "pagar_besi2": {
+      "warna": "#8b3fd9"
+     }
+    },
+    "tambah": [
+     [
+      "kucing",
+      1.15,
+      0.55,
+      20,
+      {
+       "warna": "#8b3fd9",
+       "perut": "#e6ccff",
+       "belang": "#5e2596"
+      },
+      "kucing1"
+     ],
+     [
+      "cipratan_ungu",
+      -0.6,
+      1.1,
+      0,
+      {
+       "s": 1.4
+      },
+      "ciprat1"
+     ]
+    ]
+   },
+   "aktor": {
+    "aku": {
+     "pemeran": "aku_hitam",
+     "di": [
+      -0.35,
+      0.75,
+      10
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         -0.35,
+         0.35,
+         0
+        ],
+        "cepat": 1.1
+       }
+      ],
+      [
+       "@ungu",
+       "angkat_bahu"
+      ]
+     ]
+    },
+    "w1": {
+     "pemeran": "warga_ungu",
+     "di": [
+      -1.7,
+      0.15,
+      55
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         -1.35,
+         -0.1,
+         45
+        ],
+        "cepat": 1.1
+       }
+      ],
+      [
+       0.6,
+       "lambai"
+      ]
+     ]
+    },
+    "w2": {
+     "pemeran": "warga_ungu2",
+     "di": [
+      1.75,
+      0.2,
+      -55
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         1.45,
+         -0.05,
+         -45
+        ],
+        "cepat": 1.1
+       }
+      ],
+      [
+       0.7,
+       "tepuk"
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "lebar",
+     "target": [
+      "aku"
+     ],
+     "sudut": -14,
+     "bingkai": 3.2,
+     "gerak": "orbit_kanan+maju",
+     "tinggi": 10,
+     "pinggir": 0.7,
+     "zum": [
+      [
+       "@ungu",
+       1.14
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@ungu",
+     "pop",
+     0.55
+    ]
+   ]
+  },
+  {
+   "id": "satu-hal",
+   "kalimat": [
+    1
+   ],
+   "cerita": "Satu ember cat ungu besar di jalan, cipratan ungu menyebar, aku menunjuknya curiga.",
+   "dunia": "jalan_kota",
+   "cahaya": "pagi",
+   "ubah": {
+    "tambah": [
+     [
+      "ember_cat",
+      0.35,
+      -0.9,
+      0,
+      {
+       "s": 1.7
+      },
+      "emberB"
+     ],
+     [
+      "cipratan_ungu",
+      0.35,
+      -0.35,
+      0,
+      {
+       "s": 1.8
+      },
+      "ciprat1"
+     ],
+     [
+      "pembatas_ungu",
+      -1.5,
+      -1.2,
+      12,
+      {},
+      "pembatas1"
+     ]
+    ]
+   },
+   "aktor": {
+    "aku": {
+     "pemeran": "aku_hitam",
+     "di": [
+      -1.35,
+      0.45,
+      60
+     ],
+     "wajah": "bingung",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "emberB",
+        "ikut": 1
+       }
+      ],
+      [
+       "@satu",
+       "tunjuk"
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "emberB"
+     ],
+     "sudut": 16,
+     "bingkai": 2.4,
+     "gerak": "orbit_kiri+maju",
+     "tinggi": 13,
+     "zum": [
+      [
+       "@hal",
+       1.15
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@satu",
+     "ding",
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "kecuali-aku",
+   "kalimat": [
+    2
+   ],
+   "cerita": "Kerumunan warga ungu melintas, aku satu-satunya baju hitam berdiri di tengah.",
+   "dunia": "jalan_kota",
+   "cahaya": "pagi",
+   "figuran": 6,
+   "ubah": {
+    "tambah": [
+     [
+      "pembatas_ungu",
+      1.6,
+      -1.3,
+      -10,
+      {},
+      "pembatas1"
+     ]
+    ]
+   },
+   "aktor": {
+    "aku": {
+     "pemeran": "aku_hitam",
+     "di": [
+      0,
+      0.35,
+      0
+     ],
+     "wajah": "datar",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         0,
+         0.05,
+         0
+        ],
+        "cepat": 1
+       }
+      ],
+      [
+       "@aku",
+       "tunjuk"
+      ]
+     ]
+    },
+    "w1": {
+     "pemeran": "warga_ungu",
+     "di": [
+      -1.6,
+      -0.5,
+      80
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         0.9,
+         -0.7,
+         90
+        ],
+        "cepat": 1.5
+       }
+      ]
+     ]
+    },
+    "w2": {
+     "pemeran": "warga_ungu2",
+     "di": [
+      1.7,
+      -0.9,
+      -80
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         -1,
+         -1.05,
+         -90
+        ],
+        "cepat": 1.5
+       }
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "aku"
+     ],
+     "sudut": -10,
+     "bingkai": 2.4,
+     "gerak": "orbit_kanan+maju",
+     "tinggi": 8,
+     "zum": [
+      [
+       "@aku",
+       1.16
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@aku",
+     "pop",
+     0.55
+    ]
+   ]
+  },
+  {
+   "id": "kemarin-normal",
+   "kalimat": [
+    3
+   ],
+   "cerita": "Kilas balik kemarin: rumah dan mobil warna normal, aku santai melambai.",
+   "dunia": "perumahan",
+   "cahaya": "sore",
+   "aktor": {
+    "aku": {
+     "pemeran": "aku_hitam",
+     "di": [
+      -0.4,
+      0.5,
+      15
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         -0.4,
+         0.15,
+         5
+        ],
+        "cepat": 1
+       }
+      ],
+      [
+       "@normal",
+       "jempol"
+      ]
+     ]
+    },
+    "w1": {
+     "pemeran": "teman",
+     "di": [
+      1.2,
+      0.1,
+      -40
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "lambai"
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "lebar",
+     "target": [
+      "aku"
+     ],
+     "sudut": 14,
+     "bingkai": 3,
+     "gerak": "orbit_kiri+maju",
+     "tinggi": 9,
+     "pinggir": 0.65,
+     "zum": [
+      [
+       "@normal",
+       1.12
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@normal",
+     "pop",
+     0.4
+    ]
+   ]
+  },
+  {
+   "id": "bangun-kerja",
+   "kalimat": [
+    4
+   ],
+   "cerita": "Pagi ini aku bangun dari ranjang, siap berangkat kerja.",
+   "dunia": "kamar",
+   "cahaya": "ruang_siang",
+   "aktor": {
+    "aku": {
+     "pemeran": "aku_hitam",
+     "di": [
+      0.35,
+      -0.9,
+      0
+     ],
+     "wajah": "datar",
+     "aksi": [
+      [
+       0,
+       "duduk",
+       {
+        "di": "ranjang1.duduk",
+        "langsung": 1
+       }
+      ],
+      [
+       "@bangun",
+       "berdiri"
+      ],
+      [
+       "@berangkat",
+       "jalan",
+       {
+        "ke": [
+         -0.7,
+         0.3,
+         55
+        ],
+        "cepat": 1.4
+       }
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "aku"
+     ],
+     "sudut": -16,
+     "bingkai": 2.5,
+     "gerak": "orbit_kanan+maju",
+     "tinggi": 9,
+     "zum": [
+      [
+       "@bangun",
+       1.13
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@Pagi",
+     "ding",
+     0.45
+    ]
+   ]
+  },
+  {
+   "id": "kaget",
+   "kalimat": [
+    5
+   ],
+   "cerita": "Close-up aku kaget di depan pintu, cahaya ungu menyembur dari luar.",
+   "dunia": "perumahan",
+   "cahaya": "pagi",
+   "ubah": {
+    "opsi": {
+     "rumah1": {
+      "warna": "#8b3fd9",
+      "aksen": "#5e2596"
+     }
+    },
+    "tambah": [
+     [
+      "cipratan_ungu",
+      0,
+      0.9,
+      0,
+      {
+       "s": 1.6
+      },
+      "ciprat1"
+     ]
+    ]
+   },
+   "aktor": {
+    "aku": {
+     "pemeran": "aku_hitam",
+     "di": [
+      -0.4,
+      -0.6,
+      0
+     ],
+     "wajah": "syok",
+     "aksi": [
+      [
+       0,
+       "mundur",
+       {
+        "ke": [
+         -0.4,
+         -0.25,
+         0
+        ],
+        "cepat": 1.2
+       }
+      ],
+      [
+       "@Kaget",
+       "kaget"
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "dekat",
+     "target": [
+      "aku"
+     ],
+     "sudut": 8,
+     "bingkai": 1.9,
+     "gerak": "melesat+maju",
+     "tinggi": 7,
+     "zum": [
+      [
+       "@Kaget",
+       1.2
+      ]
+     ],
+     "hentak": [
+      [
+       "@Kaget",
+       0.5
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@Kaget",
+     "impact",
+     0.6
+    ]
+   ]
+  },
+  {
+   "id": "rumah-ungu",
+   "kalimat": [
+    6
+   ],
+   "cerita": "Rumahku ungu seluruhnya, aku menunjuk dari halaman.",
+   "dunia": "perumahan",
+   "cahaya": "pagi",
+   "ubah": {
+    "opsi": {
+     "rumah1": {
+      "warna": "#8b3fd9",
+      "aksen": "#5e2596"
+     },
+     "pagar_besi1": {
+      "warna": "#8b3fd9"
+     },
+     "pagar_besi2": {
+      "warna": "#8b3fd9"
+     }
+    }
+   },
+   "aktor": {
+    "aku": {
+     "pemeran": "aku_hitam",
+     "di": [
+      -1.5,
+      1.6,
+      45
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "rumah1",
+        "ikut": 1
+       }
+      ],
+      [
+       "@ungu",
+       "tunjuk"
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "lebar",
+     "target": [
+      "rumah1"
+     ],
+     "sudut": -16,
+     "bingkai": 3.4,
+     "gerak": "orbit_kanan+maju",
+     "tinggi": 11,
+     "pinggir": 0.7,
+     "zum": [
+      [
+       "@ungu",
+       1.13
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@ungu",
+     "pop",
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "mobil-wali",
+   "kalimat": [
+    7
+   ],
+   "cerita": "Mobil wali kota ungu melintas pelan di jalan perumahan.",
+   "dunia": "perumahan",
+   "cahaya": "pagi",
+   "ubah": {
+    "opsi": {
+     "rumah1": {
+      "warna": "#a55eea"
+     },
+     "mobil1": {
+      "warna": "#8b3fd9"
+     }
+    }
+   },
+   "aktor": {
+    "wali": {
+     "pemeran": "wali_ungu",
+     "di": [
+      2.3,
+      -2,
+      0
+     ],
+     "wajah": "yakin",
+     "aksi": [
+      [
+       0,
+       "duduk",
+       {
+        "di": "mobil1.pengemudi",
+        "langsung": 1
+       }
+      ]
+     ]
+    },
+    "aku": {
+     "pemeran": "aku_hitam",
+     "di": [
+      -1.6,
+      1.5,
+      55
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "mobil1",
+        "ikut": 1
+       }
+      ],
+      [
+       "@ungu",
+       "tunjuk"
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "mobil1"
+     ],
+     "sudut": 18,
+     "bingkai": 2.8,
+     "gerak": "orbit_kiri+maju",
+     "tinggi": 9,
+     "pinggir": 0.65,
+     "zum": [
+      [
+       "@ungu",
+       1.13
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@Mobil",
+     "mobil_lewat",
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "baju-wali",
+   "kalimat": [
+    8
+   ],
+   "cerita": "Wali kota turun dari mobil ungu, bajunya ungu, melambai bangga.",
+   "dunia": "perumahan",
+   "cahaya": "pagi",
+   "ubah": {
+    "opsi": {
+     "mobil1": {
+      "warna": "#8b3fd9"
+     }
+    }
+   },
+   "aktor": {
+    "wali": {
+     "pemeran": "wali_ungu",
+     "di": [
+      1.15,
+      -0.7,
+      -30
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         0.85,
+         -0.45,
+         -20
+        ],
+        "cepat": 1.1
+       }
+      ],
+      [
+       "@ungu",
+       "lambai"
+      ]
+     ]
+    },
+    "aku": {
+     "pemeran": "aku_hitam",
+     "di": [
+      -1.35,
+      1.4,
+      55
+     ],
+     "wajah": "bingung",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "wali",
+        "ikut": 1
+       }
+      ],
+      [
+       "@ungu",
+       "angkat_bahu"
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "wali"
+     ],
+     "sudut": -18,
+     "bingkai": 2.3,
+     "gerak": "orbit_kanan+maju",
+     "tinggi": 8,
+     "zum": [
+      [
+       "@ungu",
+       1.14
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@ungu",
+     "pop",
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "kucing-ungu",
+   "kalimat": [
+    9
+   ],
+   "cerita": "Kucingku duduk di teras, bulunya ungu seluruhnya.",
+   "dunia": "perumahan",
+   "cahaya": "pagi",
+   "ubah": {
+    "opsi": {
+     "rumah1": {
+      "warna": "#a55eea"
+     }
+    },
+    "tambah": [
+     [
+      "kucing",
+      0.25,
+      -0.55,
+      15,
+      {
+       "warna": "#8b3fd9",
+       "perut": "#e6ccff",
+       "belang": "#5e2596",
+       "s": 1.5
+      },
+      "kucing1"
+     ]
+    ]
+   },
+   "aktor": {
+    "aku": {
+     "pemeran": "aku_hitam",
+     "di": [
+      -1.15,
+      0.55,
+      55
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "jongkok"
+      ],
+      [
+       "@ungu",
+       "tunjuk"
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "detail",
+     "target": [
+      "kucing1"
+     ],
+     "sudut": 14,
+     "bingkai": 1.7,
+     "gerak": "orbit_kiri+maju",
+     "tinggi": 12,
+     "zum": [
+      [
+       "@ungu",
+       1.16
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@Kucingku",
+     "pop",
+     0.55
+    ]
+   ]
+  },
+  {
+   "id": "kucing-menatap",
+   "kalimat": [
+    10
+   ],
+   "cerita": "Close-up kucing ungu menatapku menyalahkan, aku mengangkat bahu.",
+   "dunia": "perumahan",
+   "cahaya": "pagi",
+   "ubah": {
+    "tambah": [
+     [
+      "kucing",
+      0.35,
+      -0.5,
+      0,
+      {
+       "warna": "#8b3fd9",
+       "perut": "#e6ccff",
+       "belang": "#5e2596",
+       "s": 1.8
+      },
+      "kucing1"
+     ]
+    ]
+   },
+   "aktor": {
+    "aku": {
+     "pemeran": "aku_hitam",
+     "di": [
+      -0.95,
+      0.45,
+      50
+     ],
+     "wajah": "kecewa",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "kucing1",
+        "ikut": 1
+       }
+      ],
+      [
+       "@salahku",
+       "angkat_bahu"
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "detail",
+     "target": [
+      "kucing1"
+     ],
+     "sudut": -12,
+     "bingkai": 1.45,
+     "gerak": "maju",
+     "tinggi": 10,
+     "zum": [
+      [
+       "@menatapku",
+       1.16
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@salahku",
+     "ding",
+     0.45
+    ]
+   ]
+  },
+  {
+   "id": "pembatas-ungu",
+   "kalimat": [
+    11
+   ],
+   "cerita": "Di jalan kota, pembatasnya ungu-putih berderet.",
+   "dunia": "jalan_kota",
+   "cahaya": "siang",
+   "ubah": {
+    "buang": [
+     "lampu_lalin1"
+    ],
+    "tambah": [
+     [
+      "pembatas_ungu",
+      -0.9,
+      -1.2,
+      8,
+      {},
+      "pembatas1"
+     ],
+     [
+      "pembatas_ungu",
+      0.65,
+      -1.35,
+      -6,
+      {},
+      "pembatas2"
+     ],
+     [
+      "pembatas_ungu",
+      2.1,
+      -1.5,
+      10,
+      {},
+      "pembatas3"
+     ]
+    ]
+   },
+   "aktor": {
+    "aku": {
+     "pemeran": "aku_hitam",
+     "di": [
+      -1.8,
+      0.55,
+      65
+     ],
+     "wajah": "bingung",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         -1.35,
+         0.2,
+         55
+        ],
+        "cepat": 1.2
+       }
+      ],
+      [
+       "@ungu",
+       "tunjuk"
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "pembatas2"
+     ],
+     "sudut": 18,
+     "bingkai": 2.7,
+     "gerak": "orbit_kanan+maju",
+     "tinggi": 10,
+     "pinggir": 0.65,
+     "zum": [
+      [
+       "@ungu",
+       1.13
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@ungu",
+     "pop",
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "lampu-ungu",
+   "kalimat": [
+    12
+   ],
+   "cerita": "Lampu merahnya juga ungu menyala terang di perempatan.",
+   "dunia": "jalan_kota",
+   "cahaya": "siang",
+   "ubah": {
+    "buang": [
+     "lampu_lalin1"
+    ],
+    "tambah": [
+     [
+      "lampu_ungu",
+      0.9,
+      -1.5,
+      0,
+      {},
+      "lampu1"
+     ],
+     [
+      "pembatas_ungu",
+      -1.4,
+      -1.3,
+      10,
+      {},
+      "pembatas1"
+     ]
+    ]
+   },
+   "aktor": {
+    "aku": {
+     "pemeran": "aku_hitam",
+     "di": [
+      -1.25,
+      0.5,
+      50
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "lampu1",
+        "ikut": 1
+       }
+      ],
+      [
+       "@ungu",
+       "tunjuk_atas"
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "lampu1"
+     ],
+     "sudut": -16,
+     "bingkai": 2.5,
+     "gerak": "orbit_kiri+maju",
+     "tinggi": 14,
+     "zum": [
+      [
+       "@ungu",
+       1.15
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@ungu",
+     "ding",
+     0.55
+    ]
+   ]
+  },
+  {
+   "id": "kendaraan-berhenti",
+   "kalimat": [
+    13
+   ],
+   "cerita": "Mobil dan motor ungu berhenti semua di depan lampu ungu.",
+   "dunia": "jalan_kota",
+   "cahaya": "siang",
+   "ubah": {
+    "buang": [
+     "lampu_lalin1"
+    ],
+    "tambah": [
+     [
+      "lampu_ungu",
+      1.9,
+      -1.7,
+      0,
+      {},
+      "lampu1"
+     ],
+     [
+      "mobil",
+      -0.55,
+      -1.15,
+      90,
+      {
+       "warna": "#8b3fd9"
+      },
+      "mobilU"
+     ],
+     [
+      "motor_matic",
+      0.95,
+      -0.35,
+      90,
+      {
+       "warna": "#a55eea"
+      },
+      "motorU"
+     ],
+     [
+      "mobil",
+      -2.3,
+      -0.2,
+      90,
+      {
+       "warna": "#7a34c4"
+      },
+      "mobilU2"
+     ]
+    ]
+   },
+   "aktor": {
+    "w1": {
+     "pemeran": "warga_ungu",
+     "di": [
+      0.95,
+      -0.35,
+      90
+     ],
+     "wajah": "datar",
+     "aksi": [
+      [
+       0,
+       "duduk",
+       {
+        "di": "motorU.depan",
+        "langsung": 1
+       }
+      ]
+     ]
+    },
+    "aku": {
+     "pemeran": "aku_hitam",
+     "di": [
+      -1.7,
+      1,
+      60
+     ],
+     "wajah": "bingung",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "lampu1",
+        "ikut": 1
+       }
+      ],
+      [
+       "@berhenti",
+       "angkat_bahu"
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "lebar",
+     "target": [
+      "mobilU",
+      "lampu1"
+     ],
+     "sudut": 16,
+     "bingkai": 3.2,
+     "gerak": "orbit_kanan+maju",
+     "tinggi": 11,
+     "pinggir": 0.7,
+     "zum": [
+      [
+       "@berhenti",
+       1.12
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@berhenti",
+     "klakson_motor",
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "nggak-tahu-jalan",
+   "kalimat": [
+    14
+   ],
+   "cerita": "Pengendara ungu saling menoleh bingung, tidak ada yang tahu kapan boleh jalan.",
+   "dunia": "jalan_kota",
+   "cahaya": "siang",
+   "ubah": {
+    "buang": [
+     "lampu_lalin1"
+    ],
+    "tambah": [
+     [
+      "lampu_ungu",
+      1.6,
+      -1.8,
+      0,
+      {},
+      "lampu1"
+     ],
+     [
+      "motor_matic",
+      -0.5,
+      -0.7,
+      90,
+      {
+       "warna": "#8b3fd9"
+      },
+      "motorU"
+     ],
+     [
+      "motor_matic",
+      0.75,
+      -1.15,
+      90,
+      {
+       "warna": "#a55eea"
+      },
+      "motorU2"
+     ]
+    ]
+   },
+   "aktor": {
+    "w1": {
+     "pemeran": "warga_ungu",
+     "di": [
+      -0.5,
+      -0.7,
+      90
+     ],
+     "wajah": "bingung",
+     "aksi": [
+      [
+       0,
+       "duduk",
+       {
+        "di": "motorU.depan",
+        "langsung": 1
+       }
+      ],
+      [
+       0.4,
+       "angkat_bahu"
+      ]
+     ]
+    },
+    "w2": {
+     "pemeran": "warga_ungu2",
+     "di": [
+      0.75,
+      -1.15,
+      90
+     ],
+     "wajah": "bingung",
+     "aksi": [
+      [
+       0,
+       "duduk",
+       {
+        "di": "motorU2.depan",
+        "langsung": 1
+       }
+      ],
+      [
+       0.6,
+       "garuk"
+      ]
+     ]
+    },
+    "aku": {
+     "pemeran": "aku_hitam",
+     "di": [
+      -1.75,
+      0.75,
+      60
+     ],
+     "wajah": "datar",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "lampu1",
+        "ikut": 1
+       }
+      ],
+      [
+       "@jalan",
+       "geleng"
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "w1",
+      "w2"
+     ],
+     "sudut": -18,
+     "bingkai": 2.7,
+     "gerak": "orbit_kiri+maju",
+     "tinggi": 9,
+     "pinggir": 0.65,
+     "zum": [
+      [
+       "@jalan",
+       1.13
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@tahu",
+     "pop",
+     0.45
+    ]
+   ]
+  },
+  {
+   "id": "nasi-ungu",
+   "kalimat": [
+    15
+   ],
+   "cerita": "Ibu warung menyajikan piring nasi ungu mengepul dari warung ungu.",
+   "dunia": "kampung",
+   "cahaya": "pagi",
+   "ubah": {
+    "buang": [
+     "warung1"
+    ],
+    "tambah": [
+     [
+      "warung_nasi",
+      0.7,
+      -2.3,
+      0,
+      {
+       "ungu": 1
+      },
+      "warungU"
+     ]
+    ]
+   },
+   "aktor": {
+    "ibu": {
+     "pemeran": "ibu_ungu",
+     "di": [
+      0.7,
+      -1.15,
+      0
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         0.45,
+         -0.75,
+         -15
+        ],
+        "cepat": 1.1
+       }
+      ],
+      [
+       "@ungu",
+       "jelaskan"
+      ]
+     ]
+    },
+    "aku": {
+     "pemeran": "aku_hitam",
+     "di": [
+      -1.25,
+      0.45,
+      50
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "ibu",
+        "ikut": 1
+       }
+      ],
+      [
+       "@ungu",
+       "tunjuk"
+      ]
+     ]
+    }
+   },
+   "benda": {
+    "nasi1": {
+     "aset": "nasi_ungu",
+     "di": "ibu.r",
+     "skala": 1.3
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "ibu"
+     ],
+     "sudut": -16,
+     "bingkai": 2.4,
+     "gerak": "orbit_kanan+maju",
+     "tinggi": 9,
+     "zum": [
+      [
+       "@ungu",
+       1.14
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@nasi",
+     "ding",
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "pakrt-keliling",
+   "kalimat": [
+    16
+   ],
+   "cerita": "Pak RT keliling jalan membawa ember cat ungu dan kuas.",
+   "dunia": "kampung",
+   "cahaya": "pagi",
+   "aktor": {
+    "rt": {
+     "pemeran": "pakrt_ungu",
+     "di": [
+      -2,
+      0.35,
+      85
+     ],
+     "wajah": "yakin",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         0.4,
+         0.05,
+         90
+        ],
+        "cepat": 1.7
+       }
+      ],
+      [
+       "@cat",
+       "lambai"
+      ]
+     ]
+    },
+    "aku": {
+     "pemeran": "aku_hitam",
+     "di": [
+      1.65,
+      0.75,
+      -55
+     ],
+     "wajah": "bingung",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "rt",
+        "ikut": 1
+       }
+      ]
+     ]
+    }
+   },
+   "benda": {
+    "ember1": {
+     "aset": "ember_cat",
+     "di": "rt.l",
+     "skala": 1
+    },
+    "kuas1": {
+     "aset": "kuas_cat",
+     "di": "rt.r",
+     "skala": 1.25
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "rt"
+     ],
+     "sudut": -20,
+     "bingkai": 2.6,
+     "gerak": "ikuti+orbit_kanan",
+     "tinggi": 8,
+     "zum": [
+      [
+       "@cat",
+       1.13
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@keliling",
+     "langkah_keras",
+     0.45
+    ]
+   ]
+  },
+  {
+   "id": "yang-belum-dicat",
+   "kalimat": [
+    17
+   ],
+   "cerita": "Pak RT mengecat tiang yang belum ungu, cipratan cat beterbangan.",
+   "dunia": "kampung",
+   "cahaya": "pagi",
+   "ubah": {
+    "tambah": [
+     [
+      "cipratan_ungu",
+      -0.4,
+      -0.6,
+      0,
+      {
+       "s": 1.3
+      },
+      "ciprat1"
+     ]
+    ]
+   },
+   "aktor": {
+    "rt": {
+     "pemeran": "pakrt_ungu",
+     "di": [
+      -0.85,
+      -0.15,
+      60
+     ],
+     "wajah": "yakin",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": [
+         -0.4,
+         -1.6,
+         0
+        ],
+        "ikut": 1
+       }
+      ],
+      [
+       "@dicat",
+       "jelaskan"
+      ]
+     ]
+    },
+    "aku": {
+     "pemeran": "aku_hitam",
+     "di": [
+      1.4,
+      0.7,
+      -50
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "rt",
+        "ikut": 1
+       }
+      ],
+      [
+       "@dicat",
+       "tunjuk"
+      ]
+     ]
+    }
+   },
+   "benda": {
+    "ember1": {
+     "aset": "ember_cat",
+     "di": "rt.l",
+     "skala": 1
+    },
+    "kuas1": {
+     "aset": "kuas_cat",
+     "di": "rt.r",
+     "skala": 1.25
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "rt"
+     ],
+     "sudut": 18,
+     "bingkai": 2.4,
+     "gerak": "orbit_kiri+maju",
+     "tinggi": 9,
+     "zum": [
+      [
+       "@dicat",
+       1.14
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@dicat",
+     "swipe",
+     0.55
+    ]
+   ]
+  },
+  {
+   "id": "pagar-dicat",
+   "kalimat": [
+    18
+   ],
+   "cerita": "Pagar rumah dicat ungu oleh Pak RT, separuh pagar berubah ungu.",
+   "dunia": "perumahan",
+   "cahaya": "pagi",
+   "ubah": {
+    "opsi": {
+     "pagar_besi1": {
+      "warna": "#8b3fd9"
+     },
+     "rumah1": {
+      "warna": "#a55eea"
+     }
+    }
+   },
+   "aktor": {
+    "rt": {
+     "pemeran": "pakrt_ungu",
+     "di": [
+      -3.4,
+      0.55,
+      35
+     ],
+     "wajah": "yakin",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         -3.15,
+         0.3,
+         25
+        ],
+        "cepat": 1.2
+       }
+      ],
+      [
+       "@dicat",
+       "jelaskan"
+      ]
+     ]
+    },
+    "aku": {
+     "pemeran": "aku_hitam",
+     "di": [
+      -1.2,
+      0.9,
+      35
+     ],
+     "wajah": "bingung",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "rt",
+        "ikut": 1
+       }
+      ]
+     ]
+    }
+   },
+   "benda": {
+    "ember1": {
+     "aset": "ember_cat",
+     "di": "rt.l",
+     "skala": 1
+    },
+    "kuas1": {
+     "aset": "kuas_cat",
+     "di": "rt.r",
+     "skala": 1.25
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "rt",
+      "pagar_besi1"
+     ],
+     "sudut": -16,
+     "bingkai": 2.8,
+     "gerak": "orbit_kanan+maju",
+     "tinggi": 9,
+     "pinggir": 0.68,
+     "zum": [
+      [
+       "@dicat",
+       1.13
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@dicat",
+     "swipe",
+     0.55
+    ]
+   ]
+  },
+  {
+   "id": "motor-dicat",
+   "kalimat": [
+    19
+   ],
+   "cerita": "Motor warga dicat ungu, pemiliknya pasrah mengangkat bahu.",
+   "dunia": "kampung",
+   "cahaya": "pagi",
+   "ubah": {
+    "tambah": [
+     [
+      "motor_matic",
+      0.55,
+      -0.85,
+      35,
+      {
+       "warna": "#8b3fd9"
+      },
+      "motorU"
+     ],
+     [
+      "cipratan_ungu",
+      0.55,
+      -0.3,
+      0,
+      {
+       "s": 1.2
+      },
+      "ciprat1"
+     ]
+    ]
+   },
+   "aktor": {
+    "rt": {
+     "pemeran": "pakrt_ungu",
+     "di": [
+      -0.35,
+      -0.25,
+      65
+     ],
+     "wajah": "yakin",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "motorU",
+        "ikut": 1
+       }
+      ],
+      [
+       "@dicat",
+       "jelaskan"
+      ]
+     ]
+    },
+    "w1": {
+     "pemeran": "warga_ungu",
+     "di": [
+      1.55,
+      -0.3,
+      -50
+     ],
+     "wajah": "kecewa",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "motorU",
+        "ikut": 1
+       }
+      ],
+      [
+       "@dicat",
+       "angkat_bahu"
+      ]
+     ]
+    }
+   },
+   "benda": {
+    "ember1": {
+     "aset": "ember_cat",
+     "di": "rt.l",
+     "skala": 1
+    },
+    "kuas1": {
+     "aset": "kuas_cat",
+     "di": "rt.r",
+     "skala": 1.25
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "motorU"
+     ],
+     "sudut": 18,
+     "bingkai": 2.5,
+     "gerak": "orbit_kiri+maju",
+     "tinggi": 9,
+     "zum": [
+      [
+       "@dicat",
+       1.14
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@dicat",
+     "swipe",
+     0.55
+    ]
+   ]
+  },
+  {
+   "id": "tetangga-dicat",
+   "kalimat": [
+    20
+   ],
+   "cerita": "Tetanggaku tidur di teras, Pak RT mengecat bajunya ungu, dia tetap tidur.",
+   "dunia": "perumahan",
+   "cahaya": "pagi",
+   "ubah": {
+    "opsi": {
+     "rumah1": {
+      "warna": "#a55eea"
+     }
+    },
+    "tambah": [
+     [
+      "bangku_taman",
+      0.5,
+      -1.35,
+      0,
+      {},
+      "bangkuT"
+     ],
+     [
+      "cipratan_ungu",
+      0.5,
+      -0.75,
+      0,
+      {
+       "s": 1.1
+      },
+      "ciprat1"
+     ]
+    ]
+   },
+   "aktor": {
+    "tet": {
+     "pemeran": "tetangga",
+     "di": [
+      0.5,
+      -1.35,
+      90
+     ],
+     "wajah": "datar",
+     "aksi": [
+      [
+       0,
+       "tidur",
+       {
+        "di": "bangkuT.duduk",
+        "langsung": 1
+       }
+      ]
+     ]
+    },
+    "rt": {
+     "pemeran": "pakrt_ungu",
+     "di": [
+      -0.45,
+      -0.65,
+      65
+     ],
+     "wajah": "yakin",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "tet",
+        "ikut": 1
+       }
+      ],
+      [
+       "@dicat",
+       "jelaskan"
+      ]
+     ]
+    },
+    "aku": {
+     "pemeran": "aku_hitam",
+     "di": [
+      -1.7,
+      1.5,
+      60
+     ],
+     "wajah": "syok",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "tet",
+        "ikut": 1
+       }
+      ],
+      [
+       "@dicat",
+       "tunjuk"
+      ]
+     ]
+    }
+   },
+   "benda": {
+    "ember1": {
+     "aset": "ember_cat",
+     "di": "rt.l",
+     "skala": 1
+    },
+    "kuas1": {
+     "aset": "kuas_cat",
+     "di": "rt.r",
+     "skala": 1.25
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "tet",
+      "rt"
+     ],
+     "sudut": -18,
+     "bingkai": 2.7,
+     "gerak": "orbit_kanan+maju",
+     "tinggi": 10,
+     "pinggir": 0.65,
+     "zum": [
+      [
+       "@dicat",
+       1.13
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@tidur",
+     "pop",
+     0.4
+    ],
+    [
+     "@dicat",
+     "swipe",
+     0.55
+    ]
+   ]
+  },
+  {
+   "id": "baju-hitam",
+   "kalimat": [
+    21
+   ],
+   "cerita": "Aku sendirian pakai baju hitam di antara warga serba ungu.",
+   "dunia": "jalan_kota",
+   "cahaya": "siang",
+   "figuran": 5,
+   "ubah": {
+    "buang": [
+     "lampu_lalin1"
+    ],
+    "tambah": [
+     [
+      "pembatas_ungu",
+      1.7,
+      -1.4,
+      -8,
+      {},
+      "pembatas1"
+     ]
+    ]
+   },
+   "aktor": {
+    "aku": {
+     "pemeran": "aku_hitam",
+     "di": [
+      0,
+      0.4,
+      0
+     ],
+     "wajah": "datar",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         0,
+         0.1,
+         0
+        ],
+        "cepat": 1
+       }
+      ],
+      [
+       "@hitam",
+       "tunjuk"
+      ]
+     ]
+    },
+    "w1": {
+     "pemeran": "warga_ungu",
+     "di": [
+      -1.25,
+      -0.35,
+      45
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "aku",
+        "ikut": 1
+       }
+      ]
+     ]
+    },
+    "w2": {
+     "pemeran": "warga_ungu2",
+     "di": [
+      1.3,
+      -0.4,
+      -45
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "aku",
+        "ikut": 1
+       }
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "aku"
+     ],
+     "sudut": -10,
+     "bingkai": 2.4,
+     "gerak": "orbit_kiri+maju",
+     "tinggi": 8,
+     "zum": [
+      [
+       "@hitam",
+       1.16
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@hitam",
+     "impact",
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "semua-menoleh",
+   "kalimat": [
+    22
+   ],
+   "cerita": "Semua warga ungu menoleh serempak ke arahku.",
+   "dunia": "jalan_kota",
+   "cahaya": "siang",
+   "figuran": 6,
+   "aktor": {
+    "aku": {
+     "pemeran": "aku_hitam",
+     "di": [
+      0,
+      0.45,
+      0
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "mundur",
+       {
+        "ke": [
+         0,
+         0.75,
+         0
+        ],
+        "cepat": 1.1
+       }
+      ]
+     ]
+    },
+    "w1": {
+     "pemeran": "warga_ungu",
+     "di": [
+      -1.5,
+      -0.5,
+      70
+     ],
+     "wajah": "datar",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "aku",
+        "ikut": 1
+       }
+      ],
+      [
+       "@menoleh",
+       "tunjuk"
+      ]
+     ]
+    },
+    "w2": {
+     "pemeran": "warga_ungu2",
+     "di": [
+      1.55,
+      -0.55,
+      -70
+     ],
+     "wajah": "datar",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "aku",
+        "ikut": 1
+       }
+      ],
+      [
+       "@menoleh",
+       "tunjuk"
+      ]
+     ]
+    },
+    "rt": {
+     "pemeran": "pakrt_ungu",
+     "di": [
+      0.85,
+      -1.15,
+      -35
+     ],
+     "wajah": "yakin",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "aku",
+        "ikut": 1
+       }
+      ]
+     ]
+    }
+   },
+   "benda": {
+    "ember1": {
+     "aset": "ember_cat",
+     "di": "rt.l",
+     "skala": 1
+    },
+    "kuas1": {
+     "aset": "kuas_cat",
+     "di": "rt.r",
+     "skala": 1.25
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "lebar",
+     "target": [
+      "aku"
+     ],
+     "sudut": -14,
+     "bingkai": 3,
+     "gerak": "orbit_kanan+maju",
+     "tinggi": 9,
+     "pinggir": 0.7,
+     "zum": [
+      [
+       "@menoleh",
+       1.14
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@menoleh",
+     "whoosh",
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "angkat-kuas",
+   "kalimat": [
+    23
+   ],
+   "cerita": "Pak RT mengangkat kuas ungunya tinggi-tinggi ke arahku.",
+   "dunia": "jalan_kota",
+   "cahaya": "siang",
+   "aktor": {
+    "rt": {
+     "pemeran": "pakrt_ungu",
+     "di": [
+      0.75,
+      -0.55,
+      -40
+     ],
+     "wajah": "yakin",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         0.55,
+         -0.3,
+         -30
+        ],
+        "cepat": 1.2
+       }
+      ],
+      [
+       "@mengangkat",
+       "tunjuk_atas"
+      ]
+     ]
+    },
+    "aku": {
+     "pemeran": "aku_hitam",
+     "di": [
+      -0.95,
+      0.55,
+      45
+     ],
+     "wajah": "syok",
+     "aksi": [
+      [
+       0,
+       "mundur",
+       {
+        "ke": [
+         -1.25,
+         0.85,
+         40
+        ],
+        "cepat": 1.3
+       }
+      ]
+     ]
+    }
+   },
+   "benda": {
+    "ember1": {
+     "aset": "ember_cat",
+     "di": "rt.l",
+     "skala": 1
+    },
+    "kuas1": {
+     "aset": "kuas_cat",
+     "di": "rt.r",
+     "skala": 1.25
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "rt"
+     ],
+     "sudut": -18,
+     "bingkai": 2.3,
+     "gerak": "orbit_kiri+maju",
+     "tinggi": 9,
+     "zum": [
+      [
+       "@kuasnya",
+       1.16
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@mengangkat",
+     "ding",
+     0.55
+    ]
+   ]
+  },
+  {
+   "id": "aku-lari",
+   "kalimat": [
+    24
+   ],
+   "cerita": "Aku lari sekencang-kencangnya menyusuri jalan kota.",
+   "dunia": "jalan_kota",
+   "cahaya": "siang",
+   "ubah": {
+    "buang": [
+     "lampu_lalin1"
+    ],
+    "tambah": [
+     [
+      "pembatas_ungu",
+      -1.8,
+      -1.4,
+      10,
+      {},
+      "pembatas1"
+     ],
+     [
+      "cipratan_ungu",
+      0.8,
+      0.5,
+      0,
+      {
+       "s": 1.2
+      },
+      "ciprat1"
+     ]
+    ]
+   },
+   "aktor": {
+    "aku": {
+     "pemeran": "aku_hitam",
+     "di": [
+      -2.1,
+      0.35,
+      90
+     ],
+     "wajah": "syok",
+     "aksi": [
+      [
+       0,
+       "lari",
+       {
+        "ke": [
+         1.9,
+         0.05,
+         90
+        ],
+        "cepat": 3.2
+       }
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "aku"
+     ],
+     "sudut": -22,
+     "bingkai": 2.5,
+     "gerak": "ikuti+orbit_kanan",
+     "tinggi": 8,
+     "zum": [
+      [
+       "@lari",
+       1.14
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@lari",
+     "whoosh",
+     0.55
+    ]
+   ]
+  },
+  {
+   "id": "kota-mengejar",
+   "kalimat": [
+    25
+   ],
+   "cerita": "Satu kota warga ungu mengejarku sambil membawa ember cat ungu.",
+   "dunia": "jalan_kota",
+   "cahaya": "siang",
+   "figuran": 8,
+   "aktor": {
+    "aku": {
+     "pemeran": "aku_hitam",
+     "di": [
+      1.55,
+      0.25,
+      90
+     ],
+     "wajah": "syok",
+     "aksi": [
+      [
+       0,
+       "lari",
+       {
+        "ke": [
+         2.6,
+         -0.05,
+         90
+        ],
+        "cepat": 3
+       }
+      ]
+     ]
+    },
+    "rt": {
+     "pemeran": "pakrt_ungu",
+     "di": [
+      -0.6,
+      -0.25,
+      90
+     ],
+     "wajah": "yakin",
+     "aksi": [
+      [
+       0,
+       "lari",
+       {
+        "ke": [
+         1.2,
+         -0.35,
+         90
+        ],
+        "cepat": 2.9
+       }
+      ]
+     ]
+    },
+    "w1": {
+     "pemeran": "warga_ungu",
+     "di": [
+      -1.5,
+      0.35,
+      90
+     ],
+     "wajah": "gembira",
+     "aksi": [
+      [
+       0,
+       "lari",
+       {
+        "ke": [
+         0.3,
+         0.2,
+         90
+        ],
+        "cepat": 2.8
+       }
+      ]
+     ]
+    },
+    "w2": {
+     "pemeran": "warga_ungu2",
+     "di": [
+      -1.9,
+      -0.75,
+      90
+     ],
+     "wajah": "gembira",
+     "aksi": [
+      [
+       0,
+       "lari",
+       {
+        "ke": [
+         -0.1,
+         -0.85,
+         90
+        ],
+        "cepat": 2.8
+       }
+      ]
+     ]
+    }
+   },
+   "benda": {
+    "ember1": {
+     "aset": "ember_cat",
+     "di": "rt.l",
+     "skala": 1
+    },
+    "kuas1": {
+     "aset": "kuas_cat",
+     "di": "rt.r",
+     "skala": 1.25
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "lebar",
+     "target": [
+      "aku",
+      "rt"
+     ],
+     "sudut": -18,
+     "bingkai": 3.2,
+     "gerak": "ikuti+orbit_kiri",
+     "tinggi": 10,
+     "pinggir": 0.72,
+     "zum": [
+      [
+       "@mengejarku",
+       1.13
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@mengejarku",
+     "whoosh_berat",
+     0.55
+    ]
+   ]
+  },
+  {
+   "id": "aku-teriak",
+   "kalimat": [
+    26
+   ],
+   "cerita": "Aku berhenti, berbalik, berteriak bertanya kenapa semua harus ungu.",
+   "dunia": "jalan_kota",
+   "cahaya": "siang",
+   "aktor": {
+    "aku": {
+     "pemeran": "aku_hitam",
+     "di": [
+      -0.75,
+      0.35,
+      35
+     ],
+     "wajah": "marah",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         -0.6,
+         0.15,
+         25
+        ],
+        "cepat": 1.2
+       }
+      ],
+      [
+       "@Kenapa",
+       "panggil"
+      ]
+     ]
+    },
+    "rt": {
+     "pemeran": "pakrt_ungu",
+     "di": [
+      0.95,
+      -0.45,
+      -50
+     ],
+     "wajah": "yakin",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "aku",
+        "ikut": 1
+       }
+      ]
+     ]
+    },
+    "w1": {
+     "pemeran": "warga_ungu",
+     "di": [
+      1.7,
+      0.25,
+      -65
+     ],
+     "wajah": "datar",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "aku",
+        "ikut": 1
+       }
+      ]
+     ]
+    }
+   },
+   "benda": {
+    "ember1": {
+     "aset": "ember_cat",
+     "di": "rt.l",
+     "skala": 1
+    },
+    "kuas1": {
+     "aset": "kuas_cat",
+     "di": "rt.r",
+     "skala": 1.25
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "aku",
+      "rt"
+     ],
+     "sudut": -16,
+     "bingkai": 2.6,
+     "gerak": "orbit_kanan+maju",
+     "tinggi": 8,
+     "pinggir": 0.65,
+     "zum": [
+      [
+       "@ungu",
+       1.14
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@teriak",
+     "pop",
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "konser-bts",
+   "kalimat": [
+    27
+   ],
+   "cerita": "Pak RT menjawab sambil menunjuk panggung konser ungu jauh dengan lightstick fans.",
+   "dunia": "alun_alun",
+   "cahaya": "senja",
+   "ubah": {
+    "buang": [
+     "panggung1"
+    ],
+    "tambah": [
+     [
+      "panggung_konser",
+      0,
+      -3.4,
+      0,
+      {},
+      "konser1"
+     ]
+    ]
+   },
+   "aktor": {
+    "rt": {
+     "pemeran": "pakrt_ungu",
+     "di": [
+      1.05,
+      0.55,
+      -45
+     ],
+     "wajah": "gembira",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "aku",
+        "ikut": 1
+       }
+      ],
+      [
+       "@konser",
+       "tunjuk"
+      ]
+     ]
+    },
+    "aku": {
+     "pemeran": "aku_hitam",
+     "di": [
+      -0.95,
+      0.75,
+      45
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "konser1",
+        "ikut": 1
+       }
+      ],
+      [
+       "@BTS",
+       "tunjuk"
+      ]
+     ]
+    }
+   },
+   "benda": {
+    "ember1": {
+     "aset": "ember_cat",
+     "di": "rt.l",
+     "skala": 1
+    },
+    "kuas1": {
+     "aset": "kuas_cat",
+     "di": "rt.r",
+     "skala": 1.25
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "lebar",
+     "target": [
+      "konser1",
+      "rt"
+     ],
+     "sudut": 14,
+     "bingkai": 3.4,
+     "gerak": "orbit_kiri+maju",
+     "tinggi": 11,
+     "pinggir": 0.72,
+     "zum": [
+      [
+       "@BTS",
+       1.13
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@konser",
+     "ding",
+     0.55
+    ]
+   ]
+  },
+  {
+   "id": "fans-minta",
+   "kalimat": [
+    28
+   ],
+   "cerita": "Fans ungu bersorak mengangkat lightstick, satu kota ungu untuk konser.",
+   "dunia": "alun_alun",
+   "cahaya": "senja",
+   "figuran": 8,
+   "ubah": {
+    "buang": [
+     "panggung1"
+    ],
+    "tambah": [
+     [
+      "panggung_konser",
+      0,
+      -3.6,
+      0,
+      {},
+      "konser1"
+     ]
+    ]
+   },
+   "aktor": {
+    "w1": {
+     "pemeran": "warga_ungu",
+     "di": [
+      -1.25,
+      0.9,
+      25
+     ],
+     "wajah": "gembira",
+     "aksi": [
+      [
+       0,
+       "sorak"
+      ]
+     ]
+    },
+    "w2": {
+     "pemeran": "warga_ungu2",
+     "di": [
+      1.3,
+      0.95,
+      -25
+     ],
+     "wajah": "gembira",
+     "aksi": [
+      [
+       0,
+       "sorak"
+      ]
+     ]
+    },
+    "aku": {
+     "pemeran": "aku_hitam",
+     "di": [
+      0,
+      1.35,
+      0
+     ],
+     "wajah": "bingung",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "konser1",
+        "ikut": 1
+       }
+      ],
+      [
+       "@ungu",
+       "angkat_bahu"
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "lebar",
+     "target": [
+      "konser1"
+     ],
+     "sudut": -14,
+     "bingkai": 3.4,
+     "gerak": "orbit_kanan+maju",
+     "tinggi": 12,
+     "pinggir": 0.7,
+     "zum": [
+      [
+       "@ungu",
+       1.13
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@Fansnya",
+     "pop",
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "konser-selesai",
+   "kalimat": [
+    29
+   ],
+   "cerita": "Malamnya panggung konser ungu meredup, fans pulang, kota mulai sepi.",
+   "dunia": "alun_alun",
+   "cahaya": "malam",
+   "ubah": {
+    "buang": [
+     "panggung1"
+    ],
+    "tambah": [
+     [
+      "panggung_konser",
+      0,
+      -3.6,
+      0,
+      {},
+      "konser1"
+     ]
+    ]
+   },
+   "aktor": {
+    "aku": {
+     "pemeran": "aku_hitam",
+     "di": [
+      -1.35,
+      1,
+      45
+     ],
+     "wajah": "datar",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         -1,
+         0.7,
+         35
+        ],
+        "cepat": 1.1
+       }
+      ],
+      [
+       "@selesai",
+       "lambai"
+      ]
+     ]
+    },
+    "w1": {
+     "pemeran": "warga_ungu",
+     "di": [
+      1.5,
+      0.8,
+      -70
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         2.3,
+         0.5,
+         -80
+        ],
+        "cepat": 1.3
+       }
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "lebar",
+     "target": [
+      "konser1"
+     ],
+     "sudut": 16,
+     "bingkai": 3.4,
+     "gerak": "orbit_kiri+maju",
+     "tinggi": 11,
+     "pinggir": 0.7,
+     "zum": [
+      [
+       "@selesai",
+       1.12
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@Malamnya",
+     "ding",
+     0.45
+    ]
+   ]
+  },
+  {
+   "id": "besok-bangun",
+   "kalimat": [
+    30
+   ],
+   "cerita": "Besok pagi aku bangun lagi dari ranjang, meregangkan badan.",
+   "dunia": "kamar",
+   "cahaya": "ruang_siang",
+   "aktor": {
+    "aku": {
+     "pemeran": "aku_hitam",
+     "di": [
+      0.35,
+      -0.9,
+      0
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "duduk",
+       {
+        "di": "ranjang1.duduk",
+        "langsung": 1
+       }
+      ],
+      [
+       "@bangun",
+       "berdiri"
+      ],
+      [
+       "@bangun",
+       "sorak"
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "aku"
+     ],
+     "sudut": 16,
+     "bingkai": 2.5,
+     "gerak": "orbit_kiri+maju",
+     "tinggi": 9,
+     "zum": [
+      [
+       "@bangun",
+       1.13
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@Besok",
+     "ding",
+     0.45
+    ]
+   ]
+  },
+  {
+   "id": "semua-normal",
+   "kalimat": [
+    31
+   ],
+   "cerita": "Semua normal lagi: rumah, mobil, warga warna biasa, aku lega.",
+   "dunia": "perumahan",
+   "cahaya": "pagi",
+   "aktor": {
+    "aku": {
+     "pemeran": "aku_hitam",
+     "di": [
+      -0.35,
+      0.6,
+      10
+     ],
+     "wajah": "puas",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         -0.35,
+         0.25,
+         0
+        ],
+        "cepat": 1.1
+       }
+      ],
+      [
+       "@normal",
+       "jempol"
+      ]
+     ]
+    },
+    "w1": {
+     "pemeran": "teman",
+     "di": [
+      1.35,
+      0.1,
+      -40
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "lambai"
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "lebar",
+     "target": [
+      "aku"
+     ],
+     "sudut": -14,
+     "bingkai": 3.1,
+     "gerak": "orbit_kanan+maju",
+     "tinggi": 10,
+     "pinggir": 0.68,
+     "zum": [
+      [
+       "@normal",
+       1.13
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@normal",
+     "pop",
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "rumah-normal",
+   "kalimat": [
+    32
+   ],
+   "cerita": "Rumahku normal lagi, warna aslinya kembali.",
+   "dunia": "perumahan",
+   "cahaya": "pagi",
+   "aktor": {
+    "aku": {
+     "pemeran": "aku_hitam",
+     "di": [
+      -1.5,
+      1.6,
+      45
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "rumah1",
+        "ikut": 1
+       }
+      ],
+      [
+       "@normal",
+       "jempol"
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "lebar",
+     "target": [
+      "rumah1"
+     ],
+     "sudut": 16,
+     "bingkai": 3.3,
+     "gerak": "orbit_kiri+maju",
+     "tinggi": 11,
+     "pinggir": 0.7,
+     "zum": [
+      [
+       "@normal",
+       1.12
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@normal",
+     "ding",
+     0.45
+    ]
+   ]
+  },
+  {
+   "id": "wali-normal",
+   "kalimat": [
+    33
+   ],
+   "cerita": "Wali kota normal lagi, bajunya warna biasa, melambai santai.",
+   "dunia": "perumahan",
+   "cahaya": "pagi",
+   "aktor": {
+    "wali": {
+     "pemeran": "wali",
+     "di": [
+      1,
+      -0.6,
+      -30
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         0.75,
+         -0.35,
+         -20
+        ],
+        "cepat": 1.1
+       }
+      ],
+      [
+       "@normal",
+       "lambai"
+      ]
+     ]
+    },
+    "aku": {
+     "pemeran": "aku_hitam",
+     "di": [
+      -1.3,
+      0.6,
+      50
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "wali",
+        "ikut": 1
+       }
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "wali"
+     ],
+     "sudut": -18,
+     "bingkai": 2.4,
+     "gerak": "orbit_kanan+maju",
+     "tinggi": 8,
+     "zum": [
+      [
+       "@normal",
+       1.13
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@normal",
+     "pop",
+     0.45
+    ]
+   ]
+  },
+  {
+   "id": "kucing-masih",
+   "kalimat": [
+    34,
+    35
+   ],
+   "cerita": "Punchline: kucingku masih ungu, menatapku, aku syok lalu tertawa pasrah.",
+   "dunia": "perumahan",
+   "cahaya": "pagi",
+   "ubah": {
+    "tambah": [
+     [
+      "kucing",
+      0.35,
+      -0.5,
+      10,
+      {
+       "warna": "#8b3fd9",
+       "perut": "#e6ccff",
+       "belang": "#5e2596",
+       "s": 1.7
+      },
+      "kucing1"
+     ]
+    ]
+   },
+   "aktor": {
+    "aku": {
+     "pemeran": "aku_hitam",
+     "di": [
+      -0.95,
+      0.5,
+      50
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "jongkok"
+      ],
+      [
+       "@ungu",
+       "wajah",
+       "syok"
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "detail",
+     "target": [
+      "kucing1"
+     ],
+     "sudut": 14,
+     "bingkai": 1.6,
+     "gerak": "orbit_kiri+maju",
+     "tinggi": 11,
+     "zum": [
+      [
+       "@ungu",
+       1.18
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@Kucingku",
+     "ding",
+     0.5
+    ],
+    [
+     "@ungu",
+     "impact",
+     0.55
+    ]
+   ]
+  },
+  {
+   "id": "cta-warna",
+   "kalimat": [
+    36,
+    37
+   ],
+   "cerita": "Aku menoleh ke kamera bertanya warna apa, kucing ungu di sampingku.",
+   "dunia": "perumahan",
+   "cahaya": "sore",
+   "ubah": {
+    "tambah": [
+     [
+      "kucing",
+      0.75,
+      0.15,
+      -15,
+      {
+       "warna": "#8b3fd9",
+       "perut": "#e6ccff",
+       "belang": "#5e2596",
+       "s": 1.35
+      },
+      "kucing1"
+     ]
+    ]
+   },
+   "aktor": {
+    "aku": {
+     "pemeran": "aku_hitam",
+     "di": [
+      -0.55,
+      0.5,
+      12
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         -0.45,
+         0.2,
+         5
+        ],
+        "cepat": 1
+       }
+      ],
+      [
+       "@kotamu",
+       "tunjuk"
+      ],
+      [
+       "@komentar",
+       "jempol"
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "aku"
+     ],
+     "sudut": -10,
+     "bingkai": 2.3,
+     "gerak": "orbit_kanan+maju",
+     "tinggi": 7,
+     "zum": [
+      [
+       "@apa",
+       1.14
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@kotamu",
+     "pop",
+     0.45
+    ]
+   ]
+  },
+  {
+   "id": "semua-warna-boleh",
+   "kalimat": [
+    38
+   ],
+   "cerita": "Warga warna-warni normal melintas santai, semua warna boleh lagi.",
+   "dunia": "jalan_kota",
+   "cahaya": "siang",
+   "figuran": 6,
+   "aktor": {
+    "aku": {
+     "pemeran": "aku_hitam",
+     "di": [
+      0,
+      0.4,
+      0
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         0,
+         0.1,
+         0
+        ],
+        "cepat": 1
+       }
+      ],
+      [
+       "@boleh",
+       "lambai"
+      ]
+     ]
+    },
+    "w1": {
+     "pemeran": "teman",
+     "di": [
+      -1.5,
+      -0.5,
+      80
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         0.8,
+         -0.65,
+         90
+        ],
+        "cepat": 1.4
+       }
+      ]
+     ]
+    },
+    "w2": {
+     "pemeran": "mbak",
+     "di": [
+      1.6,
+      -0.9,
+      -80
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         -0.9,
+         -1,
+         -90
+        ],
+        "cepat": 1.4
+       }
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "aku"
+     ],
+     "sudut": 14,
+     "bingkai": 2.6,
+     "gerak": "orbit_kiri+maju",
+     "tinggi": 8,
+     "zum": [
+      [
+       "@boleh",
+       1.13
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@boleh",
+     "pop",
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "setiap-hari",
+   "kalimat": [
+    39
+   ],
+   "cerita": "Aku berjalan santai di jalan kota normal setiap hari.",
+   "dunia": "jalan_kota",
+   "cahaya": "pagi",
+   "aktor": {
+    "aku": {
+     "pemeran": "aku_hitam",
+     "di": [
+      -1.7,
+      0.35,
+      85
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         0.6,
+         0.05,
+         90
+        ],
+        "cepat": 1.6
+       }
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "aku"
+     ],
+     "sudut": -18,
+     "bingkai": 2.5,
+     "gerak": "ikuti+orbit_kanan",
+     "tinggi": 8,
+     "zum": [
+      [
+       "@hari",
+       1.12
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@hari",
+     "ding",
+     0.4
+    ]
+   ]
+  },
+  {
+   "id": "kecuali-ungu",
+   "kalimat": [
+    40
+   ],
+   "cerita": "Satu pembatas ungu terakhir berdiri sendirian, aku menggeleng menunjuknya.",
+   "dunia": "jalan_kota",
+   "cahaya": "sore",
+   "ubah": {
+    "buang": [
+     "lampu_lalin1"
+    ],
+    "tambah": [
+     [
+      "pembatas_ungu",
+      0.7,
+      -1.1,
+      -8,
+      {},
+      "pembatas1"
+     ]
+    ]
+   },
+   "aktor": {
+    "aku": {
+     "pemeran": "aku_hitam",
+     "di": [
+      -1.05,
+      0.5,
+      55
+     ],
+     "wajah": "datar",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "pembatas1",
+        "ikut": 1
+       }
+      ],
+      [
+       "@ungu",
+       "geleng"
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "pembatas1"
+     ],
+     "sudut": 16,
+     "bingkai": 2.4,
+     "gerak": "orbit_kiri+maju",
+     "tinggi": 10,
+     "zum": [
+      [
+       "@ungu",
+       1.15
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@ungu",
+     "impact",
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "cat-habis",
+   "kalimat": [
+    41
+   ],
+   "cerita": "Ember cat ungu kosong terguling, Pak RT mengangkat bahu, kucing ungu duduk di samping ember.",
+   "dunia": "kampung",
+   "cahaya": "sore",
+   "ubah": {
+    "tambah": [
+     [
+      "ember_cat",
+      0.15,
+      -0.75,
+      25,
+      {
+       "isi": 0,
+       "s": 1.35
+      },
+      "emberB"
+     ],
+     [
+      "kucing",
+      1.05,
+      -0.45,
+      -20,
+      {
+       "warna": "#8b3fd9",
+       "perut": "#e6ccff",
+       "belang": "#5e2596",
+       "s": 1.3
+      },
+      "kucing1"
+     ],
+     [
+      "cipratan_ungu",
+      0.15,
+      -0.2,
+      0,
+      {
+       "s": 1
+      },
+      "ciprat1"
+     ]
+    ]
+   },
+   "aktor": {
+    "rt": {
+     "pemeran": "pakrt_ungu",
+     "di": [
+      -0.95,
+      -0.25,
+      55
+     ],
+     "wajah": "kecewa",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "emberB",
+        "ikut": 1
+       }
+      ],
+      [
+       "@habis",
+       "angkat_bahu"
+      ]
+     ]
+    },
+    "aku": {
+     "pemeran": "aku_hitam",
+     "di": [
+      -1.85,
+      0.75,
+      60
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "hadap",
+       {
+        "ke": "kucing1",
+        "ikut": 1
+       }
+      ],
+      [
+       "@habis",
+       "jempol"
+      ]
+     ]
+    }
+   },
+   "benda": {
+    "kuas1": {
+     "aset": "kuas_cat",
+     "di": "rt.r",
+     "skala": 1.25
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "emberB",
+      "kucing1"
+     ],
+     "sudut": -16,
+     "bingkai": 2.6,
+     "gerak": "orbit_kanan+maju",
+     "tinggi": 10,
+     "pinggir": 0.65,
+     "zum": [
+      [
+       "@habis",
+       1.15
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@habis",
+     "ding",
+     0.55
+    ]
+   ]
+  }
+ ],
+ "thumbnail": {
+  "t": 1.2,
+  "teks": "SEMUA JADI UNGU|KECUALI AKU",
+  "posisi": "atas",
+  "ukuran": 150
+ }
+}
