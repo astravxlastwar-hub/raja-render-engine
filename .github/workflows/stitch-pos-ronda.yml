@@ -1,0 +1,48 @@
+name: stitch-pos-ronda
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  stitch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: pos-ronda-seg*
+          merge-multiple: true
+          run-id: 52252332443
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Install ffmpeg
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          ls -lh seg*.mp4
+      - name: Concat 8 shard + re-encode crf17
+        run: |
+          : > list.txt
+          for i in $(seq 0 7); do echo "file 'seg$i.mp4'" >> list.txt; done
+          cat list.txt
+          ffmpeg -y -f concat -safe 0 -i list.txt -c:v libx264 -crf 17 -preset medium -pix_fmt yuv420p -r 30 -movflags +faststart silent.mp4
+      - name: Verify silent.mp4
+        run: |
+          ffprobe -v error -select_streams v:0 -count_frames -show_entries stream=width,height,r_frame_rate,nb_read_frames -show_entries format=duration -of json silent.mp4 | tee probe.json
+          python3 - <<'PY'
+          import json
+          p = json.load(open("probe.json"))
+          v = p["streams"][0]
+          assert v["width"] == 1080 and v["height"] == 1920, v
+          assert int(v["nb_read_frames"]) == 2400, v
+          print("SILENT_OK 2400 frame 1080x1920")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pos-ronda-silent
+          path: |
+            silent.mp4
+            probe.json
+          retention-days: 7
