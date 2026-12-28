@@ -3,12 +3,13 @@ export default ({ aset, PEGANG, SKALA, PEMERAN, gelap, terang }) => {
   const U = '#8b3fd9', UG = '#5e2596', UT = '#c99bf2';
   PEMERAN.aku_hitam = { n: 'Aku baju hitam', baju: 'kaos', warna: '#1c1c22', wc: '#33333c', rambut: 'cepak', wr: '#2f2a35' };
   PEMERAN.wali_ungu = { n: 'Wali kota ungu', baju: 'kemeja', warna: U, wc: UG, dasi: UT, rambut: 'klimis', wr: '#2f2a35' };
-  PEMERAN.pakrt_ungu = { n: 'Pak RT ungu', baju: 'kemeja', warna: '#7a34c4', wc: UG, dasi: '#e8c832', rambut: 'cepak', wr: '#2f2a35' };
+  PEMERAN.pakrt_ungu = { n: 'Pak RT ungu', baju: 'kemeja', warna: '#7a34c4', wc: UG, dasi: UT, rambut: 'cepak', wr: '#2f2a35' };
   PEMERAN.warga_ungu = { n: 'Warga ungu', baju: 'kaos', warna: U, wc: UG, rambut: 'cepak', wr: '#2f2a35' };
   PEMERAN.warga_ungu2 = { n: 'Warga ungu 2', baju: 'kaos', warna: '#a55eea', wc: '#7a34c4', rambut: 'klimis', wr: '#2f2a35' };
   PEMERAN.ibu_ungu = { n: 'Ibu warung ungu', baju: 'kaos', warna: '#9b59d0', wc: UG, rambut: 'sanggul', wr: '#2f2a35' };
+  ['#8b3fd9','#a55eea','#7a34c4','#9b59d0','#6a2aa8','#b45cff','#845ec2','#5e2596'].forEach((w,i)=>{ PEMERAN['warga_ungu'+(i+3)] = { n: 'Warga ungu '+(i+3), baju: i%2?'kemeja':'kaos', warna: w, wc: UG, rambut: i%3?'cepak':'klimis', wr: '#2f2a35' }; });
   PEMERAN.teman = { n: 'Teman', baju: 'kaos', warna: '#3f9f6f', wc: '#2c7350', rambut: 'cepak', wr: '#2f2a35' };
-  PEMERAN.tetangga = { n: 'Tetangga', baju: 'kaos', warna: '#d8d2c4', wc: '#8a8272', rambut: 'cepak', wr: '#2f2a35' };
+  PEMERAN.tetangga = { n: 'Tetangga', baju: 'kaos', warna: '#c99bf2', wc: '#8b3fd9', rambut: 'cepak', wr: '#2f2a35' };
 
   // Lampu lalu lintas semua ungu menyala.
   aset('lampu_ungu', { n: 'Lampu lalu lintas ungu', k: 'jalan/rambu', tag: 'lampu merah ungu lalu lintas traffic light purple', o: {},
@@ -31,12 +32,12 @@ export default ({ aset, PEGANG, SKALA, PEMERAN, gelap, terang }) => {
   // Piring nasi ungu mengepul.
   aset('nasi_ungu', { n: 'Piring nasi ungu', k: 'makanan/piring', tag: 'nasi ungu piring warung purple rice', o: {},
     tab: [], titik: { atas: [0, .14, 0, 0] } }, (k) => {
-    k.tabung(0, .03, 0, .21, .13, .06, 'keramik', '#f4f1e6', { n: 24 });
+    k.tabung(0, .03, 0, .21, .13, .06, 'keramik', '#e6ccff', { n: 24 });
     k.bola(0, .1, 0, [.16, .075, .16], 'kain', U, { n: 22, m: 14 });
     for (let i = 0; i < 14; i++) { const a = i * 2.4, r = .05 + (i % 4) * .03;
       k.bola(Math.sin(a) * r, .155 - r * .35, Math.cos(a) * r, [.028, .014, .016], 'kain', i % 2 ? UT : '#a55eea', { n: 8, m: 6, ry: a }); }
-    k.bola(.13, .09, .08, .045, 'kain', '#d83a2a', { n: 12, m: 10 });
-    k.bola(-.14, .08, .06, [.05, .03, .04], 'kain', '#3f9f4f', { n: 12, m: 8 });
+    k.bola(.13, .09, .08, .045, 'kain', '#5e2596', { n: 12, m: 10 });
+    k.bola(-.14, .08, .06, [.05, .03, .04], 'kain', '#c99bf2', { n: 12, m: 8 });
     for (let i = 0; i < 3; i++) k.bagian('ayunUap' + i, { poros: [-.06 + i * .06, .2, 0], sumbu: 'z', dari: -8, ke: 8, laju: 1.6 + i * .3 }, () =>
       k.pipa([[0, 0, 0], [.02, .09, 0], [-.015, .18, 0]], .012, 'kaca', '#e8dcff', { n: 12, nr: 6 }));
   });
@@ -45,10 +46,10 @@ export default ({ aset, PEGANG, SKALA, PEMERAN, gelap, terang }) => {
   // Ember cat ungu + tetesan.
   aset('ember_cat', { n: 'Ember cat ungu', k: 'alat/cat', tag: 'ember cat ungu kuas paint bucket purple', o: { isi: 1 },
     tab: [[0, 0, .34, .34, .36]], titik: { atas: [0, .38, 0, 0], depan: [0, 0, .7, 180] } }, (k, o) => {
-    k.tabung(0, .17, 0, .155, .125, .34, 'plastik', '#e8e4da', { n: 22 });
+    k.tabung(0, .17, 0, .155, .125, .34, 'plastik', '#e6ccff', { n: 22 });
     k.tabung(0, .3, 0, .16, .16, .07, 'plastik', U, { n: 22 });
     if (o.isi) k.tabung(0, .335, 0, .145, .145, .02, 'catmobil', '#9b4de0', { n: 22 });
-    k.pipa([[-.15, .32, 0], [-.1, .52, 0], [.1, .52, 0], [.15, .32, 0]], .012, 'logam', '#8a929a', { n: 20, nr: 6 });
+    k.pipa([[-.15, .32, 0], [-.1, .52, 0], [.1, .52, 0], [.15, .32, 0]], .012, 'logam', UG, { n: 20, nr: 6 });
     for (let i = 0; i < 5; i++) { const a = i * 1.35;
       k.bola(Math.sin(a) * .152, .26 - (i % 3) * .05, Math.cos(a) * .152, [.02, .05, .012], 'catmobil', U, { n: 8, m: 6, ry: a }); }
     k.tabung(.1, .015, .14, .09, .07, .015, 'catmobil', U, { n: 16 });
@@ -58,8 +59,8 @@ export default ({ aset, PEGANG, SKALA, PEMERAN, gelap, terang }) => {
   // Kuas cat ungu di tangan.
   aset('kuas_cat', { n: 'Kuas cat ungu', k: 'alat/cat', tag: 'kuas cat ungu brush paint purple', o: {},
     tab: [], titik: {} }, (k) => {
-    k.tabung(0, .1, 0, .022, .026, .2, 'kayu', '#b98a58', { n: 10 });
-    k.tabung(0, .225, 0, .032, .03, .05, 'logam', '#c8ccd2', { n: 12 });
+    k.tabung(0, .1, 0, .022, .026, .2, 'kayu', UG, { n: 10 });
+    k.tabung(0, .225, 0, .032, .03, .05, 'logam', '#c99bf2', { n: 12 });
     k.kotak(0, .3, 0, .075, .1, .035, 'kain', U, { r: .01 });
     k.bola(0, .36, 0, [.03, .025, .02], 'catmobil', '#9b4de0', { n: 10, m: 8 });
   });
@@ -105,13 +106,13 @@ export default ({ aset, PEGANG, SKALA, PEMERAN, gelap, terang }) => {
   aset('warung_nasi', { n: 'Warung nasi', k: 'warung/etalase', tag: 'warung nasi etalase panci food stall', o: { ungu: 1 },
     tab: [[0, 0, 2.2, .8, 1.1]], titik: { depan: [0, 0, .9, 180] } }, (k, o) => {
     const c = o.ungu ? U : '#2e8a5a';
-    k.kotak(0, .5, 0, 2.2, 1.0, .8, 'kayu', '#8a5a34', { r: .02 });
-    k.kotak(0, 1.06, 0, 2.3, .08, .9, 'kayu', '#a87248', { r: .015 });
-    for (const s of [-1, 1]) k.tabung(s * 1.05, 1.55, .32, .035, .035, 1.0, 'kayu', '#8a5a34', { n: 10 });
+    k.kotak(0, .5, 0, 2.2, 1.0, .8, 'kayu', o.ungu ? '#6a3a8a' : '#8a5a34', { r: .02 });
+    k.kotak(0, 1.06, 0, 2.3, .08, .9, 'kayu', o.ungu ? '#8b3fd9' : '#a87248', { r: .015 });
+    for (const s of [-1, 1]) k.tabung(s * 1.05, 1.55, .32, .035, .035, 1.0, 'kayu', o.ungu ? '#5e2596' : '#8a5a34', { n: 10 });
     k.kotak(0, 2.12, .05, 2.5, .07, 1.25, 'kain', c, { r: .02, rx: .1 });
     k.papanNama(0, 1.82, .42, 1.7, .34, { teks: o.ungu ? 'NASI UNGU' : 'WARUNG NASI', bg: o.ungu ? UG : '#f6f1de', warna: o.ungu ? '#f2e6ff' : '#b02020' });
     for (let i = 0; i < 3; i++) { const x = -.65 + i * .65;
-      k.tabung(x, 1.22, -.05, .24, .2, .26, 'logam', '#c8ccd2', { n: 18 });
+      k.tabung(x, 1.22, -.05, .24, .2, .26, 'logam', o.ungu ? '#c99bf2' : '#c8ccd2', { n: 18 });
       k.bola(x, 1.37, -.05, [.19, .06, .19], 'kain', o.ungu ? (i === 1 ? U : '#a55eea') : '#f4f1e6', { n: 16, m: 10 }); }
     k.bening(() => k.siku(0, 1.32, .38, 2.1, .45, .02, 'kaca', '#cfe8ee'));
   });
