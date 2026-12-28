@@ -1,5 +1,5 @@
 {
- "judul": "Di Kota Ini, Semua Jadi Ungu",
+ "judul": "Di Kota Ini Semua Ungu, yang Gak Ungu Dikejar Massa",
  "rasio": [
   "9:16"
  ],
@@ -18,710 +18,12 @@
    "kalimat": [
     0
    ],
-   "cerita": "Kota serba ungu: rumah ungu, mobil ungu, warga ungu, aku baju hitam di tengah menoleh bingung.",
-   "dunia": "perumahan",
-   "cahaya": "pagi",
-   "ubah": {
-    "opsi": {
-     "pohon": {
-      "warna": "#8b3fd9"
-     },
-     "semak": {
-      "warna": "#8b3fd9",
-      "bunga": "#e6ccff"
-     },
-     "bunga": {
-      "warna": "#c99bf2"
-     },
-     "hutan_latar": {
-      "warna": "#7a34c4"
-     },
-     "bukit": {
-      "warna": "#8b3fd9"
-     },
-     "gunung": {
-      "warna": "#9b59d0"
-     },
-     "kota_latar": {
-      "warna": "#a55eea"
-     },
-     "rumah_modern": {
-      "warna": "#8b3fd9",
-      "aksen": "#5e2596"
-     },
-     "mobil": {
-      "warna": "#8b3fd9"
-     },
-     "motor_matic": {
-      "warna": "#8b3fd9"
-     },
-     "sepeda": {
-      "warna": "#8b3fd9"
-     },
-     "tong_sampah": {
-      "warna": "#8b3fd9"
-     },
-     "pagar_besi": {
-      "warna": "#8b3fd9"
-     },
-     "pot_besar": {
-      "warna": "#8b3fd9"
-     },
-     "minimarket": {
-      "warna": "#8b3fd9",
-      "aksen": "#e6ccff"
-     },
-     "kafe": {
-      "warna": "#7a34c4",
-      "aksen": "#e6ccff"
-     },
-     "ruko": {
-      "warna": "#a55eea",
-      "daun": "#5e2596",
-      "tenda": "#8b3fd9"
-     },
-     "gedung": {
-      "warna": "#9b59d0",
-      "kaca": "#5e2596"
-     },
-     "rumah_kampung": {
-      "warna": "#a55eea",
-      "kusen": "#5e2596",
-      "genteng": "#5e2596"
-     },
-     "rumah_gedek": {
-      "warna": "#9b59d0"
-     },
-     "warung": {
-      "warna": "#8b3fd9"
-     },
-     "pos_ronda": {
-      "warna": "#8b3fd9"
-     },
-     "gerobak_bakso": {
-      "cat": "#8b3fd9"
-     },
-     "rambu": {
-      "warna": "#8b3fd9"
-     },
-     "ruang": {
-      "dinding": "#a55eea",
-      "gorden": "#5e2596",
-      "lantai": "karpet",
-      "cL": "#7a34c4",
-      "lis": "#e6ccff",
-      "cP": "#c99bf2",
-      "panel": "#8b3fd9"
-     },
-     "ranjang": {
-      "warna": "#5e2596",
-      "selimut": "#8b3fd9"
-     },
-     "lemari": {
-      "warna": "#7a34c4"
-     },
-     "laci": {
-      "warna": "#8b3fd9"
-     },
-     "karpet": {
-      "warna": "#8b3fd9"
-     },
-     "meja_kerja": {
-      "warna": "#7a34c4",
-      "kaki": "#5e2596"
-     },
-     "kursi_kantor": {
-      "warna": "#8b3fd9"
-     },
-     "pintu": {
-      "warna": "#8b3fd9",
-      "kusen": "#e6ccff"
-     },
-     "lampu_lantai": {
-      "warna": "#e6ccff"
-     },
-     "lampu_gantung": {
-      "warna": "#c99bf2"
-     },
-     "bola": {
-      "warna": "#8b3fd9"
-     },
-     "ransel": {
-      "warna": "#8b3fd9"
-     },
-     "kucing": {
-      "warna": "#8b3fd9",
-      "perut": "#e6ccff",
-      "belang": "#5e2596"
-     },
-     "rumah1": {
-      "warna": "#8b3fd9",
-      "aksen": "#5e2596"
-     },
-     "rumah2": {
-      "warna": "#a55eea"
-     },
-     "rumah3": {
-      "warna": "#7a34c4"
-     },
-     "mobil1": {
-      "warna": "#8b3fd9"
-     },
-     "pagar_besi1": {
-      "warna": "#8b3fd9"
-     },
-     "pagar_besi2": {
-      "warna": "#8b3fd9"
-     }
-    },
-    "tambah": [
-     [
-      "kucing",
-      1.15,
-      0.55,
-      20,
-      {
-       "warna": "#8b3fd9",
-       "perut": "#e6ccff",
-       "belang": "#5e2596"
-      },
-      "kucingU"
-     ],
-     [
-      "cipratan_ungu",
-      -0.6,
-      1.1,
-      0,
-      {
-       "s": 1.4
-      },
-      "ciprat1"
-     ]
-    ],
-    "buang": [
-     "pohon_kelapa",
-     "pohon_pisang",
-     "bendera",
-     "kupu_kupu",
-     "burung",
-     "lampu_jalan",
-     "lampu_jalan_modern",
-     "tiang_listrik",
-     "menara_jam",
-     "halte",
-     "bangku_taman",
-     "pagar_bambu",
-     "kotak_tanaman",
-     "jemuran",
-     "sumur",
-     "bambu",
-     "penyiram_rumput",
-     "lukisan",
-     "jam_dinding",
-     "laptop",
-     "lampu_lalin",
-     "kucing1",
-     "penyiram1"
-    ],
-    "lantai": [
-     {
-      "mat": "rumput",
-      "warna": "#9b59d0",
-      "area": [
-       -46,
-       -34,
-       46,
-       10
-      ],
-      "tepi": 0,
-      "grid": 1.4
-     },
-     {
-      "mat": "paving",
-      "warna": "#7a34c4",
-      "area": [
-       -46,
-       0.2,
-       46,
-       1.5
-      ],
-      "tepi": 0,
-      "grid": 1.4,
-      "y": 0.1,
-      "kerb": "#5e2596"
-     },
-     {
-      "mat": "aspal",
-      "warna": "#4a1a7a",
-      "area": [
-       -46,
-       1.6,
-       46,
-       6.4
-      ],
-      "tepi": 0,
-      "grid": 1.4
-     },
-     {
-      "mat": "conblock",
-      "warna": "#8b3fd9",
-      "area": [
-       -2.6,
-       -3.2,
-       -0.9,
-       0.2
-      ],
-      "tepi": 0,
-      "grid": 1.4
-     },
-     {
-      "mat": "beton",
-      "warna": "#8b3fd9",
-      "area": [
-       0.9,
-       -4.2,
-       3.6,
-       0.2
-      ],
-      "tepi": 0,
-      "grid": 1.4
-     },
-     {
-      "mat": "conblock",
-      "warna": "#8b3fd9",
-      "area": [
-       6.9,
-       -3.2,
-       8.6,
-       0.2
-      ],
-      "tepi": 0,
-      "grid": 1.4
-     }
-    ]
-   },
-   "aktor": {
-    "aku": {
-     "pemeran": "aku_hitam",
-     "di": [
-      -0.35,
-      0.75,
-      10
-     ],
-     "wajah": "kaget",
-     "aksi": [
-      [
-       0,
-       "jalan",
-       {
-        "ke": [
-         -0.35,
-         0.35,
-         0
-        ],
-        "cepat": 1.1
-       }
-      ],
-      [
-       "@ungu",
-       "angkat_bahu"
-      ]
-     ]
-    },
-    "w1": {
-     "pemeran": "warga_ungu",
-     "di": [
-      -1.7,
-      0.15,
-      55
-     ],
-     "wajah": "senyum",
-     "aksi": [
-      [
-       0,
-       "jalan",
-       {
-        "ke": [
-         -1.35,
-         -0.1,
-         45
-        ],
-        "cepat": 1.1
-       }
-      ],
-      [
-       0.6,
-       "lambai"
-      ]
-     ]
-    },
-    "w2": {
-     "pemeran": "warga_ungu2",
-     "di": [
-      1.75,
-      0.2,
-      -55
-     ],
-     "wajah": "senyum",
-     "aksi": [
-      [
-       0,
-       "jalan",
-       {
-        "ke": [
-         1.45,
-         -0.05,
-         -45
-        ],
-        "cepat": 1.1
-       }
-      ],
-      [
-       0.7,
-       "tepuk"
-      ]
-     ]
-    }
-   },
-   "kamera": [
-    {
-     "jenis": "lebar",
-     "target": [
-      "aku"
-     ],
-     "sudut": -14,
-     "bingkai": 3.2,
-     "gerak": "orbit_kanan+maju",
-     "tinggi": 10,
-     "pinggir": 0.7,
-     "zum": [
-      [
-       "@ungu",
-       1.14
-      ]
-     ]
-    }
-   ],
-   "sfx": [
-    [
-     "@ungu",
-     "pop",
-     0.55
-    ]
-   ]
-  },
-  {
-   "id": "satu-hal",
-   "kalimat": [
-    1
-   ],
-   "cerita": "Satu ember cat ungu besar di jalan, cipratan ungu menyebar, aku menunjuknya curiga.",
-   "dunia": "jalan_kota",
-   "cahaya": "pagi",
-   "ubah": {
-    "tambah": [
-     [
-      "ember_cat",
-      0.35,
-      -0.9,
-      0,
-      {
-       "s": 1.7
-      },
-      "emberB"
-     ],
-     [
-      "cipratan_ungu",
-      0.35,
-      -0.35,
-      0,
-      {
-       "s": 1.8
-      },
-      "ciprat1"
-     ],
-     [
-      "pembatas_ungu",
-      -1.5,
-      -1.2,
-      12,
-      {},
-      "pembatas1"
-     ]
-    ],
-    "opsi": {
-     "pohon": {
-      "warna": "#8b3fd9"
-     },
-     "semak": {
-      "warna": "#8b3fd9",
-      "bunga": "#e6ccff"
-     },
-     "bunga": {
-      "warna": "#c99bf2"
-     },
-     "hutan_latar": {
-      "warna": "#7a34c4"
-     },
-     "bukit": {
-      "warna": "#8b3fd9"
-     },
-     "gunung": {
-      "warna": "#9b59d0"
-     },
-     "kota_latar": {
-      "warna": "#a55eea"
-     },
-     "rumah_modern": {
-      "warna": "#8b3fd9",
-      "aksen": "#5e2596"
-     },
-     "mobil": {
-      "warna": "#8b3fd9"
-     },
-     "motor_matic": {
-      "warna": "#8b3fd9"
-     },
-     "sepeda": {
-      "warna": "#8b3fd9"
-     },
-     "tong_sampah": {
-      "warna": "#8b3fd9"
-     },
-     "pagar_besi": {
-      "warna": "#8b3fd9"
-     },
-     "pot_besar": {
-      "warna": "#8b3fd9"
-     },
-     "minimarket": {
-      "warna": "#8b3fd9",
-      "aksen": "#e6ccff"
-     },
-     "kafe": {
-      "warna": "#7a34c4",
-      "aksen": "#e6ccff"
-     },
-     "ruko": {
-      "warna": "#a55eea",
-      "daun": "#5e2596",
-      "tenda": "#8b3fd9"
-     },
-     "gedung": {
-      "warna": "#9b59d0",
-      "kaca": "#5e2596"
-     },
-     "rumah_kampung": {
-      "warna": "#a55eea",
-      "kusen": "#5e2596",
-      "genteng": "#5e2596"
-     },
-     "rumah_gedek": {
-      "warna": "#9b59d0"
-     },
-     "warung": {
-      "warna": "#8b3fd9"
-     },
-     "pos_ronda": {
-      "warna": "#8b3fd9"
-     },
-     "gerobak_bakso": {
-      "cat": "#8b3fd9"
-     },
-     "rambu": {
-      "warna": "#8b3fd9"
-     },
-     "ruang": {
-      "dinding": "#a55eea",
-      "gorden": "#5e2596",
-      "lantai": "karpet",
-      "cL": "#7a34c4",
-      "lis": "#e6ccff",
-      "cP": "#c99bf2",
-      "panel": "#8b3fd9"
-     },
-     "ranjang": {
-      "warna": "#5e2596",
-      "selimut": "#8b3fd9"
-     },
-     "lemari": {
-      "warna": "#7a34c4"
-     },
-     "laci": {
-      "warna": "#8b3fd9"
-     },
-     "karpet": {
-      "warna": "#8b3fd9"
-     },
-     "meja_kerja": {
-      "warna": "#7a34c4",
-      "kaki": "#5e2596"
-     },
-     "kursi_kantor": {
-      "warna": "#8b3fd9"
-     },
-     "pintu": {
-      "warna": "#8b3fd9",
-      "kusen": "#e6ccff"
-     },
-     "lampu_lantai": {
-      "warna": "#e6ccff"
-     },
-     "lampu_gantung": {
-      "warna": "#c99bf2"
-     },
-     "bola": {
-      "warna": "#8b3fd9"
-     },
-     "ransel": {
-      "warna": "#8b3fd9"
-     },
-     "kucing": {
-      "warna": "#8b3fd9",
-      "perut": "#e6ccff",
-      "belang": "#5e2596"
-     }
-    },
-    "buang": [
-     "pohon_kelapa",
-     "pohon_pisang",
-     "bendera",
-     "kupu_kupu",
-     "burung",
-     "lampu_jalan",
-     "lampu_jalan_modern",
-     "tiang_listrik",
-     "menara_jam",
-     "halte",
-     "bangku_taman",
-     "pagar_bambu",
-     "kotak_tanaman",
-     "jemuran",
-     "sumur",
-     "bambu",
-     "penyiram_rumput",
-     "lukisan",
-     "jam_dinding",
-     "laptop",
-     "lampu_lalin"
-    ],
-    "lantai": [
-     {
-      "mat": "beton",
-      "warna": "#7a34c4",
-      "area": [
-       -46,
-       -24,
-       46,
-       14
-      ],
-      "tepi": 0,
-      "grid": 1.4
-     },
-     {
-      "mat": "aspal",
-      "warna": "#4a1a7a",
-      "area": [
-       -46,
-       -1.2,
-       46,
-       4.6
-      ],
-      "tepi": 0,
-      "grid": 1.4
-     },
-     {
-      "mat": "paving",
-      "warna": "#8b3fd9",
-      "area": [
-       -46,
-       -4.4,
-       46,
-       -1.3
-      ],
-      "tepi": 0,
-      "grid": 1.4,
-      "y": 0.12,
-      "kerb": "#5e2596"
-     },
-     {
-      "mat": "paving",
-      "warna": "#8b3fd9",
-      "area": [
-       -46,
-       4.7,
-       46,
-       7.6
-      ],
-      "tepi": 0,
-      "grid": 1.4,
-      "y": 0.12,
-      "kerb": "#5e2596"
-     }
-    ]
-   },
-   "aktor": {
-    "aku": {
-     "pemeran": "aku_hitam",
-     "di": [
-      -1.35,
-      0.45,
-      60
-     ],
-     "wajah": "bingung",
-     "aksi": [
-      [
-       0,
-       "hadap",
-       {
-        "ke": "emberB",
-        "ikut": 1
-       }
-      ],
-      [
-       "@satu",
-       "tunjuk"
-      ]
-     ]
-    }
-   },
-   "kamera": [
-    {
-     "jenis": "sedang",
-     "target": [
-      "emberB"
-     ],
-     "sudut": 16,
-     "bingkai": 2.4,
-     "gerak": "orbit_kiri+maju",
-     "tinggi": 13,
-     "zum": [
-      [
-       "@hal",
-       1.15
-      ]
-     ]
-    }
-   ],
-   "sfx": [
-    [
-     "@satu",
-     "ding",
-     0.5
-    ]
-   ],
-   "lalulintas": 0
-  },
-  {
-   "id": "kecuali-aku",
-   "kalimat": [
-    2
-   ],
-   "cerita": "Kerumunan warga ungu melintas, aku satu-satunya baju hitam berdiri di tengah.",
+   "durasi": 1.3,
+   "cerita": "Hook: kota serba ungu, aku baju hitam lari, massa warga ungu bawa ember cat ungu mengejar dari belakang.",
    "dunia": "jalan_kota",
    "cahaya": "pagi",
    "figuran": {
-    "n": 6,
+    "n": 8,
     "pemeran": [
      "warga_ungu3",
      "warga_ungu4",
@@ -736,14 +38,48 @@
     "khusus": 0
    },
    "ubah": {
+    "buang": [
+     "lampu_lalin1",
+     "pohon_kelapa",
+     "pohon_pisang",
+     "bendera",
+     "kupu_kupu",
+     "burung",
+     "lampu_jalan",
+     "lampu_jalan_modern",
+     "tiang_listrik",
+     "menara_jam",
+     "halte",
+     "bangku_taman",
+     "pagar_bambu",
+     "kotak_tanaman",
+     "jemuran",
+     "sumur",
+     "bambu",
+     "penyiram_rumput",
+     "lukisan",
+     "jam_dinding",
+     "laptop",
+     "lampu_lalin"
+    ],
     "tambah": [
      [
       "pembatas_ungu",
-      1.6,
-      -1.3,
-      -10,
+      -1.8,
+      -1.4,
+      10,
       {},
       "pembatas1"
+     ],
+     [
+      "cipratan_ungu",
+      -0.4,
+      0.4,
+      0,
+      {
+       "s": 1.3
+      },
+      "ciprat1"
      ]
     ],
     "opsi": {
@@ -879,29 +215,6 @@
       "belang": "#5e2596"
      }
     },
-    "buang": [
-     "pohon_kelapa",
-     "pohon_pisang",
-     "bendera",
-     "kupu_kupu",
-     "burung",
-     "lampu_jalan",
-     "lampu_jalan_modern",
-     "tiang_listrik",
-     "menara_jam",
-     "halte",
-     "bangku_taman",
-     "pagar_bambu",
-     "kotak_tanaman",
-     "jemuran",
-     "sumur",
-     "bambu",
-     "penyiram_rumput",
-     "lukisan",
-     "jam_dinding",
-     "laptop",
-     "lampu_lalin"
-    ],
     "lantai": [
      {
       "mat": "beton",
@@ -961,49 +274,68 @@
     "aku": {
      "pemeran": "aku_hitam",
      "di": [
-      0,
-      0.35,
-      0
+      0.9,
+      0.25,
+      90
      ],
-     "wajah": "datar",
+     "wajah": "syok",
      "aksi": [
       [
        0,
-       "jalan",
+       "lari",
        {
         "ke": [
-         0,
-         0.05,
-         0
+         2.4,
+         -0.05,
+         90
         ],
-        "cepat": 1
+        "cepat": 3
        }
-      ],
+      ]
+     ]
+    },
+    "rt": {
+     "pemeran": "pakrt_ungu",
+     "di": [
+      -0.9,
+      -0.25,
+      90
+     ],
+     "wajah": "yakin",
+     "aksi": [
       [
-       "@aku",
-       "tunjuk"
+       0,
+       "lari",
+       {
+        "ke": [
+         0.7,
+         -0.35,
+         90
+        ],
+        "cepat": 2.9
+       }
       ]
      ]
     },
     "w1": {
      "pemeran": "warga_ungu",
      "di": [
-      -1.6,
-      -0.5,
-      80
+      -1.7,
+      0.35,
+      90
      ],
-     "wajah": "senyum",
+     "wajah": "gembira",
      "aksi": [
       [
        0,
-       "jalan",
+       "lari",
        {
         "ke": [
-         0.9,
-         -0.7,
+         -0.1,
+         0.2,
          90
         ],
-        "cepat": 1.5
+        "cepat": 2.8
        }
       ]
      ]
@@ -1011,50 +343,462 @@
     "w2": {
      "pemeran": "warga_ungu2",
      "di": [
-      1.7,
-      -0.9,
-      -80
+      -2.1,
+      -0.75,
+      90
      ],
-     "wajah": "senyum",
+     "wajah": "gembira",
      "aksi": [
       [
        0,
-       "jalan",
+       "lari",
        {
         "ke": [
-         -1,
-         -1.05,
-         -90
+         -0.5,
+         -0.85,
+         90
         ],
-        "cepat": 1.5
+        "cepat": 2.8
        }
       ]
      ]
     }
    },
+   "benda": {
+    "ember1": {
+     "aset": "ember_cat",
+     "di": "rt.l",
+     "skala": 1
+    },
+    "kuas1": {
+     "aset": "kuas_cat",
+     "di": "rt.r",
+     "skala": 1.25
+    }
+   },
    "kamera": [
     {
-     "jenis": "sedang",
+     "jenis": "lebar",
      "target": [
-      "aku"
+      "aku",
+      "rt"
      ],
-     "sudut": -10,
-     "bingkai": 2.4,
-     "gerak": "orbit_kanan+maju",
-     "tinggi": 8,
+     "sudut": -18,
+     "bingkai": 3.2,
+     "gerak": "ikuti+orbit_kiri",
+     "tinggi": 10,
+     "pinggir": 0.72,
      "zum": [
       [
-       "@aku",
-       1.16
+       "@ungu",
+       1.13
       ]
      ]
     }
    ],
    "sfx": [
     [
-     "@aku",
-     "pop",
+     "@ungu",
+     "whoosh_berat",
      0.55
+    ]
+   ],
+   "lalulintas": 0
+  },
+  {
+   "id": "hook-dikejar-massa",
+   "dari": "@yang",
+   "cerita": "Massa ungu makin dekat bawa cat, aku satu-satunya baju hitam menoleh panik sambil lari.",
+   "dunia": "jalan_kota",
+   "cahaya": "pagi",
+   "figuran": {
+    "n": 8,
+    "pemeran": [
+     "warga_ungu3",
+     "warga_ungu4",
+     "warga_ungu5",
+     "warga_ungu6",
+     "warga_ungu7",
+     "warga_ungu8",
+     "warga_ungu9",
+     "warga_ungu10"
+    ],
+    "petugas": 0,
+    "khusus": 0
+   },
+   "ubah": {
+    "buang": [
+     "lampu_lalin1",
+     "pohon_kelapa",
+     "pohon_pisang",
+     "bendera",
+     "kupu_kupu",
+     "burung",
+     "lampu_jalan",
+     "lampu_jalan_modern",
+     "tiang_listrik",
+     "menara_jam",
+     "halte",
+     "bangku_taman",
+     "pagar_bambu",
+     "kotak_tanaman",
+     "jemuran",
+     "sumur",
+     "bambu",
+     "penyiram_rumput",
+     "lukisan",
+     "jam_dinding",
+     "laptop",
+     "lampu_lalin"
+    ],
+    "tambah": [
+     [
+      "pembatas_ungu",
+      1.7,
+      -1.4,
+      -8,
+      {},
+      "pembatas1"
+     ],
+     [
+      "cipratan_ungu",
+      0.6,
+      0.5,
+      0,
+      {
+       "s": 1.2
+      },
+      "ciprat1"
+     ]
+    ],
+    "opsi": {
+     "pohon": {
+      "warna": "#8b3fd9"
+     },
+     "semak": {
+      "warna": "#8b3fd9",
+      "bunga": "#e6ccff"
+     },
+     "bunga": {
+      "warna": "#c99bf2"
+     },
+     "hutan_latar": {
+      "warna": "#7a34c4"
+     },
+     "bukit": {
+      "warna": "#8b3fd9"
+     },
+     "gunung": {
+      "warna": "#9b59d0"
+     },
+     "kota_latar": {
+      "warna": "#a55eea"
+     },
+     "rumah_modern": {
+      "warna": "#8b3fd9",
+      "aksen": "#5e2596"
+     },
+     "mobil": {
+      "warna": "#8b3fd9"
+     },
+     "motor_matic": {
+      "warna": "#8b3fd9"
+     },
+     "sepeda": {
+      "warna": "#8b3fd9"
+     },
+     "tong_sampah": {
+      "warna": "#8b3fd9"
+     },
+     "pagar_besi": {
+      "warna": "#8b3fd9"
+     },
+     "pot_besar": {
+      "warna": "#8b3fd9"
+     },
+     "minimarket": {
+      "warna": "#8b3fd9",
+      "aksen": "#e6ccff"
+     },
+     "kafe": {
+      "warna": "#7a34c4",
+      "aksen": "#e6ccff"
+     },
+     "ruko": {
+      "warna": "#a55eea",
+      "daun": "#5e2596",
+      "tenda": "#8b3fd9"
+     },
+     "gedung": {
+      "warna": "#9b59d0",
+      "kaca": "#5e2596"
+     },
+     "rumah_kampung": {
+      "warna": "#a55eea",
+      "kusen": "#5e2596",
+      "genteng": "#5e2596"
+     },
+     "rumah_gedek": {
+      "warna": "#9b59d0"
+     },
+     "warung": {
+      "warna": "#8b3fd9"
+     },
+     "pos_ronda": {
+      "warna": "#8b3fd9"
+     },
+     "gerobak_bakso": {
+      "cat": "#8b3fd9"
+     },
+     "rambu": {
+      "warna": "#8b3fd9"
+     },
+     "ruang": {
+      "dinding": "#a55eea",
+      "gorden": "#5e2596",
+      "lantai": "karpet",
+      "cL": "#7a34c4",
+      "lis": "#e6ccff",
+      "cP": "#c99bf2",
+      "panel": "#8b3fd9"
+     },
+     "ranjang": {
+      "warna": "#5e2596",
+      "selimut": "#8b3fd9"
+     },
+     "lemari": {
+      "warna": "#7a34c4"
+     },
+     "laci": {
+      "warna": "#8b3fd9"
+     },
+     "karpet": {
+      "warna": "#8b3fd9"
+     },
+     "meja_kerja": {
+      "warna": "#7a34c4",
+      "kaki": "#5e2596"
+     },
+     "kursi_kantor": {
+      "warna": "#8b3fd9"
+     },
+     "pintu": {
+      "warna": "#8b3fd9",
+      "kusen": "#e6ccff"
+     },
+     "lampu_lantai": {
+      "warna": "#e6ccff"
+     },
+     "lampu_gantung": {
+      "warna": "#c99bf2"
+     },
+     "bola": {
+      "warna": "#8b3fd9"
+     },
+     "ransel": {
+      "warna": "#8b3fd9"
+     },
+     "kucing": {
+      "warna": "#8b3fd9",
+      "perut": "#e6ccff",
+      "belang": "#5e2596"
+     }
+    },
+    "lantai": [
+     {
+      "mat": "beton",
+      "warna": "#7a34c4",
+      "area": [
+       -46,
+       -24,
+       46,
+       14
+      ],
+      "tepi": 0,
+      "grid": 1.4
+     },
+     {
+      "mat": "aspal",
+      "warna": "#4a1a7a",
+      "area": [
+       -46,
+       -1.2,
+       46,
+       4.6
+      ],
+      "tepi": 0,
+      "grid": 1.4
+     },
+     {
+      "mat": "paving",
+      "warna": "#8b3fd9",
+      "area": [
+       -46,
+       -4.4,
+       46,
+       -1.3
+      ],
+      "tepi": 0,
+      "grid": 1.4,
+      "y": 0.12,
+      "kerb": "#5e2596"
+     },
+     {
+      "mat": "paving",
+      "warna": "#8b3fd9",
+      "area": [
+       -46,
+       4.7,
+       46,
+       7.6
+      ],
+      "tepi": 0,
+      "grid": 1.4,
+      "y": 0.12,
+      "kerb": "#5e2596"
+     }
+    ]
+   },
+   "aktor": {
+    "aku": {
+     "pemeran": "aku_hitam",
+     "di": [
+      1.2,
+      0.3,
+      90
+     ],
+     "wajah": "syok",
+     "aksi": [
+      [
+       0,
+       "lari",
+       {
+        "ke": [
+         2.7,
+         0,
+         90
+        ],
+        "cepat": 3.2
+       }
+      ],
+      [
+       "@massa",
+       "kaget"
+      ]
+     ]
+    },
+    "rt": {
+     "pemeran": "pakrt_ungu",
+     "di": [
+      -0.4,
+      -0.2,
+      90
+     ],
+     "wajah": "yakin",
+     "aksi": [
+      [
+       0,
+       "lari",
+       {
+        "ke": [
+         1.3,
+         -0.3,
+         90
+        ],
+        "cepat": 3
+       }
+      ]
+     ]
+    },
+    "w1": {
+     "pemeran": "warga_ungu",
+     "di": [
+      -1.3,
+      0.4,
+      90
+     ],
+     "wajah": "gembira",
+     "aksi": [
+      [
+       0,
+       "lari",
+       {
+        "ke": [
+         0.4,
+         0.25,
+         90
+        ],
+        "cepat": 2.9
+       }
+      ]
+     ]
+    },
+    "w2": {
+     "pemeran": "warga_ungu2",
+     "di": [
+      -1.8,
+      -0.8,
+      90
+     ],
+     "wajah": "gembira",
+     "aksi": [
+      [
+       0,
+       "lari",
+       {
+        "ke": [
+         -0.1,
+         -0.9,
+         90
+        ],
+        "cepat": 2.9
+       }
+      ]
+     ]
+    }
+   },
+   "benda": {
+    "ember1": {
+     "aset": "ember_cat",
+     "di": "rt.l",
+     "skala": 1
+    },
+    "kuas1": {
+     "aset": "kuas_cat",
+     "di": "rt.r",
+     "skala": 1.25
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "aku",
+      "rt"
+     ],
+     "sudut": 18,
+     "bingkai": 2.7,
+     "gerak": "ikuti+orbit_kanan",
+     "tinggi": 8,
+     "pinggir": 0.68,
+     "zum": [
+      [
+       "@massa",
+       1.15
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "@kejar",
+     "whoosh",
+     0.55
+    ],
+    [
+     "@massa",
+     "impact",
+     0.5
     ]
    ],
    "lalulintas": 0
@@ -1062,7 +806,7 @@
   {
    "id": "kemarin-normal",
    "kalimat": [
-    3
+    1
    ],
    "cerita": "Kilas balik kemarin: rumah dan mobil warna normal, aku santai melambai.",
    "dunia": "perumahan",
@@ -1147,7 +891,7 @@
   {
    "id": "bangun-kerja",
    "kalimat": [
-    4
+    2
    ],
    "cerita": "Pagi ini aku bangun dari ranjang, siap berangkat kerja.",
    "dunia": "kamar",
@@ -1377,7 +1121,7 @@
   {
    "id": "kaget",
    "kalimat": [
-    5
+    3
    ],
    "cerita": "Close-up aku kaget di depan pintu, cahaya ungu menyembur dari luar.",
    "dunia": "perumahan",
@@ -1698,7 +1442,7 @@
   {
    "id": "rumah-ungu",
    "kalimat": [
-    6
+    4
    ],
    "cerita": "Rumahku ungu seluruhnya, aku menunjuk dari halaman.",
    "dunia": "perumahan",
@@ -2004,7 +1748,7 @@
   {
    "id": "mobil-wali",
    "kalimat": [
-    7
+    5
    ],
    "cerita": "Mobil wali kota ungu melintas pelan di jalan perumahan.",
    "dunia": "perumahan",
@@ -2325,7 +2069,7 @@
   {
    "id": "baju-wali",
    "kalimat": [
-    8
+    6
    ],
    "cerita": "Wali kota turun dari mobil ungu, bajunya ungu, melambai bangga.",
    "dunia": "perumahan",
@@ -2650,7 +2394,7 @@
   {
    "id": "kucing-ungu",
    "kalimat": [
-    9
+    7
    ],
    "cerita": "Kucingku duduk di teras, bulunya ungu seluruhnya.",
    "dunia": "perumahan",
@@ -2959,7 +2703,7 @@
   {
    "id": "kucing-menatap",
    "kalimat": [
-    10
+    8
    ],
    "cerita": "Close-up kucing ungu menatapku menyalahkan, aku mengangkat bahu.",
    "dunia": "perumahan",
@@ -3269,7 +3013,7 @@
   {
    "id": "pembatas-ungu",
    "kalimat": [
-    11
+    9
    ],
    "cerita": "Di jalan kota, pembatasnya ungu-putih berderet.",
    "dunia": "jalan_kota",
@@ -3573,7 +3317,7 @@
   {
    "id": "lampu-ungu",
    "kalimat": [
-    12
+    10
    ],
    "cerita": "Lampu merahnya juga ungu menyala terang di perempatan.",
    "dunia": "jalan_kota",
@@ -3864,7 +3608,7 @@
   {
    "id": "kendaraan-berhenti",
    "kalimat": [
-    13
+    11
    ],
    "cerita": "Mobil dan motor ungu berhenti semua di depan lampu ungu.",
    "dunia": "jalan_kota",
@@ -4198,7 +3942,7 @@
   {
    "id": "nggak-tahu-jalan",
    "kalimat": [
-    14
+    12
    ],
    "cerita": "Pengendara ungu saling menoleh bingung, tidak ada yang tahu kapan boleh jalan.",
    "dunia": "jalan_kota",
@@ -4549,7 +4293,7 @@
   {
    "id": "nasi-ungu",
    "kalimat": [
-    15
+    13
    ],
    "cerita": "Ibu warung menyajikan piring nasi ungu mengepul dari warung ungu.",
    "dunia": "kampung",
@@ -4885,7 +4629,7 @@
   {
    "id": "pakrt-keliling",
    "kalimat": [
-    16
+    14
    ],
    "cerita": "Pak RT keliling jalan membawa ember cat ungu dan kuas.",
    "dunia": "kampung",
@@ -5209,7 +4953,7 @@
   {
    "id": "yang-belum-dicat",
    "kalimat": [
-    17
+    15
    ],
    "cerita": "Pak RT mengecat tiang yang belum ungu, cipratan cat beterbangan.",
    "dunia": "kampung",
@@ -5549,7 +5293,7 @@
   {
    "id": "pagar-dicat",
    "kalimat": [
-    18
+    16
    ],
    "cerita": "Pagar rumah dicat ungu oleh Pak RT, separuh pagar berubah ungu.",
    "dunia": "perumahan",
@@ -5887,7 +5631,7 @@
   {
    "id": "motor-dicat",
    "kalimat": [
-    19
+    17
    ],
    "cerita": "Motor warga dicat ungu, pemiliknya pasrah mengangkat bahu.",
    "dunia": "kampung",
@@ -6233,7 +5977,7 @@
   {
    "id": "tetangga-dicat",
    "kalimat": [
-    20
+    18
    ],
    "cerita": "Tetanggaku tidur di teras, Pak RT mengecat bajunya ungu, dia tetap tidur.",
    "dunia": "perumahan",
@@ -6600,7 +6344,7 @@
   {
    "id": "baju-hitam",
    "kalimat": [
-    21
+    19
    ],
    "cerita": "Aku sendirian pakai baju hitam di antara warga serba ungu.",
    "dunia": "jalan_kota",
@@ -6940,7 +6684,7 @@
   {
    "id": "semua-menoleh",
    "kalimat": [
-    22
+    20
    ],
    "cerita": "Semua warga ungu menoleh serempak ke arahku.",
    "dunia": "jalan_kota",
@@ -7305,7 +7049,7 @@
   {
    "id": "angkat-kuas",
    "kalimat": [
-    23
+    21
    ],
    "cerita": "Pak RT mengangkat kuas ungunya tinggi-tinggi ke arahku.",
    "dunia": "jalan_kota",
@@ -7616,7 +7360,7 @@
   {
    "id": "aku-lari",
    "kalimat": [
-    24
+    22
    ],
    "cerita": "Aku lari sekencang-kencangnya menyusuri jalan kota.",
    "dunia": "jalan_kota",
@@ -7909,7 +7653,7 @@
   {
    "id": "kota-mengejar",
    "kalimat": [
-    25
+    23
    ],
    "cerita": "Satu kota warga ungu mengejarku sambil membawa ember cat ungu.",
    "dunia": "jalan_kota",
@@ -8279,7 +8023,7 @@
   {
    "id": "aku-teriak",
    "kalimat": [
-    26
+    24
    ],
    "cerita": "Aku berhenti, berbalik, berteriak bertanya kenapa semua harus ungu.",
    "dunia": "jalan_kota",
@@ -8607,7 +8351,7 @@
   {
    "id": "konser-bts",
    "kalimat": [
-    27
+    25
    ],
    "cerita": "Pak RT menjawab sambil menunjuk panggung konser ungu jauh dengan lightstick fans.",
    "dunia": "alun_alun",
@@ -8886,7 +8630,7 @@
   {
    "id": "fans-minta",
    "kalimat": [
-    28
+    26
    ],
    "cerita": "Fans ungu bersorak mengangkat lightstick, satu kota ungu untuk konser.",
    "dunia": "alun_alun",
@@ -9174,7 +8918,7 @@
   {
    "id": "konser-selesai",
    "kalimat": [
-    29
+    27
    ],
    "cerita": "Malamnya panggung konser ungu meredup, fans pulang, kota mulai sepi.",
    "dunia": "alun_alun",
@@ -9444,7 +9188,7 @@
   {
    "id": "besok-bangun",
    "kalimat": [
-    30
+    28
    ],
    "cerita": "Besok pagi aku bangun lagi dari ranjang, meregangkan badan.",
    "dunia": "kamar",
@@ -9507,7 +9251,7 @@
   {
    "id": "semua-normal",
    "kalimat": [
-    31
+    29
    ],
    "cerita": "Semua normal lagi: rumah, mobil, warga warna biasa, aku lega.",
    "dunia": "perumahan",
@@ -9592,7 +9336,7 @@
   {
    "id": "rumah-normal",
    "kalimat": [
-    32
+    30
    ],
    "cerita": "Rumahku normal lagi, warna aslinya kembali.",
    "dunia": "perumahan",
@@ -9658,7 +9402,7 @@
   {
    "id": "wali-normal",
    "kalimat": [
-    33
+    31
    ],
    "cerita": "Wali kota normal lagi, bajunya warna biasa, melambai santai.",
    "dunia": "perumahan",
@@ -9746,8 +9490,8 @@
   {
    "id": "kucing-masih",
    "kalimat": [
-    34,
-    35
+    32,
+    33
    ],
    "cerita": "Punchline: kucingku masih ungu, menatapku, aku syok lalu tertawa pasrah.",
    "dunia": "perumahan",
@@ -9829,8 +9573,8 @@
   {
    "id": "cta-warna",
    "kalimat": [
-    36,
-    37
+    34,
+    35
    ],
    "cerita": "Aku menoleh ke kamera bertanya warna apa, kucing ungu di sampingku.",
    "dunia": "perumahan",
@@ -9918,7 +9662,7 @@
   {
    "id": "semua-warna-boleh",
    "kalimat": [
-    38
+    36
    ],
    "cerita": "Warga warna-warni normal melintas santai, semua warna boleh lagi.",
    "dunia": "jalan_kota",
@@ -10028,7 +9772,7 @@
   {
    "id": "setiap-hari",
    "kalimat": [
-    39
+    37
    ],
    "cerita": "Aku berjalan santai di jalan kota normal setiap hari.",
    "dunia": "jalan_kota",
@@ -10087,7 +9831,7 @@
   {
    "id": "kecuali-ungu",
    "kalimat": [
-    40
+    38
    ],
    "cerita": "Satu pembatas ungu terakhir berdiri sendirian, aku menggeleng menunjuknya.",
    "dunia": "jalan_kota",
@@ -10161,7 +9905,7 @@
   {
    "id": "cat-habis",
    "kalimat": [
-    41
+    39
    ],
    "cerita": "Ember cat ungu kosong terguling, Pak RT mengangkat bahu, kucing ungu duduk di samping ember.",
    "dunia": "kampung",
@@ -10290,7 +10034,7 @@
  ],
  "thumbnail": {
   "t": 1.2,
-  "teks": "SEMUA JADI UNGU|KECUALI AKU",
+  "teks": "SEMUA UNGU|DIKEJAR MASSA",
   "posisi": "atas",
   "ukuran": 150
  }
