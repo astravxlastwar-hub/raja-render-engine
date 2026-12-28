@@ -60,11 +60,11 @@ function supra(A) {
   const rodaGrup = [];
   for (const s of [-1, 1]) for (const z of [1.45, -1.45]) {
     const w = G(s * 0.84, 0.37, z, g); rodaGrup.push(w);
-    add(tor(0.27, 0.105, Math.PI * 2, 48), S('', '#17171c', 0.85), 0, 0, 0, w, [0, Math.PI / 2, 0]);
-    add(cy(0.19, 0.19, 0.05, 36), S('', '#8a8f99', 0.3, { m: 0.85, env: 1.4 }), 0, 0, 0, w, [0, 0, Math.PI / 2]);
+    add(tor(0.27, 0.105, Math.PI * 2, 128), S('', '#17171c', 0.85), 0, 0, 0, w, [0, Math.PI / 2, 0]);
+    add(cy(0.19, 0.19, 0.05, 96), S('', '#8a8f99', 0.3, { m: 0.85, env: 1.4 }), 0, 0, 0, w, [0, 0, Math.PI / 2]);
     add(bx(0.07, 0.16, 0.1, 1, 0.02), S('', '#d8231c', 0.35), s * 0.03, 0.1, -0.13, w); // kaliper
     for (let i = 0; i < 5; i++) add(bx(0.055, 0.52, 0.085, 1, 0.02), S('', '#c9ccd4', 0.25, { m: 0.85, env: 1.5 }), s * 0.045, 0, 0, w, [i * Math.PI * 2 / 5, 0, 0]);
-    add(cy(0.06, 0.06, 0.09, 24), S('', '#2a2a32', 0.4, { m: 0.6 }), s * 0.045, 0, 0, w, [0, 0, Math.PI / 2]);
+    add(cy(0.06, 0.06, 0.09, 64), S('', '#2a2a32', 0.4, { m: 0.6 }), s * 0.045, 0, 0, w, [0, 0, Math.PI / 2]);
   }
   tiap((s) => {
     const nyala = s.lampuSupra || 0;
@@ -77,7 +77,7 @@ function supra(A) {
 /** Gantungan kunci emas: cincin + kunci + hati kecil */
 function kunciEmas(A) {
   const { S, add, bx, tor, sp, pr } = A, g = pr('kunciEmas'), emas = S('', '#e8b93a', 0.22, { m: 0.9, env: 1.8 });
-  add(tor(0.09, 0.016, Math.PI * 2, 40), emas, 0, 0.16, 0, g);
+  add(tor(0.09, 0.016, Math.PI * 2, 96), emas, 0, 0.16, 0, g);
   add(bx(0.045, 0.2, 0.02, 1, 0.008), emas, 0.05, -0.05, 0, g, [0, 0, 0.25]);
   add(bx(0.07, 0.035, 0.02, 1, 0.006), emas, 0.1, -0.12, 0, g, [0, 0, 0.25]);
   add(bx(0.055, 0.035, 0.02, 1, 0.006), emas, 0.085, -0.17, 0, g, [0, 0, 0.25]);

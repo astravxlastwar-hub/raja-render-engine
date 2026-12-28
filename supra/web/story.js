@@ -27,7 +27,7 @@ const N = {
     foc: [-3.4, 1.0, z], ap: 0.0012, hand: 1, sh: [-4, 0, -8], light: L(-3.4, z), world: W({}, 1),
     act: [rig(s, ARIEF, { expr: 'ariefSantai', jln: q(s * 6.4, 3), lat: 0, py: bob(s), tR: [612, 700, 0, 104, 648], tL: [388, 700, 0, 104, 648] }, [-3.4, 0.12, z])] }; },
   // 1C close-up roda depan basah + kaliper merah, kamera rendah merayap
-  '1C': (f, l, s) => ({ cam: K(s, [[6, cam([-3.55, 0.42, -5.2], [-4.36, 0.37, -6.55], 40, 3)], [9, cam([-3.75, 0.34, -5.75], [-4.36, 0.37, -6.55], 42, -2), 'lin']]),
+  '1C': (f, l, s) => ({ cam: K(s, [[6, cam([-3.35, 0.48, -4.95], [-4.36, 0.37, -6.55], 40, 3)], [9, cam([-3.55, 0.4, -5.45], [-4.36, 0.37, -6.55], 42, -2), 'lin']]),
     foc: [-4.36, 0.37, -6.55], ap: 0.0018, hand: 0.9, sh: SUPRA, light: L(-4.3, -6.5), world: W({}, 1), act: [] }),
   // 2A menatap ponsel sedih, tangan naik, kepala menunduk lalu menoleh
   '2A': (f, l, s) => { const n = clamp(pop(s, 11.4, 0.25, 1.2), 0, 1.1); return { cam: K(s, [[9, cam([-2.2, 1.3, -4.3], [-3.3, 1.2, -5.9], 40, 1)], [12, cam([-2.4, 1.24, -4.6], [-3.3, 1.18, -5.9], 41, -1), 'lin']]),
