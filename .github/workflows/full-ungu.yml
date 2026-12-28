@@ -1,0 +1,75 @@
+name: full-ungu-63dtk
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/full-ungu.yml'
+permissions:
+  contents: write
+jobs:
+  shard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Siapkan ffmpeg dan Chrome
+        run: |
+          command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          for c in google-chrome google-chrome-stable chromium chromium-browser; do command -v $c && break; done
+          echo "CHROME=$(command -v google-chrome || command -v google-chrome-stable || command -v chromium || command -v chromium-browser)" >> "$GITHUB_ENV"
+      - name: Pasang paket mesin dan buka berkas biner
+        run: |
+          cd mesin && npm ci --no-audit --no-fund
+          cd ..
+          find mesin -name '*.b64' -print0 | while IFS= read -r -d '' f; do base64 -d "$f" > "${f%.b64}" && rm "$f"; done
+      - name: Render shard ${{ matrix.shard }} dari 1902 frame bagi 6
+        run: |
+          MULAI=$(( ${{ matrix.shard }} * 317 ))
+          AKHIR=$(( MULAI + 317 ))
+          if [ $AKHIR -gt 1902 ]; then AKHIR=1902; fi
+          echo "shard ${{ matrix.shard }} frame $MULAI-$AKHIR"
+          node render-shard-ungu.mjs $MULAI $AKHIR shard-${{ matrix.shard }}.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: shard-full-ungu-${{ matrix.shard }}
+          path: shard-${{ matrix.shard }}.mp4
+          retention-days: 3
+  gabung:
+    needs: shard
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: shard-full-ungu-*
+          merge-multiple: true
+      - name: Gabung 6 shard jadi full senyap 63,4 detik
+        run: |
+          command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          for i in 0 1 2 3 4 5; do echo "file 'shard-$i.mp4'"; done > daftar.txt
+          mkdir -p hasil
+          ffmpeg -v error -y -f concat -safe 0 -i daftar.txt -c copy -movflags +faststart hasil/full-ungu-senyap.mp4
+          ffprobe -v error -show_entries format=duration -show_entries stream=width,height,r_frame_rate,nb_frames -of default=noprint_wrappers=1 hasil/full-ungu-senyap.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: full-ungu-senyap
+          path: hasil/full-ungu-senyap.mp4
+          retention-days: 3
+      - name: Simpan hasil ke branch hasil-full-ungu
+        run: |
+          git config user.name "raja-render"
+          git config user.email "raja-render@users.noreply.github.com"
+          git checkout --orphan hasil-full-ungu
+          git rm -rf --cached . >/dev/null 2>&1 || true
+          git add -f hasil/full-ungu-senyap.mp4
+          git commit -m "Full senyap In this town ungu (run ${{ github.run_id }})"
+          git push -f origin hasil-full-ungu
