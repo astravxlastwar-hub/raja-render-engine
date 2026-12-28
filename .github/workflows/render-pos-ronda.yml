@@ -1,0 +1,161 @@
+name: render-pos-ronda
+
+# Paper Diorama Pos Ronda - 2400 frame bagi 8 shard x 300 (aturan Arief), SwiftShader, stitch re-encode crf17. Audio tidak di repo.
+
+on:
+  push:
+    paths:
+      - "pos-ronda/**"
+      - ".github/workflows/render-pos-ronda.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        seg:
+          - { id: 0, start: 0, end: 299 }
+          - { id: 1, start: 300, end: 599 }
+          - { id: 2, start: 600, end: 899 }
+          - { id: 3, start: 900, end: 1199 }
+          - { id: 4, start: 1200, end: 1499 }
+          - { id: 5, start: 1500, end: 1799 }
+          - { id: 6, start: 1800, end: 2099 }
+          - { id: 7, start: 2100, end: 2399 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: pos-ronda/package-lock.json
+      - name: Install system deps (ffmpeg + Chromium headless shell libs)
+        timeout-minutes: 8
+        run: |
+          for i in 1 2 3; do
+            timeout 100 sudo apt-get update -qq && break || sleep 5
+          done
+          for i in 1 2 3; do
+            timeout 120 sudo apt-get install -y -qq -o Acquire::Retries=2 ffmpeg libnss3 libdbus-1-3 libatk1.0-0 \
+              libatk-bridge2.0-0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 \
+              libgbm1 libxkbcommon0 libpango-1.0-0 libcairo2 libcups2 libasound2t64 && break \
+              || timeout 60 sudo apt-get install -y -qq libasound2 || sleep 5
+          done
+          ffmpeg -version | head -1
+      - name: Decode binary assets (disimpan .b64 di repo)
+        working-directory: pos-ronda
+        run: |
+          base64 -d public/court/sky8k.jpg.b64 > public/court/sky8k.jpg
+          cat public/court/src/kloofendal_48d_partly_cloudy_puresky_2k.hdr.b64.part0* | base64 -d > public/court/src/kloofendal_48d_partly_cloudy_puresky_2k.hdr
+          rm public/court/sky8k.jpg.b64 public/court/src/kloofendal_48d_partly_cloudy_puresky_2k.hdr.b64.part0*
+          ls -lh public/court/sky8k.jpg public/court/src/kloofendal_48d_partly_cloudy_puresky_2k.hdr
+      - name: Install npm deps + Remotion browser
+        working-directory: pos-ronda
+        run: |
+          npm ci --no-audit --no-fund
+          npx remotion browser ensure
+      - name: Render shard ${{ matrix.seg.id }} (frame ${{ matrix.seg.start }}-${{ matrix.seg.end }})
+        working-directory: pos-ronda
+        env:
+          OUT: seg${{ matrix.seg.id }}.mp4
+          FRAME_RANGE: ${{ matrix.seg.start }}-${{ matrix.seg.end }}
+          CONCURRENCY: "3"
+        run: |
+          S=$(date +%s)
+          node scripts/render-pos-ronda-final.mjs
+          echo "shard ${{ matrix.seg.id }} render $(( $(date +%s) - S ))s"
+      - name: Verify shard frame-exact (tepat 300 frame, 1080x1920, 30fps)
+        working-directory: pos-ronda
+        run: |
+          ffprobe -v error -select_streams v:0 -count_frames \
+            -show_entries stream=width,height,r_frame_rate,nb_read_frames \
+            -show_entries format=duration -of json seg${{ matrix.seg.id }}.mp4 | tee probe.json
+          python3 - <<'PY'
+          import json
+          p = json.load(open("probe.json"))
+          v = p["streams"][0]
+          assert v["width"] == 1080 and v["height"] == 1920, v
+          assert v["r_frame_rate"] == "30/1", v
+          assert int(v["nb_read_frames"]) == 300, v
+          print("SHARD_OK frames=300 1080x1920 30fps")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pos-ronda-seg${{ matrix.seg.id }}
+          path: pos-ronda/seg${{ matrix.seg.id }}.mp4
+          retention-days: 7
+
+  stitch:
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: pos-ronda-seg*
+          merge-multiple: true
+      - name: Install ffmpeg + pillow
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install --quiet pillow
+          ls -lh seg*.mp4
+      - name: Concat 8 shard + re-encode satu pass crf17 (GOP bersih)
+        run: |
+          : > list.txt
+          for i in $(seq 0 7); do echo "file 'seg$i.mp4'" >> list.txt; done
+          ls -lh seg*.mp4; wc -l list.txt
+          cat list.txt
+          ffmpeg -y -f concat -safe 0 -i list.txt \
+            -c:v libx264 -crf 17 -preset medium -pix_fmt yuv420p -r 30 \
+            -movflags +faststart silent.mp4
+      - name: Verify silent.mp4 frame-exact (2400 frame, 80s, 1080x1920, 30fps)
+        run: |
+          ffprobe -v error -select_streams v:0 -count_frames \
+            -show_entries stream=width,height,r_frame_rate,nb_read_frames,codec_name \
+            -show_entries format=duration -of json silent.mp4 | tee probe.json
+          python3 - <<'PY'
+          import json
+          p = json.load(open("probe.json"))
+          v = p["streams"][0]
+          assert v["width"] == 1080 and v["height"] == 1920, v
+          assert v["r_frame_rate"] == "30/1", v
+          assert int(v["nb_read_frames"]) == 2400, v
+          assert abs(float(p["format"]["duration"]) - 80.0) < 0.1, p["format"]
+          print("SILENT_OK frames=2400 durasi=80s 1080x1920 30fps")
+          PY
+      - name: QC frame batas sambungan (sebelum/sesudah tiap batas shard)
+        run: |
+          mkdir -p batas
+          SEL=$(python3 -c "print('+'.join(f'eq(n\\,{f})' for b in range(300,2400,300) for f in (b-1,b)))")
+          ffmpeg -y -v error -i silent.mp4 -vf "select='$SEL'" -vsync vfr batas/seq%02d.png
+          ls batas/ | wc -l
+          python3 - <<'PY'
+          from PIL import Image, ImageDraw
+          bounds = list(range(60, 2400, 60))
+          tw, th = 216, 384
+          sheet = Image.new("RGB", (tw*2, (th+22)*len(bounds)), (20,20,20))
+          d = ImageDraw.Draw(sheet)
+          for r, b in enumerate(bounds):
+              for c in range(2):
+                  im = Image.open(f"batas/seq{r*2+c+1:02d}.png").resize((tw, th))
+                  sheet.paste(im, (c*tw, r*(th+22)+22))
+              d.text((4, r*(th+22)+4), f"batas {b}: frame {b-1} | {b}", fill=(255,255,0))
+          sheet.save("qc-batas-sambungan.jpg", quality=88)
+          print("qc-batas-sambungan.jpg", sheet.size)
+          PY
+          ls -lh silent.mp4 qc-batas-sambungan.jpg
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pos-ronda-silent
+          path: |
+            silent.mp4
+            qc-batas-sambungan.jpg
+            probe.json
+          retention-days: 7
