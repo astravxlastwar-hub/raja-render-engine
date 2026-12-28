@@ -22,7 +22,7 @@ function supra(A) {
     telur([0, 1.0, -0.2], [0.7, 0.33, 1.12], 1, 0.08),          // kabin kaca gelap
     telur([0, 1.2, -0.38], [0.6, 0.16, 0.92], 0, 0.06),         // atap
     peti([0, 0.3, 0], [0.86, 0.16, 2.18], 0.14, 0, 0.05),       // rok bawah
-  ], { warna: [ORANYE, '#10161f', '#15151a'], kasar: 0.22, kilap: 1 });
+  ], { warna: [ORANYE, '#10161f', '#15151a'], kasar: 0.22, kilap: 1, h: 0.011 });
   const cat = S('', ORANYE, 0.22, { env: 1.4 }), hitam = S('', '#141419', 0.5);
   // spoiler besar khas MK4: dua tiang + sayap melengkung + pelat ujung
   for (const s of [-1, 1]) {
