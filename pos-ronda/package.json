@@ -1,0 +1,30 @@
+{
+  "name": "paper-diorama-salah-sedikit",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "dependencies": {
+    "@react-three/fiber": "9.4.0",
+    "@react-three/postprocessing": "3.0.4",
+    "@remotion/bundler": "4.0.549",
+    "@remotion/cli": "4.0.549",
+    "@remotion/renderer": "4.0.549",
+    "@remotion/three": "4.0.549",
+    "n8ao": "1.9.1",
+    "postprocessing": "6.36.6",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "remotion": "4.0.549",
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.0.0",
+    "@types/three": "0.170.0",
+    "typescript": "5.7.2"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "stills": "node scripts/kampung-stills.mjs",
+    "render": "node scripts/render-final.mjs"
+  }
+}
