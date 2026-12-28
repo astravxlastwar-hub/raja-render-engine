@@ -10,9 +10,7 @@ jobs:
           - { s: 0, rentang: "0-224" }
           - { s: 1, rentang: "225-449" }
           - { s: 2, rentang: "450-674" }
-          - { s: 3, rentang: "675-899" }
-          - { s: 4, rentang: "900-1124" }
-          - { s: 5, rentang: "1125-1349" }
+          - { s: 3, rentang: "675-749" }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
