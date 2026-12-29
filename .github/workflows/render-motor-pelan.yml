@@ -1,0 +1,104 @@
+name: render-motor-pelan-30dtk
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/render-motor-pelan.yml'
+      - 'proyek-motor/**'
+permissions:
+  contents: write
+concurrency:
+  group: render-motor-pelan
+  cancel-in-progress: false
+jobs:
+  tes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Siapkan ffmpeg dan Chrome
+        run: |
+          command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          echo "CHROME=$(command -v google-chrome || command -v google-chrome-stable || command -v chromium || command -v chromium-browser)" >> "$GITHUB_ENV"
+          test -n "$(command -v google-chrome || command -v google-chrome-stable || command -v chromium || command -v chromium-browser)"
+      - name: Buka berkas biner
+        run: |
+          find proyek-motor -name '*.b64' -print0 | while IFS= read -r -d '' f; do base64 -d "$f" > "${f%.b64}" && rm "$f"; done
+      - name: Tes kecil frame 0-11 dan 480-491
+        run: |
+          cd proyek-motor
+          node tools/render.mjs --rentang 0-11,480-491 --jendela 3
+          ls frame/*.jpg | wc -l
+          test "$(ls frame/*.jpg | wc -l)" = "24"
+          ffprobe -v error -show_entries stream=width,height -of csv=p=0 frame/0000.jpg
+          ffprobe -v error -show_entries stream=width,height -of csv=p=0 frame/0480.jpg
+  shard:
+    needs: tes
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Siapkan ffmpeg dan Chrome
+        run: |
+          command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          echo "CHROME=$(command -v google-chrome || command -v google-chrome-stable || command -v chromium || command -v chromium-browser)" >> "$GITHUB_ENV"
+          test -n "$(command -v google-chrome || command -v google-chrome-stable || command -v chromium || command -v chromium-browser)"
+      - name: Buka berkas biner
+        run: |
+          find proyek-motor -name '*.b64' -print0 | while IFS= read -r -d '' f; do base64 -d "$f" > "${f%.b64}" && rm "$f"; done
+      - name: Render shard ${{ matrix.shard }} (150 frame)
+        run: |
+          cd proyek-motor
+          AWAL=$(( ${{ matrix.shard }} * 150 ))
+          AKHIR=$(( AWAL + 149 ))
+          node tools/render.mjs --rentang $AWAL-$AKHIR --jendela 3
+          test "$(ls frame/*.jpg | wc -l)" = "150"
+          ffmpeg -v error -y -framerate 30 -start_number $AWAL -i frame/%04d.jpg -frames:v 150 -vf 'scale=in_range=pc:out_range=tv:out_color_matrix=bt709,format=yuv420p' -c:v libx264 -preset veryfast -crf 18 -color_range tv -colorspace bt709 -color_primaries bt709 -color_trc bt709 ../shard-${{ matrix.shard }}.mp4
+          ffprobe -v error -show_entries format=duration -show_entries stream=width,height,r_frame_rate,nb_frames -of default=noprint_wrappers=1 ../shard-${{ matrix.shard }}.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: motor-shard-${{ matrix.shard }}
+          path: shard-${{ matrix.shard }}.mp4
+          retention-days: 3
+  gabung:
+    needs: shard
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: motor-shard-*
+          merge-multiple: true
+      - name: Gabung 6 shard jadi video senyap 30 detik
+        run: |
+          command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          for i in 0 1 2 3 4 5; do echo "file 'shard-$i.mp4'"; done > daftar.txt
+          mkdir -p hasil
+          ffmpeg -v error -y -f concat -safe 0 -i daftar.txt -c copy -movflags +faststart hasil/motor-pelan-senyap.mp4
+          ffprobe -v error -show_entries format=duration -show_entries stream=width,height,r_frame_rate,nb_frames -of default=noprint_wrappers=1 hasil/motor-pelan-senyap.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: motor-pelan-senyap
+          path: hasil/motor-pelan-senyap.mp4
+          retention-days: 3
+      - name: Simpan hasil ke branch hasil-motor-pelan
+        run: |
+          git config user.name "raja-render"
+          git config user.email "raja-render@users.noreply.github.com"
+          git checkout --orphan hasil-motor-pelan
+          git rm -rf --cached . >/dev/null 2>&1 || true
+          git add -f hasil/motor-pelan-senyap.mp4
+          git commit -m "Video senyap Pelan-Pelan Saja 30 detik (run ${{ github.run_id }})"
+          git push -f origin hasil-motor-pelan
