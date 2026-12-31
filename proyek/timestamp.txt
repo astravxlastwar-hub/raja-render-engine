@@ -1,0 +1,69 @@
+TIMESTAMP TERUKUR DARI AUDIO
+NASKAH = kata yang diucapkan (jadi subtitle) · TAG = bunyi ekspresi, bukan kata (tidak jadi subtitle)
+
+0:00.02 - 0:02.06  NASKAH  Di kota ini jika berbohong semua akan joget.
+                       Di 0.02 · kota 0.10 · ini 0.36 · jika 0.54 · berbohong 0.78 · semua 1.22 · akan 1.50 · joget. 1.72
+0:02.64 - 0:04.62  NASKAH  Baru berhenti kalau orangnya ngomong jujur.
+                       Baru 2.64 · berhenti 2.92 · kalau 3.32 · orangnya 3.56 · ngomong 3.86 · jujur. 4.22
+0:04.94 - 0:07.03  NASKAH  Kepala dinas bilang jalannya sudah mulus.
+                       Kepala 4.94 · dinas 5.26 · bilang 5.56 · jalannya 5.90 · sudah 6.34 · mulus. 6.58
+0:07.28 - 0:09.53  NASKAH  Lubangnya gede banget, lele aja muat di situ.
+                       Lubangnya 7.28 · gede 7.72 · banget, 7.96 · lele 8.50 · aja 8.78 · muat 8.98 · di 9.18 · situ. 9.28
+0:09.98 - 0:12.07  NASKAH  Musik langsung bunyi, kakinya joget sendiri.
+                       Musik 9.98 · langsung 10.28 · bunyi, 10.58 · kakinya 11.00 · joget 11.38 · sendiri. 11.66
+0:12.22 - 0:14.68  NASKAH  Pejabat sebelah bilang anggaran habis buat rakyat.
+                       Pejabat 12.22 · sebelah 12.62 · bilang 13.16 · anggaran 13.44 · habis 13.86 · buat 14.16 · rakyat. 14.38
+0:14.96 - 0:16.14  NASKAH  Jogetnya malah lebih kencang.
+                       Jogetnya 14.96 · malah 15.36 · lebih 15.56 · kencang. 15.78
+0:16.63 - 0:18.66  NASKAH  Juru bicara bilang, kami nggak tahu apa-apa.
+                       Juru 16.63 · bicara 16.92 · bilang, 17.28 · kami 17.68 · nggak 17.86 · tahu 18.02 · apa-apa. 18.18
+0:18.86 - 0:20.05  NASKAH  Satu ruangan joget semua.
+                       Satu 18.86 · ruangan 19.12 · joget 19.48 · semua. 19.80
+0:20.30 - 0:22.12  NASKAH  Kukira aturan ini cuma kena pejabat.
+                       Kukira 20.30 · aturan 20.72 · ini 21.12 · cuma 21.28 · kena 21.50 · pejabat. 21.70
+0:22.46 - 0:24.48  NASKAH  Ternyata aku bilang sudah makan aja ikut joget.
+                       Ternyata 22.46 · aku 22.86 · bilang 23.06 · sudah 23.30 · makan 23.52 · aja 23.80 · ikut 23.98 · joget. 24.18
+0:24.82 - 0:26.96  NASKAH  Begitu ngaku belum makan, musiknya berhenti.
+                       Begitu 24.82 · ngaku 25.18 · belum 25.48 · makan, 25.72 · musiknya 26.14 · berhenti. 26.56
+0:27.30 - 0:29.75  NASKAH  Sejak itu warga bawa kursi ke konferensi pers.
+                       Sejak 27.30 · itu 27.64 · warga 27.94 · bawa 28.26 · kursi 28.48 · ke 28.80 · konferensi 28.90 · pers. 29.42
+0:29.94 - 0:32.10  NASKAH  Bukan buat duduk, buat nonton pejabat joget.
+                       Bukan 29.94 · buat 30.22 · duduk, 30.42 · buat 30.84 · nonton 31.04 · pejabat 31.40 · joget. 31.78
+0:32.40 - 0:35.00  NASKAH  Pejabat coba pakai tulisan biar nggak usah ngomong.
+                       Pejabat 32.40 · coba 32.78 · pakai 33.10 · tulisan 33.40 · biar 34.12 · nggak 34.30 · usah 34.48 · ngomong. 34.66
+0:35.22 - 0:37.56  NASKAH  Tulisannya bohong, tangannya tetap joget.
+                       Tulisannya 35.22 · bohong, 35.68 · tangannya 36.52 · tetap 36.92 · joget. 37.20
+0:37.72 - 0:38.77  NASKAH  Wakilnya disuruh ngomong.
+                       Wakilnya 37.72 · disuruh 38.06 · ngomong. 38.40
+0:39.18 - 0:40.70  NASKAH  Eh, wakilnya joget paling semangat.
+                       Eh, 39.18 · wakilnya 39.38 · joget 39.72 · paling 40.06 · semangat. 40.34
+0:40.94 - 0:44.72  NASKAH  Pas peresmian jalan, wartawan nanya, Bapak yakin jalan ini sudah diperbaiki?
+                       Pas 40.94 · peresmian 41.14 · jalan, 41.58 · wartawan 41.94 · nanya, 42.36 · Bapak 42.80 · yakin 43.08 · jalan 43.38 · ini 43.68 · sudah 43.86 · diperbaiki? 44.08
+0:45.14 - 0:45.99  NASKAH  Pejabatnya senyum.
+                       Pejabatnya 45.14 · senyum. 45.66
+0:46.20 - 0:46.93  NASKAH  Sudah, katanya.
+                       Sudah, 46.20 · katanya. 46.54
+0:47.24 - 0:48.22  NASKAH  Ra Penak langsung naik.
+                       Ra 47.24 · Penak 47.36 · langsung 47.66 · naik. 47.98
+0:48.58 - 0:50.22  NASKAH  Semua pejabat joget di depan lubang jalan.
+                       Semua 48.58 · pejabat 48.84 · joget 49.14 · di 49.38 · depan 49.46 · lubang 49.66 · jalan. 49.92
+0:50.58 - 0:52.37  NASKAH  Joget terus sampai dasinya lepas.
+                       Joget 50.58 · terus 51.02 · sampai 51.30 · dasinya 51.58 · lepas. 51.90
+0:52.64 - 0:54.58  NASKAH  Akhirnya dia teriak, belum diperbaiki!
+                       Akhirnya 52.64 · dia 52.92 · teriak, 53.08 · belum 53.70 · diperbaiki! 53.96
+0:54.96 - 0:57.20  NASKAH  Anggarannya belum turun, aku cuma disuruh meresmikan!
+                       Anggarannya 54.96 · belum 55.38 · turun, 55.60 · aku 56.04 · cuma 56.20 · disuruh 56.40 · meresmikan! 56.68
+0:57.48 - 0:58.22  NASKAH  Musik berhenti.
+                       Musik 57.48 · berhenti. 57.78
+0:58.50 - 0:59.55  NASKAH  Kakinya ikut berhenti.
+                       Kakinya 58.50 · ikut 58.92 · berhenti. 59.12
+0:59.86 - 1:00.47  NASKAH  Warga diam.
+                       Warga 59.86 · diam. 60.16
+1:00.72 - 1:02.01  NASKAH  Lubang jalannya masih di situ.
+                       Lubang 60.72 · jalannya 61.02 · masih 61.36 · di 61.58 · situ. 61.68
+1:02.36 - 1:04.02  NASKAH  Di kotamu, siapa yang paling lama joget?
+                       Di 62.36 · kotamu, 62.46 · siapa 62.88 · yang 63.12 · paling 63.26 · lama 63.46 · joget? 63.66
+1:04.42 - 1:06.50  NASKAH  Pejabat sebelah buka mulut, kami berjanji...
+                       Pejabat 64.42 · sebelah 64.80 · buka 65.08 · mulut, 65.30 · kami 65.78 · berjanji... 66.02
+1:06.76 - 1:07.95  NASKAH  Musiknya mulai lagi.
+                       Musiknya 66.76 · mulai 67.26 · lagi. 67.60

@@ -1,5 +1,5 @@
 {
- "judul": "Di Kota Ini, Semua Masalah Dirapatkan",
+ "judul": "Yang Berbohong Joget",
  "rasio": [
   "9:16"
  ],
@@ -11,199 +11,112 @@
   "on": true,
   "maks": 5
  },
- "ekor": 0.9,
+ "ekor": 0.7,
  "adegan": [
   {
-   "id": "hook-rapat",
+   "id": "p01-hook",
    "kalimat": [
     0
    ],
-   "cerita": "Ruang rapat penuh pejabat mengelilingi meja panjang, kucing tidur di berkas, aku berdiri bingung di depan.",
-   "dunia": "kantor",
-   "cahaya": "ruang_siang",
+   "cerita": "Barisan pejabat dan warga hadap kamera di jalan kota, narator di depan, lubang di samping.",
+   "dunia": "jalan_kota",
+   "cahaya": "siang",
    "ubah": {
-    "buang": [
-     "meja1",
-     "meja2",
-     "kursi1",
-     "kursi2",
-     "laptop1",
-     "laptop2",
-     "gelas_kopi1",
-     "buku_tutup1"
-    ],
     "tambah": [
      [
-      "meja_rapat",
-      0,
-      -0.45,
-      0,
-      {
-       "L": 2.7
-      },
-      "mejaR"
-     ],
-     [
-      "kursi_kantor",
-      -1,
-      -1.15,
-      0,
-      {},
-      "kursiR1"
-     ],
-     [
-      "kursi_kantor",
-      -0.34,
-      -1.15,
-      0,
-      {},
-      "kursiR2"
-     ],
-     [
-      "kursi_kantor",
-      0.34,
-      -1.15,
-      0,
-      {},
-      "kursiR3"
-     ],
-     [
-      "kursi_kantor",
-      1,
-      -1.15,
-      0,
-      {},
-      "kursiR4"
-     ],
-     [
-      "kucing_notulen",
+      "lubang_jalan",
       0.95,
-      -0.42,
-      15,
+      -1.55,
+      0,
       {
-       "y": 0.64
+       "besar": 1.25
       },
-      "kucing1"
+      "lubang1"
+     ],
+     [
+      "lele",
+      0.95,
+      -1.45,
+      0,
+      {},
+      "lele1"
      ]
     ]
    },
    "aktor": {
-    "pj1": {
-     "pemeran": "pejabat",
+    "aku": {
+     "pemeran": "utama",
      "di": [
-      -1,
-      -1.12,
+      -0.55,
+      -0.7,
       0
      ],
      "wajah": "yakin",
      "aksi": [
       [
        0,
-       "duduk",
-       {
-        "di": "kursiR1.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.3,
        "jelaskan"
       ]
      ]
     },
-    "pj2": {
-     "pemeran": "pejabat2",
+    "kd": {
+     "pemeran": "kepala_dinas",
      "di": [
-      -0.34,
-      -1.12,
+      -1.25,
+      -1.9,
       0
      ],
-     "wajah": "datar",
+     "wajah": "senyum",
      "aksi": [
       [
        0,
-       "duduk",
-       {
-        "di": "kursiR2.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.5,
-       "angguk"
+       "diam"
       ]
      ]
     },
-    "pj3": {
-     "pemeran": "pegawai",
+    "ps": {
+     "pemeran": "pejabat_sebelah",
      "di": [
-      0.34,
-      -1.12,
+      -0.45,
+      -1.95,
       0
      ],
-     "wajah": "datar",
+     "wajah": "senyum",
      "aksi": [
       [
        0,
-       "duduk",
-       {
-        "di": "kursiR3.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.4,
-       "tulis"
+       "diam"
       ]
      ]
     },
-    "pj4": {
-     "pemeran": "wali",
+    "wakil": {
+     "pemeran": "wakil",
      "di": [
-      1,
-      -1.12,
-      0
-     ],
-     "wajah": "yakin",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR4.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.6,
-       "tepuk"
-      ]
-     ]
-    },
-    "aku": {
-     "pemeran": "utama",
-     "di": [
-      -2.05,
       0.35,
-      55
+      -1.9,
+      0
      ],
-     "wajah": "bingung",
+     "wajah": "senyum",
      "aksi": [
       [
        0,
-       "jalan",
-       {
-        "ke": [
-         -1.75,
-         0.15,
-         45
-        ],
-        "cepat": 1.1
-       }
-      ],
+       "diam"
+      ]
+     ],
+     "skala": 0.92
+    },
+    "warga1": {
+     "pemeran": "warga1",
+     "di": [
+      1.55,
+      -2,
+      0
+     ],
+     "wajah": "datar",
+     "aksi": [
       [
-       "@rapat",
-       "angkat_bahu"
+       0,
+       "diam"
       ]
      ]
     }
@@ -212,49 +125,49 @@
     {
      "jenis": "lebar",
      "target": [
-      "pj2",
-      "pj3"
+      "aku",
+      "ps"
      ],
-     "sudut": -12,
-     "bingkai": 3.1,
-     "gerak": "orbit_kanan+maju",
-     "tinggi": 9,
-     "pinggir": 0.7,
+     "gerak": "maju",
+     "sudut": 0,
+     "bingkai": 3.4,
+     "pinggir": 0.6,
      "zum": [
       [
-       "@rapat",
+       "@berbohong",
        1.12
       ]
      ]
     }
-   ],
-   "sfx": [
-    [
-     "@rapat",
-     "pop",
-     0.5
-    ]
    ]
   },
   {
-   "id": "kecuali-masalah",
+   "id": "p02-jujur",
    "kalimat": [
     1
    ],
-   "cerita": "Di luar, lubang jalan menganga sendirian, tidak ada yang mengurus.",
+   "cerita": "Narator nunjuk barisan, satu pejabat joget kecil lalu berhenti pas kata jujur.",
    "dunia": "jalan_kota",
    "cahaya": "siang",
    "ubah": {
     "tambah": [
      [
       "lubang_jalan",
-      0,
-      -1.2,
+      0.95,
+      -1.55,
       0,
       {
-       "besar": 1.15
+       "besar": 1.25
       },
       "lubang1"
+     ],
+     [
+      "lele",
+      0.95,
+      -1.45,
+      0,
+      {},
+      "lele1"
      ]
     ]
    },
@@ -262,491 +175,57 @@
     "aku": {
      "pemeran": "utama",
      "di": [
-      -1.6,
-      0.5,
-      70
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "jalan",
-       {
-        "ke": [
-         -0.9,
-         0.1,
-         80
-        ],
-        "cepat": 1.2
-       }
-      ],
-      [
-       "@masalahnya",
-       "tunjuk"
-      ]
-     ]
-    }
-   },
-   "kamera": [
-    {
-     "jenis": "sedang",
-     "target": [
-      "lubang1"
-     ],
-     "sudut": 18,
-     "bingkai": 2.4,
-     "gerak": "orbit_kiri+maju",
-     "tinggi": 14,
-     "zum": [
-      [
-       "@masalahnya",
-       1.15
-      ]
-     ]
-    }
-   ],
-   "sfx": [
-    [
-     "@masalahnya",
-     "impact",
-     0.45
-    ]
-   ]
-  },
-  {
-   "id": "lubang-dirapatkan",
-   "kalimat": [
-    2
-   ],
-   "cerita": "Pejabat rapat mengelilingi lubang jalan sambil menunjuk-nunjuk, tidak ada yang menutup.",
-   "dunia": "jalan_kota",
-   "cahaya": "siang",
-   "ubah": {
-    "tambah": [
-     [
-      "lubang_jalan",
-      0,
-      -1.1,
-      0,
-      {
-       "besar": 1.1
-      },
-      "lubang1"
-     ],
-     [
-      "meja_rapat",
-      0,
-      0.75,
-      0,
-      {
-       "L": 2.2
-      },
-      "mejaR"
-     ],
-     [
-      "kursi_kantor",
-      -0.7,
-      0.05,
-      180,
-      {},
-      "kursiR1"
-     ],
-     [
-      "kursi_kantor",
-      0.7,
-      0.05,
-      180,
-      {},
-      "kursiR2"
-     ]
-    ]
-   },
-   "aktor": {
-    "pj1": {
-     "pemeran": "pejabat",
-     "di": [
-      -0.7,
-      0.08,
-      180
+      -1.15,
+      -0.85,
+      35
      ],
      "wajah": "yakin",
      "aksi": [
       [
        0,
-       "duduk",
-       {
-        "di": "kursiR1.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.2,
        "tunjuk"
       ]
      ]
     },
-    "pj2": {
-     "pemeran": "pejabat2",
+    "kd": {
+     "pemeran": "kepala_dinas",
      "di": [
-      0.7,
-      0.08,
-      180
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR2.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.4,
-       "angguk"
-      ]
-     ]
-    },
-    "aku": {
-     "pemeran": "utama",
-     "di": [
-      -1.7,
-      -0.6,
-      80
+      -0.25,
+      -1.85,
+      0
      ],
      "wajah": "bingung",
      "aksi": [
       [
        0,
-       "hadap",
+       "joget_rapenak",
        {
-        "ke": "lubang1",
-        "ikut": 1
+        "v": 0.8
        }
       ],
       [
-       "@dirapatkan",
-       "angkat_bahu"
-      ]
-     ]
-    }
-   },
-   "kamera": [
-    {
-     "jenis": "lebar",
-     "target": [
-      "lubang1"
-     ],
-     "sudut": -16,
-     "bingkai": 3,
-     "gerak": "orbit_kanan+maju",
-     "tinggi": 13,
-     "zum": [
-      [
-       "@dirapatkan",
-       1.12
-      ]
-     ]
-    }
-   ],
-   "sfx": [
-    [
-     "@dirapatkan",
-     "pop",
-     0.5
-    ]
-   ]
-  },
-  {
-   "id": "banjir-dirapatkan",
-   "kalimat": [
-    3
-   ],
-   "cerita": "Air banjir menggenangi jalan, pejabat tetap rapat di meja yang kakinya terendam.",
-   "dunia": "jalan_kota",
-   "cahaya": "mendung",
-   "cuaca": "gerimis",
-   "ubah": {
-    "tambah": [
-     [
-      "air_banjir",
-      0,
-      0,
-      0,
-      {
-       "L": 9,
-       "D": 5
-      },
-      "air1"
-     ],
-     [
-      "meja_rapat",
-      0,
-      -0.6,
-      0,
-      {
-       "L": 2.2
-      },
-      "mejaR"
-     ],
-     [
-      "kursi_kantor",
-      -0.7,
-      -1.3,
-      0,
-      {},
-      "kursiR1"
-     ],
-     [
-      "kursi_kantor",
-      0.7,
-      -1.3,
-      0,
-      {},
-      "kursiR2"
-     ]
-    ]
-   },
-   "aktor": {
-    "pj1": {
-     "pemeran": "pejabat",
-     "di": [
-      -0.7,
-      -1.28,
-      0
-     ],
-     "wajah": "yakin",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR1.duduk",
-        "langsung": 1
-       }
+       "@jujur",
+       "diam"
       ],
       [
-       0.2,
-       "jelaskan"
+       "@jujur",
+       "wajah",
+       "puas"
       ]
      ]
     },
-    "pj2": {
-     "pemeran": "pejabat2",
+    "ps": {
+     "pemeran": "pejabat_sebelah",
      "di": [
-      0.7,
-      -1.28,
-      0
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR2.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.4,
-       "tulis"
-      ]
-     ]
-    },
-    "aku": {
-     "pemeran": "utama",
-     "di": [
-      1.7,
-      0.7,
-      -60
-     ],
-     "wajah": "kaget",
-     "aksi": [
-      [
-       0,
-       "jalan",
-       {
-        "ke": [
-         1.25,
-         0.35,
-         -70
-        ],
-        "cepat": 1.1
-       }
-      ],
-      [
-       "@dirapatkan",
-       "tunjuk"
-      ]
-     ]
-    }
-   },
-   "gerak": {
-    "air1": [
-     [
-      0,
-      0,
-      0,
-      0,
-      0.02
-     ],
-     [
-      1.2,
-      0,
-      0,
-      0,
-      0.1
-     ]
-    ]
-   },
-   "kamera": [
-    {
-     "jenis": "lebar",
-     "target": [
-      "mejaR"
-     ],
-     "sudut": 14,
-     "bingkai": 3,
-     "gerak": "orbit_kiri+maju",
-     "tinggi": 11,
-     "zum": [
-      [
-       "@dirapatkan",
-       1.12
-      ]
-     ]
-    }
-   ],
-   "sfx": [
-    [
-     "@Banjir",
-     "tuang_air",
-     0.5
-    ],
-    [
-     "@dirapatkan",
-     "pop",
-     0.45
-    ]
-   ]
-  },
-  {
-   "id": "sampah-dirapatkan",
-   "kalimat": [
-    4
-   ],
-   "cerita": "Tumpukan sampah besar di pinggir jalan, pejabat rapat menghadapnya seperti tamu kehormatan.",
-   "dunia": "jalan_kota",
-   "cahaya": "siang",
-   "ubah": {
-    "tambah": [
-     [
-      "tumpukan_sampah",
-      0.4,
-      -1.5,
-      0,
-      {
-       "s": 1.25
-      },
-      "sampah1"
-     ],
-     [
-      "meja_rapat",
-      -0.5,
       0.55,
-      8,
-      {
-       "L": 2
-      },
-      "mejaR"
-     ],
-     [
-      "kursi_kantor",
-      -1.1,
-      -0.15,
-      170,
-      {},
-      "kursiR1"
-     ],
-     [
-      "kursi_kantor",
-      0.1,
-      -0.15,
-      190,
-      {},
-      "kursiR2"
-     ]
-    ]
-   },
-   "aktor": {
-    "pj1": {
-     "pemeran": "pejabat",
-     "di": [
-      -1.1,
-      -0.12,
-      170
-     ],
-     "wajah": "yakin",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR1.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.2,
-       "jelaskan"
-      ]
-     ]
-    },
-    "pj2": {
-     "pemeran": "pejabat2",
-     "di": [
-      0.1,
-      -0.12,
-      190
+      -1.9,
+      0
      ],
      "wajah": "datar",
      "aksi": [
       [
        0,
-       "duduk",
-       {
-        "di": "kursiR2.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.4,
-       "angguk"
-      ]
-     ]
-    },
-    "aku": {
-     "pemeran": "utama",
-     "di": [
-      1.75,
-      0.6,
-      -70
-     ],
-     "wajah": "bingung",
-     "aksi": [
-      [
-       0,
-       "hadap",
-       {
-        "ke": "sampah1",
-        "ikut": 1
-       }
-      ],
-      [
-       "@dirapatkan",
-       "garuk"
+       "diam"
       ]
      ]
     }
@@ -755,1779 +234,135 @@
     {
      "jenis": "sedang",
      "target": [
-      "sampah1"
+      "aku",
+      "kd"
      ],
-     "sudut": -20,
-     "bingkai": 2.7,
-     "gerak": "orbit_kanan+maju",
-     "tinggi": 10,
+     "gerak": "orbit_kiri+maju",
+     "sudut": -18,
+     "bingkai": 2.9,
+     "pinggir": 0.6,
      "zum": [
       [
-       "@dirapatkan",
+       "@jujur",
        1.13
       ]
      ]
     }
-   ],
-   "sfx": [
-    [
-     "@dirapatkan",
-     "pop",
-     0.5
-    ]
    ]
   },
   {
-   "id": "kucing-notulen",
+   "id": "p03-mulus",
    "kalimat": [
-    5
+    2
    ],
-   "cerita": "Kucing kantor duduk di meja rapat memegang posisi notulen, pejabat menoleh hormat.",
-   "dunia": "kantor",
-   "cahaya": "ruang_siang",
-   "ubah": {
-    "buang": [
-     "meja1",
-     "meja2",
-     "kursi1",
-     "kursi2",
-     "laptop1",
-     "laptop2",
-     "gelas_kopi1",
-     "buku_tutup1"
-    ],
-    "tambah": [
-     [
-      "meja_rapat",
-      0,
-      -0.45,
-      0,
-      {
-       "L": 2.7
-      },
-      "mejaR"
-     ],
-     [
-      "kursi_kantor",
-      -1,
-      -1.15,
-      0,
-      {},
-      "kursiR1"
-     ],
-     [
-      "kursi_kantor",
-      -0.34,
-      -1.15,
-      0,
-      {},
-      "kursiR2"
-     ],
-     [
-      "kursi_kantor",
-      0.34,
-      -1.15,
-      0,
-      {},
-      "kursiR3"
-     ],
-     [
-      "kursi_kantor",
-      1,
-      -1.15,
-      0,
-      {},
-      "kursiR4"
-     ],
-     [
-      "kucing_notulen",
-      0.95,
-      -0.42,
-      15,
-      {
-       "y": 0.64
-      },
-      "kucing1"
-     ]
-    ]
-   },
-   "aktor": {
-    "pj1": {
-     "pemeran": "pejabat",
-     "di": [
-      -1,
-      -1.12,
-      0
-     ],
-     "wajah": "yakin",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR1.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.3,
-       "tunjuk"
-      ]
-     ]
-    },
-    "pj2": {
-     "pemeran": "pejabat2",
-     "di": [
-      -0.34,
-      -1.12,
-      0
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR2.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.5,
-       "angguk"
-      ]
-     ]
-    },
-    "pj3": {
-     "pemeran": "pegawai",
-     "di": [
-      0.34,
-      -1.12,
-      0
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR3.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.4,
-       "tulis"
-      ]
-     ]
-    },
-    "pj4": {
-     "pemeran": "wali",
-     "di": [
-      1,
-      -1.12,
-      0
-     ],
-     "wajah": "yakin",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR4.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.6,
-       "tepuk"
-      ]
-     ]
-    },
-    "aku": {
-     "pemeran": "utama",
-     "di": [
-      -1.5,
-      0.8,
-      40
-     ],
-     "wajah": "kaget",
-     "aksi": [
-      [
-       0,
-       "hadap",
-       {
-        "ke": "kucing1",
-        "ikut": 1
-       }
-      ],
-      [
-       "@notulen",
-       "tunjuk"
-      ]
-     ]
-    }
-   },
-   "kamera": [
-    {
-     "jenis": "sedang",
-     "target": [
-      "kucing1"
-     ],
-     "sudut": 16,
-     "bingkai": 1.9,
-     "gerak": "orbit_kiri+maju",
-     "tinggi": 12,
-     "zum": [
-      [
-       "@notulen",
-       1.16
-      ]
-     ]
-    }
-   ],
-   "sfx": [
-    [
-     "@kucing",
-     "pop",
-     0.55
-    ]
-   ]
-  },
-  {
-   "id": "kucing-tidur",
-   "kalimat": [
-    6
-   ],
-   "cerita": "Close-up kucing notulen tidur melingkar di atas berkas, ekornya berayun, pejabat tetap rapat.",
-   "dunia": "kantor",
-   "cahaya": "ruang_siang",
-   "ubah": {
-    "buang": [
-     "meja1",
-     "meja2",
-     "kursi1",
-     "kursi2",
-     "laptop1",
-     "laptop2",
-     "gelas_kopi1",
-     "buku_tutup1"
-    ],
-    "tambah": [
-     [
-      "meja_rapat",
-      0,
-      -0.45,
-      0,
-      {
-       "L": 2.7
-      },
-      "mejaR"
-     ],
-     [
-      "kursi_kantor",
-      -1,
-      -1.15,
-      0,
-      {},
-      "kursiR1"
-     ],
-     [
-      "kursi_kantor",
-      -0.34,
-      -1.15,
-      0,
-      {},
-      "kursiR2"
-     ],
-     [
-      "kursi_kantor",
-      0.34,
-      -1.15,
-      0,
-      {},
-      "kursiR3"
-     ],
-     [
-      "kursi_kantor",
-      1,
-      -1.15,
-      0,
-      {},
-      "kursiR4"
-     ],
-     [
-      "kucing_notulen",
-      0.95,
-      -0.42,
-      15,
-      {
-       "y": 0.64
-      },
-      "kucing1"
-     ]
-    ]
-   },
-   "aktor": {
-    "pj3": {
-     "pemeran": "pegawai",
-     "di": [
-      0.34,
-      -1.12,
-      0
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR3.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.3,
-       "tulis"
-      ]
-     ]
-    },
-    "pj4": {
-     "pemeran": "wali",
-     "di": [
-      1,
-      -1.12,
-      0
-     ],
-     "wajah": "senyum",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR4.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.5,
-       "angguk"
-      ]
-     ]
-    }
-   },
-   "kamera": [
-    {
-     "jenis": "detail",
-     "target": [
-      "kucing1"
-     ],
-     "sudut": -14,
-     "bingkai": 1.05,
-     "gerak": "orbit_kanan+maju",
-     "tinggi": 16,
-     "zum": [
-      [
-       "@tidur",
-       1.15
-      ]
-     ]
-    }
-   ],
-   "sfx": [
-    [
-     "@tidur",
-     "pop",
-     0.4
-    ]
-   ]
-  },
-  {
-   "id": "rapat-lantai-dua",
-   "kalimat": [
-    7
-   ],
-   "cerita": "Rapat banjir pindah ke lantai dua kantor, pejabat santai di meja, jendela menunjukkan air di bawah.",
-   "dunia": "kantor",
-   "cahaya": "ruang_siang",
-   "ubah": {
-    "buang": [
-     "meja1",
-     "meja2",
-     "kursi1",
-     "kursi2",
-     "laptop1",
-     "laptop2",
-     "gelas_kopi1",
-     "buku_tutup1"
-    ],
-    "tambah": [
-     [
-      "meja_rapat",
-      0,
-      -0.45,
-      0,
-      {
-       "L": 2.7
-      },
-      "mejaR"
-     ],
-     [
-      "kursi_kantor",
-      -1,
-      -1.15,
-      0,
-      {},
-      "kursiR1"
-     ],
-     [
-      "kursi_kantor",
-      -0.34,
-      -1.15,
-      0,
-      {},
-      "kursiR2"
-     ],
-     [
-      "kursi_kantor",
-      0.34,
-      -1.15,
-      0,
-      {},
-      "kursiR3"
-     ],
-     [
-      "kursi_kantor",
-      1,
-      -1.15,
-      0,
-      {},
-      "kursiR4"
-     ],
-     [
-      "kucing_notulen",
-      0.95,
-      -0.42,
-      15,
-      {
-       "y": 0.64
-      },
-      "kucing1"
-     ],
-     [
-      "air_banjir",
-      0,
-      1.9,
-      0,
-      {
-       "L": 6.4,
-       "D": 1.6
-      },
-      "air1"
-     ]
-    ]
-   },
-   "aktor": {
-    "pj1": {
-     "pemeran": "pejabat",
-     "di": [
-      -1,
-      -1.12,
-      0
-     ],
-     "wajah": "yakin",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR1.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.3,
-       "jelaskan"
-      ]
-     ]
-    },
-    "pj2": {
-     "pemeran": "pejabat2",
-     "di": [
-      -0.34,
-      -1.12,
-      0
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR2.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.5,
-       "angguk"
-      ]
-     ]
-    },
-    "pj3": {
-     "pemeran": "pegawai",
-     "di": [
-      0.34,
-      -1.12,
-      0
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR3.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.4,
-       "tulis"
-      ]
-     ]
-    },
-    "pj4": {
-     "pemeran": "wali",
-     "di": [
-      1,
-      -1.12,
-      0
-     ],
-     "wajah": "yakin",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR4.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.6,
-       "tepuk"
-      ]
-     ]
-    },
-    "aku": {
-     "pemeran": "utama",
-     "di": [
-      -1.55,
-      0.6,
-      45
-     ],
-     "wajah": "bingung",
-     "aksi": [
-      [
-       0,
-       "intip"
-      ],
-      [
-       "@dua",
-       "tunjuk_atas"
-      ]
-     ]
-    }
-   },
-   "kamera": [
-    {
-     "jenis": "lebar",
-     "target": [
-      "pj2",
-      "pj3"
-     ],
-     "sudut": 12,
-     "bingkai": 3,
-     "gerak": "orbit_kiri+maju",
-     "tinggi": 10,
-     "pinggir": 0.7,
-     "zum": [
-      [
-       "@dua",
-       1.12
-      ]
-     ]
-    }
-   ],
-   "sfx": [
-    [
-     "@banjir",
-     "tuang_air",
-     0.4
-    ]
-   ]
-  },
-  {
-   "id": "air-naik",
-   "kalimat": [
-    8
-   ],
-   "cerita": "Air banjir naik masuk ruang rapat lantai dua, menggenangi kaki meja, pejabat mengangkat kaki tapi tetap rapat.",
-   "dunia": "kantor",
-   "cahaya": "mendung",
-   "ubah": {
-    "buang": [
-     "meja1",
-     "meja2",
-     "kursi1",
-     "kursi2",
-     "laptop1",
-     "laptop2",
-     "gelas_kopi1",
-     "buku_tutup1"
-    ],
-    "tambah": [
-     [
-      "meja_rapat",
-      0,
-      -0.45,
-      0,
-      {
-       "L": 2.7
-      },
-      "mejaR"
-     ],
-     [
-      "kursi_kantor",
-      -1,
-      -1.15,
-      0,
-      {},
-      "kursiR1"
-     ],
-     [
-      "kursi_kantor",
-      -0.34,
-      -1.15,
-      0,
-      {},
-      "kursiR2"
-     ],
-     [
-      "kursi_kantor",
-      0.34,
-      -1.15,
-      0,
-      {},
-      "kursiR3"
-     ],
-     [
-      "kursi_kantor",
-      1,
-      -1.15,
-      0,
-      {},
-      "kursiR4"
-     ],
-     [
-      "kucing_notulen",
-      0.95,
-      -0.42,
-      15,
-      {
-       "y": 0.64
-      },
-      "kucing1"
-     ],
-     [
-      "air_banjir",
-      0,
-      0.2,
-      0,
-      {
-       "L": 6.4,
-       "D": 4.6
-      },
-      "air1"
-     ]
-    ]
-   },
-   "aktor": {
-    "pj1": {
-     "pemeran": "pejabat",
-     "di": [
-      -1,
-      -1.12,
-      0
-     ],
-     "wajah": "kaget",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR1.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.3,
-       "kaget"
-      ]
-     ]
-    },
-    "pj2": {
-     "pemeran": "pejabat2",
-     "di": [
-      -0.34,
-      -1.12,
-      0
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR2.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.5,
-       "angguk"
-      ]
-     ]
-    },
-    "pj3": {
-     "pemeran": "pegawai",
-     "di": [
-      0.34,
-      -1.12,
-      0
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR3.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.4,
-       "tulis"
-      ]
-     ]
-    },
-    "pj4": {
-     "pemeran": "wali",
-     "di": [
-      1,
-      -1.12,
-      0
-     ],
-     "wajah": "kaget",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR4.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.6,
-       "tepuk"
-      ]
-     ]
-    },
-    "aku": {
-     "pemeran": "utama",
-     "di": [
-      1.75,
-      0.95,
-      -50
-     ],
-     "wajah": "syok",
-     "aksi": [
-      [
-       0,
-       "mundur",
-       {
-        "ke": [
-         1.95,
-         1.35,
-         -40
-        ],
-        "cepat": 1.2
-       }
-      ],
-      [
-       "@naik",
-       "tunjuk"
-      ]
-     ]
-    }
-   },
-   "gerak": {
-    "air1": [
-     [
-      0,
-      0,
-      0.2,
-      0,
-      -0.05
-     ],
-     [
-      1.4,
-      0,
-      0.2,
-      0,
-      0.22
-     ]
-    ]
-   },
-   "kamera": [
-    {
-     "jenis": "lebar",
-     "target": [
-      "mejaR"
-     ],
-     "sudut": -18,
-     "bingkai": 3,
-     "gerak": "melesat+orbit_kanan",
-     "tinggi": 12,
-     "zum": [
-      [
-       "@naik",
-       1.14
-      ]
-     ]
-    }
-   ],
-   "sfx": [
-    [
-     "@naik",
-     "tuang_air",
-     0.55
-    ],
-    [
-     "@rapat",
-     "pop",
-     0.45
-    ]
-   ]
-  },
-  {
-   "id": "sampah-dikasih-kursi",
-   "kalimat": [
-    9
-   ],
-   "cerita": "Di ruang rapat, tumpukan sampah diberi kursi sendiri di samping meja, pejabat menyambutnya.",
-   "dunia": "kantor",
-   "cahaya": "ruang_siang",
-   "ubah": {
-    "buang": [
-     "meja1",
-     "meja2",
-     "kursi1",
-     "kursi2",
-     "laptop1",
-     "laptop2",
-     "gelas_kopi1",
-     "buku_tutup1"
-    ],
-    "tambah": [
-     [
-      "meja_rapat",
-      0,
-      -0.45,
-      0,
-      {
-       "L": 2.7
-      },
-      "mejaR"
-     ],
-     [
-      "kursi_kantor",
-      -1,
-      -1.15,
-      0,
-      {},
-      "kursiR1"
-     ],
-     [
-      "kursi_kantor",
-      -0.34,
-      -1.15,
-      0,
-      {},
-      "kursiR2"
-     ],
-     [
-      "kursi_kantor",
-      0.34,
-      -1.15,
-      0,
-      {},
-      "kursiR3"
-     ],
-     [
-      "kursi_kantor",
-      1,
-      -1.15,
-      0,
-      {},
-      "kursiR4"
-     ],
-     [
-      "kucing_notulen",
-      0.95,
-      -0.42,
-      15,
-      {
-       "y": 0.64
-      },
-      "kucing1"
-     ],
-     [
-      "tumpukan_sampah",
-      1.85,
-      -0.75,
-      0,
-      {
-       "s": 0.95
-      },
-      "sampah1"
-     ],
-     [
-      "kursi_kantor",
-      1.85,
-      -1.25,
-      0,
-      {},
-      "kursiS"
-     ]
-    ]
-   },
-   "aktor": {
-    "pj1": {
-     "pemeran": "pejabat",
-     "di": [
-      -1,
-      -1.12,
-      0
-     ],
-     "wajah": "senyum",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR1.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.3,
-       "lambai"
-      ]
-     ]
-    },
-    "pj2": {
-     "pemeran": "pejabat2",
-     "di": [
-      -0.34,
-      -1.12,
-      0
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR2.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.5,
-       "angguk"
-      ]
-     ]
-    },
-    "pj3": {
-     "pemeran": "pegawai",
-     "di": [
-      0.34,
-      -1.12,
-      0
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR3.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.4,
-       "tulis"
-      ]
-     ]
-    },
-    "pj4": {
-     "pemeran": "wali",
-     "di": [
-      1,
-      -1.12,
-      0
-     ],
-     "wajah": "senyum",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR4.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.6,
-       "tepuk"
-      ]
-     ]
-    },
-    "aku": {
-     "pemeran": "utama",
-     "di": [
-      -1.6,
-      0.8,
-      40
-     ],
-     "wajah": "bingung",
-     "aksi": [
-      [
-       0,
-       "hadap",
-       {
-        "ke": "sampah1",
-        "ikut": 1
-       }
-      ],
-      [
-       "@kursi",
-       "tunjuk"
-      ]
-     ]
-    }
-   },
-   "kamera": [
-    {
-     "jenis": "sedang",
-     "target": [
-      "sampah1"
-     ],
-     "sudut": 20,
-     "bingkai": 2.6,
-     "gerak": "orbit_kiri+maju",
-     "tinggi": 9,
-     "zum": [
-      [
-       "@kursi",
-       1.14
-      ]
-     ]
-    }
-   ],
-   "sfx": [
-    [
-     "@kursi",
-     "kursi_geser",
-     0.55
-    ]
-   ]
-  },
-  {
-   "id": "kursi-kosong",
-   "kalimat": [
-    10
-   ],
-   "cerita": "Kursi sampah ternyata kosong, semua pejabat menatap kursi kosong itu dengan serius.",
-   "dunia": "kantor",
-   "cahaya": "ruang_siang",
-   "ubah": {
-    "buang": [
-     "meja1",
-     "meja2",
-     "kursi1",
-     "kursi2",
-     "laptop1",
-     "laptop2",
-     "gelas_kopi1",
-     "buku_tutup1"
-    ],
-    "tambah": [
-     [
-      "meja_rapat",
-      0,
-      -0.45,
-      0,
-      {
-       "L": 2.7
-      },
-      "mejaR"
-     ],
-     [
-      "kursi_kantor",
-      -1,
-      -1.15,
-      0,
-      {},
-      "kursiR1"
-     ],
-     [
-      "kursi_kantor",
-      -0.34,
-      -1.15,
-      0,
-      {},
-      "kursiR2"
-     ],
-     [
-      "kursi_kantor",
-      0.34,
-      -1.15,
-      0,
-      {},
-      "kursiR3"
-     ],
-     [
-      "kursi_kantor",
-      1,
-      -1.15,
-      0,
-      {},
-      "kursiR4"
-     ],
-     [
-      "kucing_notulen",
-      0.95,
-      -0.42,
-      15,
-      {
-       "y": 0.64
-      },
-      "kucing1"
-     ],
-     [
-      "kursi_kantor",
-      1.85,
-      -1.15,
-      0,
-      {},
-      "kursiS"
-     ]
-    ]
-   },
-   "aktor": {
-    "pj1": {
-     "pemeran": "pejabat",
-     "di": [
-      -1,
-      -1.12,
-      0
-     ],
-     "wajah": "bingung",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR1.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.3,
-       "pikir"
-      ]
-     ]
-    },
-    "pj2": {
-     "pemeran": "pejabat2",
-     "di": [
-      -0.34,
-      -1.12,
-      0
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR2.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.5,
-       "angguk"
-      ]
-     ]
-    },
-    "pj3": {
-     "pemeran": "pegawai",
-     "di": [
-      0.34,
-      -1.12,
-      0
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR3.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.4,
-       "tulis"
-      ]
-     ]
-    },
-    "pj4": {
-     "pemeran": "wali",
-     "di": [
-      1,
-      -1.12,
-      0
-     ],
-     "wajah": "bingung",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR4.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.6,
-       "tepuk"
-      ]
-     ]
-    },
-    "aku": {
-     "pemeran": "utama",
-     "di": [
-      -1.5,
-      0.75,
-      45
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "hadap",
-       {
-        "ke": "kursiS",
-        "ikut": 1
-       }
-      ],
-      [
-       "@kosong",
-       "angkat_bahu"
-      ]
-     ]
-    }
-   },
-   "kamera": [
-    {
-     "jenis": "detail",
-     "target": [
-      "kursiS"
-     ],
-     "sudut": -12,
-     "bingkai": 1.7,
-     "gerak": "orbit_kanan+maju",
-     "tinggi": 10,
-     "zum": [
-      [
-       "@kosong",
-       1.16
-      ]
-     ]
-    }
-   ],
-   "sfx": [
-    [
-     "@kosong",
-     "pop",
-     0.45
-    ]
-   ]
-  },
-  {
-   "id": "rapat-lagi",
-   "kalimat": [
-    11
-   ],
-   "cerita": "Pejabat langsung rapat lagi, menunjuk kalender dan berkas, kucing masih tidur.",
-   "dunia": "kantor",
-   "cahaya": "ruang_siang",
-   "ubah": {
-    "buang": [
-     "meja1",
-     "meja2",
-     "kursi1",
-     "kursi2",
-     "laptop1",
-     "laptop2",
-     "gelas_kopi1",
-     "buku_tutup1"
-    ],
-    "tambah": [
-     [
-      "meja_rapat",
-      0,
-      -0.45,
-      0,
-      {
-       "L": 2.7
-      },
-      "mejaR"
-     ],
-     [
-      "kursi_kantor",
-      -1,
-      -1.15,
-      0,
-      {},
-      "kursiR1"
-     ],
-     [
-      "kursi_kantor",
-      -0.34,
-      -1.15,
-      0,
-      {},
-      "kursiR2"
-     ],
-     [
-      "kursi_kantor",
-      0.34,
-      -1.15,
-      0,
-      {},
-      "kursiR3"
-     ],
-     [
-      "kursi_kantor",
-      1,
-      -1.15,
-      0,
-      {},
-      "kursiR4"
-     ],
-     [
-      "kucing_notulen",
-      0.95,
-      -0.42,
-      15,
-      {
-       "y": 0.64
-      },
-      "kucing1"
-     ]
-    ]
-   },
-   "aktor": {
-    "pj1": {
-     "pemeran": "pejabat",
-     "di": [
-      -1,
-      -1.12,
-      0
-     ],
-     "wajah": "yakin",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR1.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.3,
-       "jelaskan"
-      ]
-     ]
-    },
-    "pj2": {
-     "pemeran": "pejabat2",
-     "di": [
-      -0.34,
-      -1.12,
-      0
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR2.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.5,
-       "angguk"
-      ]
-     ]
-    },
-    "pj3": {
-     "pemeran": "pegawai",
-     "di": [
-      0.34,
-      -1.12,
-      0
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR3.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.4,
-       "tulis"
-      ]
-     ]
-    },
-    "pj4": {
-     "pemeran": "wali",
-     "di": [
-      1,
-      -1.12,
-      0
-     ],
-     "wajah": "yakin",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR4.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.6,
-       "tepuk"
-      ]
-     ]
-    },
-    "aku": {
-     "pemeran": "utama",
-     "di": [
-      -1.55,
-      0.85,
-      35
-     ],
-     "wajah": "kecewa",
-     "aksi": [
-      [
-       0,
-       "hadap",
-       {
-        "ke": "pj1",
-        "ikut": 1
-       }
-      ],
-      [
-       "@lagi",
-       "geleng"
-      ]
-     ]
-    }
-   },
-   "kamera": [
-    {
-     "jenis": "sedang",
-     "target": [
-      "pj1",
-      "pj2"
-     ],
-     "sudut": 22,
-     "bingkai": 2.5,
-     "gerak": "orbit_kiri+maju",
-     "tinggi": 9,
-     "pinggir": 0.65,
-     "zum": [
-      [
-       "@lagi",
-       1.12
-      ]
-     ]
-    }
-   ],
-   "sfx": [
-    [
-     "@lagi",
-     "pop",
-     0.45
-    ]
-   ]
-  },
-  {
-   "id": "jadwal-rapat",
-   "kalimat": [
-    12
-   ],
-   "cerita": "Pejabat menunjuk layar jadwal penuh rapat, menentukan jadwal rapat berikutnya.",
-   "dunia": "kantor",
-   "cahaya": "ruang_siang",
-   "ubah": {
-    "buang": [
-     "meja1",
-     "meja2",
-     "kursi1",
-     "kursi2",
-     "laptop1",
-     "laptop2",
-     "gelas_kopi1",
-     "buku_tutup1"
-    ],
-    "tambah": [
-     [
-      "meja_rapat",
-      0,
-      -0.45,
-      0,
-      {
-       "L": 2.7
-      },
-      "mejaR"
-     ],
-     [
-      "kursi_kantor",
-      -1,
-      -1.15,
-      0,
-      {},
-      "kursiR1"
-     ],
-     [
-      "kursi_kantor",
-      -0.34,
-      -1.15,
-      0,
-      {},
-      "kursiR2"
-     ],
-     [
-      "kursi_kantor",
-      0.34,
-      -1.15,
-      0,
-      {},
-      "kursiR3"
-     ],
-     [
-      "kursi_kantor",
-      1,
-      -1.15,
-      0,
-      {},
-      "kursiR4"
-     ],
-     [
-      "kucing_notulen",
-      0.95,
-      -0.42,
-      15,
-      {
-       "y": 0.64
-      },
-      "kucing1"
-     ],
-     [
-      "layar_jadwal",
-      -2.2,
-      -2.2,
-      25,
-      {},
-      "layar1"
-     ]
-    ]
-   },
-   "aktor": {
-    "pj1": {
-     "pemeran": "pejabat",
-     "di": [
-      -1,
-      -1.12,
-      0
-     ],
-     "wajah": "yakin",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR1.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.2,
-       "tunjuk_atas"
-      ]
-     ]
-    },
-    "pj2": {
-     "pemeran": "pejabat2",
-     "di": [
-      -0.34,
-      -1.12,
-      0
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR2.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.4,
-       "tulis"
-      ]
-     ]
-    },
-    "pj3": {
-     "pemeran": "pegawai",
-     "di": [
-      0.34,
-      -1.12,
-      0
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR3.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.5,
-       "angguk"
-      ]
-     ]
-    },
-    "aku": {
-     "pemeran": "utama",
-     "di": [
-      1.7,
-      0.8,
-      -45
-     ],
-     "wajah": "bingung",
-     "aksi": [
-      [
-       0,
-       "hadap",
-       {
-        "ke": [
-         -2.2,
-         -2.2,
-         0
-        ],
-        "ikut": 1
-       }
-      ],
-      [
-       "@jadwal",
-       "garuk"
-      ]
-     ]
-    }
-   },
-   "kamera": [
-    {
-     "jenis": "lebar",
-     "target": [
-      "pj1"
-     ],
-     "sudut": -14,
-     "bingkai": 3,
-     "gerak": "orbit_kanan+maju",
-     "tinggi": 10,
-     "pinggir": 0.7,
-     "zum": [
-      [
-       "@berikutnya",
-       1.12
-      ]
-     ]
-    }
-   ],
-   "sfx": [
-    [
-     "@jadwal",
-     "ding",
-     0.45
-    ]
-   ]
-  },
-  {
-   "id": "dan-aku",
-   "kalimat": [
-    13
-   ],
-   "cerita": "Aku sendirian di jalan sepi, menoleh ke kamera.",
+   "cerita": "Kepala dinas senyum nunjuk jalan, lubang gede kelihatan di belakangnya.",
    "dunia": "jalan_kota",
-   "cahaya": "sore",
+   "cahaya": "siang",
    "ubah": {
     "tambah": [
      [
       "lubang_jalan",
-      1.2,
-      -1.3,
+      0.95,
+      -1.55,
       0,
       {
-       "besar": 0.9
+       "besar": 1.25
       },
       "lubang1"
+     ],
+     [
+      "lele",
+      0.95,
+      -1.45,
+      0,
+      {},
+      "lele1"
+     ]
+    ]
+   },
+   "aktor": {
+    "kd": {
+     "pemeran": "kepala_dinas",
+     "di": [
+      -0.7,
+      -1.75,
+      10
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "tunjuk"
+      ],
+      [
+       "@mulus",
+       "wajah",
+       "licik"
+      ]
+     ]
+    },
+    "warga1": {
+     "pemeran": "warga1",
+     "di": [
+      -1.75,
+      -1.3,
+      40
+     ],
+     "wajah": "bingung",
+     "aksi": [
+      [
+       0,
+       "diam"
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "kd"
+     ],
+     "gerak": "orbit_kanan+maju",
+     "sudut": -22,
+     "bingkai": 2.7,
+     "kuat": 1.8,
+     "zum": [
+      [
+       "@mulus",
+       1.14
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p04-lele",
+   "kalimat": [
+    3
+   ],
+   "cerita": "Detail lubang gede, kepala lele nongol menatap kamera.",
+   "dunia": "jalan_kota",
+   "cahaya": "siang",
+   "ubah": {
+    "tambah": [
+     [
+      "lubang_jalan",
+      0.95,
+      -1.55,
+      0,
+      {
+       "besar": 1.25
+      },
+      "lubang1"
+     ],
+     [
+      "lele",
+      0.95,
+      -1.45,
+      0,
+      {},
+      "lele1"
      ]
     ]
    },
@@ -2535,27 +370,715 @@
     "aku": {
      "pemeran": "utama",
      "di": [
+      -1.5,
+      -0.9,
+      60
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "tunjuk"
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "detail",
+     "target": [
+      "lubang1"
+     ],
+     "gerak": "turun+maju",
+     "sudut": 12,
+     "bingkai": 1.7,
+     "tinggi": 26,
+     "zum": [
+      [
+       "@lele",
+       1.18
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p05-kaki-joget",
+   "kalimat": [
+    4
+   ],
+   "cerita": "Musik bunyi, kaki kepala dinas joget rapenak sendiri, wajah panik.",
+   "dunia": "jalan_kota",
+   "cahaya": "siang",
+   "ubah": {
+    "tambah": [
+     [
+      "lubang_jalan",
+      0.95,
+      -1.55,
       0,
-      0.2,
+      {
+       "besar": 1.25
+      },
+      "lubang1"
+     ],
+     [
+      "lele",
+      0.95,
+      -1.45,
+      0,
+      {},
+      "lele1"
+     ]
+    ]
+   },
+   "aktor": {
+    "kd": {
+     "pemeran": "kepala_dinas",
+     "di": [
+      -0.35,
+      -1.7,
+      0
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "joget_rapenak",
+       {
+        "v": 1.1
+       }
+      ]
+     ]
+    },
+    "ps": {
+     "pemeran": "pejabat_sebelah",
+     "di": [
+      0.75,
+      -1.85,
+      0
+     ],
+     "wajah": "bingung",
+     "aksi": [
+      [
+       0,
+       "diam"
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "penuh",
+     "target": [
+      "kd"
+     ],
+     "gerak": "maju",
+     "sudut": -8,
+     "bingkai": 2.5,
+     "hentak": [
+      [
+       "@Musik",
+       0.8
+      ]
+     ],
+     "zum": [
+      [
+       "@joget",
+       1.15
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p06-anggaran",
+   "kalimat": [
+    5
+   ],
+   "cerita": "Pejabat sebelah pidato anggaran buat rakyat, langsung ikut joget.",
+   "dunia": "jalan_kota",
+   "cahaya": "siang",
+   "ubah": {
+    "tambah": [
+     [
+      "lubang_jalan",
+      0.95,
+      -1.55,
+      0,
+      {
+       "besar": 1.25
+      },
+      "lubang1"
+     ],
+     [
+      "lele",
+      0.95,
+      -1.45,
+      0,
+      {},
+      "lele1"
+     ]
+    ]
+   },
+   "aktor": {
+    "ps": {
+     "pemeran": "pejabat_sebelah",
+     "di": [
+      0.1,
+      -1.75,
+      0
+     ],
+     "wajah": "yakin",
+     "aksi": [
+      [
+       0,
+       "jelaskan"
+      ],
+      [
+       "@rakyat",
+       "wajah",
+       "kaget"
+      ],
+      [
+       "@rakyat",
+       "joget_rapenak",
+       {
+        "v": 1.2
+       }
+      ]
+     ]
+    },
+    "kd": {
+     "pemeran": "kepala_dinas",
+     "di": [
+      -0.95,
+      -1.85,
+      0
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "joget_rapenak",
+       {
+        "v": 1
+       }
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "ps",
+      "kd"
+     ],
+     "gerak": "orbit_kanan+maju",
+     "sudut": 18,
+     "bingkai": 2.9,
+     "pinggir": 0.6,
+     "zum": [
+      [
+       "@rakyat",
+       1.13
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p07-lebih-kencang",
+   "kalimat": [
+    6
+   ],
+   "cerita": "Dua pejabat joget bareng, pejabat sebelah lebih kencang.",
+   "dunia": "jalan_kota",
+   "cahaya": "siang",
+   "ubah": {
+    "tambah": [
+     [
+      "lubang_jalan",
+      0.95,
+      -1.55,
+      0,
+      {
+       "besar": 1.25
+      },
+      "lubang1"
+     ],
+     [
+      "lele",
+      0.95,
+      -1.45,
+      0,
+      {},
+      "lele1"
+     ]
+    ]
+   },
+   "aktor": {
+    "kd": {
+     "pemeran": "kepala_dinas",
+     "di": [
+      -0.55,
+      -1.8,
+      0
+     ],
+     "wajah": "tegang",
+     "aksi": [
+      [
+       0,
+       "joget_rapenak",
+       {
+        "v": 1
+       }
+      ]
+     ]
+    },
+    "ps": {
+     "pemeran": "pejabat_sebelah",
+     "di": [
+      0.45,
+      -1.8,
+      0
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "joget_rapenak",
+       {
+        "v": 1.55
+       }
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "penuh",
+     "target": [
+      "kd",
+      "ps"
+     ],
+     "gerak": "maju",
+     "sudut": 0,
+     "bingkai": 3.3,
+     "pinggir": 0.6,
+     "hentak": [
+      [
+       "@kencang",
+       0.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p08-juru-bicara",
+   "kalimat": [
+    7
+   ],
+   "cerita": "Juru bicara pegang mic di meja pers, senyum kaku angkat bahu.",
+   "dunia": "kantor",
+   "cahaya": "ruang_siang",
+   "ubah": {
+    "buang": [
+     "meja1",
+     "meja2",
+     "kursi1",
+     "kursi2",
+     "laptop1",
+     "laptop2",
+     "gelas_kopi1",
+     "buku_tutup1"
+    ],
+    "tambah": [
+     [
+      "meja_pers",
+      0,
+      -1.05,
+      0,
+      {
+       "L": 2.5
+      },
+      "mejaP"
+     ]
+    ]
+   },
+   "aktor": {
+    "jb": {
+     "pemeran": "juru_bicara",
+     "di": [
+      0,
+      -1.75,
+      0
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "mic"
+      ],
+      [
+       "@nggak",
+       "angkat_bahu"
+      ]
+     ]
+    },
+    "kd": {
+     "pemeran": "kepala_dinas",
+     "di": [
+      -1.05,
+      -1.8,
       0
      ],
      "wajah": "datar",
      "aksi": [
       [
        0,
-       "jalan",
+       "diam"
+      ]
+     ]
+    },
+    "ps": {
+     "pemeran": "pejabat_sebelah",
+     "di": [
+      1.05,
+      -1.8,
+      0
+     ],
+     "wajah": "datar",
+     "aksi": [
+      [
+       0,
+       "diam"
+      ]
+     ]
+    }
+   },
+   "benda": {
+    "mic1": {
+     "aset": "mikrofon",
+     "di": "jb.r",
+     "muncul": 0
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "jb"
+     ],
+     "gerak": "orbit_kiri+maju",
+     "sudut": -10,
+     "bingkai": 2.7,
+     "zum": [
+      [
+       "@nggak",
+       1.13
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p09-satu-ruangan",
+   "kalimat": [
+    8
+   ],
+   "cerita": "Satu ruangan kantor joget semua serempak.",
+   "dunia": "kantor",
+   "cahaya": "ruang_siang",
+   "ubah": {
+    "buang": [
+     "meja1",
+     "meja2",
+     "kursi1",
+     "kursi2",
+     "laptop1",
+     "laptop2",
+     "gelas_kopi1",
+     "buku_tutup1"
+    ],
+    "tambah": [
+     [
+      "meja_pers",
+      0,
+      -1.05,
+      0,
+      {
+       "L": 2.5
+      },
+      "mejaP"
+     ]
+    ]
+   },
+   "aktor": {
+    "jb": {
+     "pemeran": "juru_bicara",
+     "di": [
+      0,
+      -1.75,
+      0
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "joget_rapenak",
        {
-        "ke": [
-         0,
-         -0.1,
-         0
-        ],
-        "cepat": 1
+        "v": 1.2
+       }
+      ]
+     ]
+    },
+    "kd": {
+     "pemeran": "kepala_dinas",
+     "di": [
+      -1.05,
+      -1.8,
+      0
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "joget_rapenak",
+       {
+        "v": 1.1
+       }
+      ]
+     ]
+    },
+    "ps": {
+     "pemeran": "pejabat_sebelah",
+     "di": [
+      1.05,
+      -1.8,
+      0
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "joget_rapenak",
+       {
+        "v": 1.3
+       }
+      ]
+     ]
+    },
+    "wakil": {
+     "pemeran": "wakil",
+     "di": [
+      -1.45,
+      -0.95,
+      15
+     ],
+     "wajah": "gembira",
+     "aksi": [
+      [
+       0,
+       "joget_rapenak",
+       {
+        "v": 1.4
+       }
+      ]
+     ],
+     "skala": 0.92
+    },
+    "warga1": {
+     "pemeran": "warga1",
+     "di": [
+      1.45,
+      -0.95,
+      -15
+     ],
+     "wajah": "gembira",
+     "aksi": [
+      [
+       0,
+       "joget_rapenak",
+       {
+        "v": 1.15
+       }
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "lebar",
+     "target": [
+      "jb"
+     ],
+     "gerak": "naik+maju",
+     "sudut": 0,
+     "bingkai": 4.1,
+     "tinggi": 12
+    }
+   ]
+  },
+  {
+   "id": "p10-kukira",
+   "kalimat": [
+    9
+   ],
+   "cerita": "Narator santai depan warung kampung, geleng kepala.",
+   "dunia": "kampung",
+   "cahaya": "pagi",
+   "aktor": {
+    "aku": {
+     "pemeran": "utama",
+     "di": [
+      2.7,
+      -0.2,
+      -15
+     ],
+     "wajah": "puas",
+     "aksi": [
+      [
+       0,
+       "geleng"
+      ],
+      [
+       0.6,
+       "angkat_bahu"
+      ]
+     ]
+    },
+    "ibu": {
+     "pemeran": "ibu",
+     "di": "warung1.penjual",
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "diam"
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "aku"
+     ],
+     "gerak": "orbit_kanan+maju",
+     "sudut": 20,
+     "bingkai": 2.7
+    }
+   ]
+  },
+  {
+   "id": "p11-sudah-makan",
+   "kalimat": [
+    10
+   ],
+   "cerita": "Narator bilang sudah makan, kakinya joget sendiri, piring kosong di bangku.",
+   "dunia": "kampung",
+   "cahaya": "pagi",
+   "aktor": {
+    "aku": {
+     "pemeran": "utama",
+     "di": [
+      2.7,
+      -0.2,
+      0
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "sakit_perut"
+      ],
+      [
+       "@joget",
+       "joget_rapenak",
+       {
+        "v": 1.2
+       }
+      ]
+     ]
+    }
+   },
+   "benda": {
+    "piring1": {
+     "aset": "piring_nasi",
+     "di": [
+      3.45,
+      0.35,
+      0,
+      0.34
+     ],
+     "muncul": 0
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "penuh",
+     "target": [
+      "aku"
+     ],
+     "gerak": "orbit_kiri+maju",
+     "sudut": -12,
+     "bingkai": 2.6,
+     "hentak": [
+      [
+       "@joget",
+       0.8
+      ]
+     ],
+     "zum": [
+      [
+       "@joget",
+       1.15
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p12-ngaku",
+   "kalimat": [
+    11
+   ],
+   "cerita": "Narator ngaku belum makan, musik berhenti, joget membeku, wajah lega.",
+   "dunia": "kampung",
+   "cahaya": "pagi",
+   "aktor": {
+    "aku": {
+     "pemeran": "utama",
+     "di": [
+      2.7,
+      -0.2,
+      0
+     ],
+     "wajah": "tegang",
+     "aksi": [
+      [
+       0,
+       "joget_rapenak",
+       {
+        "v": 1
        }
       ],
       [
-       "@aku",
-       "tunjuk"
+       "@ngaku",
+       "diam"
+      ],
+      [
+       "@ngaku",
+       "wajah",
+       "puas"
+      ],
+      [
+       "@berhenti",
+       "angkat_tangan"
       ]
      ]
     }
@@ -2566,274 +1089,27 @@
      "target": [
       "aku"
      ],
-     "sudut": 8,
-     "bingkai": 1.8,
      "gerak": "maju",
-     "tinggi": 6,
+     "sudut": 8,
+     "bingkai": 2,
+     "kuat": 1.8,
      "zum": [
       [
-       "@aku",
-       1.18
+       "@berhenti",
+       1.12
       ]
      ]
     }
-   ],
-   "sfx": [
-    [
-     "@aku",
-     "pop",
-     0.5
-    ]
    ]
   },
   {
-   "id": "bawa-cangkul",
+   "id": "p13-bawa-kursi",
    "kalimat": [
-    14
+    12
    ],
-   "cerita": "Aku berjalan membawa cangkul melewati meja rapat pejabat yang menoleh.",
-   "dunia": "jalan_kota",
-   "cahaya": "sore",
-   "ubah": {
-    "tambah": [
-     [
-      "meja_rapat",
-      1.3,
-      -1.4,
-      10,
-      {
-       "L": 2
-      },
-      "mejaR"
-     ],
-     [
-      "kursi_kantor",
-      0.8,
-      -2,
-      0,
-      {},
-      "kursiR1"
-     ],
-     [
-      "kursi_kantor",
-      1.8,
-      -2,
-      0,
-      {},
-      "kursiR2"
-     ],
-     [
-      "lubang_jalan",
-      -0.9,
-      -1.2,
-      0,
-      {
-       "besar": 1
-      },
-      "lubang1"
-     ]
-    ]
-   },
-   "aktor": {
-    "aku": {
-     "pemeran": "utama",
-     "di": [
-      -1.8,
-      0.6,
-      85
-     ],
-     "wajah": "yakin",
-     "aksi": [
-      [
-       0,
-       "jalan",
-       {
-        "ke": [
-         0.1,
-         0.25,
-         90
-        ],
-        "cepat": 1.35
-       }
-      ],
-      [
-       "@cangkul",
-       "tunjuk"
-      ]
-     ]
-    },
-    "pj1": {
-     "pemeran": "pejabat",
-     "di": [
-      0.8,
-      -1.98,
-      0
-     ],
-     "wajah": "bingung",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR1.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.4,
-       "hadap",
-       {
-        "ke": "aku",
-        "ikut": 1
-       }
-      ]
-     ]
-    },
-    "pj2": {
-     "pemeran": "pejabat2",
-     "di": [
-      1.8,
-      -1.98,
-      0
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR2.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.5,
-       "angguk"
-      ]
-     ]
-    }
-   },
-   "benda": {
-    "cangkul1": {
-     "aset": "cangkul",
-     "di": "aku.r",
-     "skala": 1.15
-    }
-   },
-   "kamera": [
-    {
-     "jenis": "sedang",
-     "target": [
-      "aku"
-     ],
-     "sudut": -24,
-     "bingkai": 2.4,
-     "gerak": "ikuti+orbit_kanan",
-     "tinggi": 8,
-     "zum": [
-      [
-       "@cangkul",
-       1.13
-      ]
-     ]
-    }
-   ],
-   "sfx": [
-    [
-     "@cangkul",
-     "pop",
-     0.5
-    ]
-   ]
-  },
-  {
-   "id": "satu-lubang",
-   "kalimat": [
-    15
-   ],
-   "cerita": "Satu lubang besar di tengah jalan, aku berdiri di tepinya dengan cangkul.",
-   "dunia": "jalan_kota",
-   "cahaya": "siang",
-   "ubah": {
-    "tambah": [
-     [
-      "lubang_jalan",
-      0,
-      -1.1,
-      0,
-      {
-       "besar": 1.25
-      },
-      "lubang1"
-     ]
-    ]
-   },
-   "aktor": {
-    "aku": {
-     "pemeran": "utama",
-     "di": [
-      -1.35,
-      0.35,
-      65
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "hadap",
-       {
-        "ke": "lubang1",
-        "ikut": 1
-       }
-      ],
-      [
-       "@lubang",
-       "tunjuk"
-      ]
-     ]
-    }
-   },
-   "benda": {
-    "cangkul1": {
-     "aset": "cangkul",
-     "di": "aku.r",
-     "skala": 1.15
-    }
-   },
-   "kamera": [
-    {
-     "jenis": "sedang",
-     "target": [
-      "lubang1"
-     ],
-     "sudut": 16,
-     "bingkai": 2.5,
-     "gerak": "orbit_kiri+maju",
-     "tinggi": 15,
-     "zum": [
-      [
-       "@lubang",
-       1.14
-      ]
-     ]
-    }
-   ],
-   "sfx": [
-    [
-     "@lubang",
-     "impact",
-     0.45
-    ]
-   ]
-  },
-  {
-   "id": "tiga-hari-rapat",
-   "kalimat": [
-    16
-   ],
-   "cerita": "Tiga hari rapat: pejabat tetap di meja, cahaya berubah, kucing tetap tidur.",
+   "cerita": "Warga masuk kantor bawa kursi plastik, susun berjejer depan meja pers.",
    "dunia": "kantor",
-   "cahaya": "senja",
+   "cahaya": "ruang_siang",
    "ubah": {
     "buang": [
      "meja1",
@@ -2847,241 +1123,54 @@
     ],
     "tambah": [
      [
-      "meja_rapat",
+      "meja_pers",
       0,
-      -0.45,
-      0,
-      {
-       "L": 2.7
-      },
-      "mejaR"
-     ],
-     [
-      "kursi_kantor",
-      -1,
-      -1.15,
-      0,
-      {},
-      "kursiR1"
-     ],
-     [
-      "kursi_kantor",
-      -0.34,
-      -1.15,
-      0,
-      {},
-      "kursiR2"
-     ],
-     [
-      "kursi_kantor",
-      0.34,
-      -1.15,
-      0,
-      {},
-      "kursiR3"
-     ],
-     [
-      "kursi_kantor",
-      1,
-      -1.15,
-      0,
-      {},
-      "kursiR4"
-     ],
-     [
-      "kucing_notulen",
-      0.95,
-      -0.42,
-      15,
-      {
-       "y": 0.64
-      },
-      "kucing1"
-     ]
-    ]
-   },
-   "aktor": {
-    "pj1": {
-     "pemeran": "pejabat",
-     "di": [
-      -1,
-      -1.12,
-      0
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR1.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.3,
-       "jelaskan"
-      ]
-     ]
-    },
-    "pj2": {
-     "pemeran": "pejabat2",
-     "di": [
-      -0.34,
-      -1.12,
-      0
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR2.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.5,
-       "angguk"
-      ]
-     ]
-    },
-    "pj3": {
-     "pemeran": "pegawai",
-     "di": [
-      0.34,
-      -1.12,
-      0
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR3.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.4,
-       "tulis"
-      ]
-     ]
-    },
-    "pj4": {
-     "pemeran": "wali",
-     "di": [
-      1,
-      -1.12,
-      0
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR4.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.6,
-       "tepuk"
-      ]
-     ]
-    },
-    "aku": {
-     "pemeran": "utama",
-     "di": [
-      -1.55,
-      0.85,
-      35
-     ],
-     "wajah": "kecewa",
-     "aksi": [
-      [
-       0,
-       "hadap",
-       {
-        "ke": "pj2",
-        "ikut": 1
-       }
-      ],
-      [
-       "@rapat",
-       "geleng"
-      ]
-     ]
-    }
-   },
-   "kamera": [
-    {
-     "jenis": "lebar",
-     "target": [
-      "pj2",
-      "pj3"
-     ],
-     "sudut": -20,
-     "bingkai": 3,
-     "gerak": "orbit_kanan+maju",
-     "tinggi": 9,
-     "pinggir": 0.7,
-     "zum": [
-      [
-       "@rapat",
-       1.12
-      ]
-     ]
-    }
-   ],
-   "sfx": [
-    [
-     "@Tiga",
-     "ding",
-     0.45
-    ]
-   ]
-  },
-  {
-   "id": "lubang-dikasih-nama",
-   "kalimat": [
-    17
-   ],
-   "cerita": "Pejabat memasang papan nama resmi di samping lubang, bertepuk tangan bangga.",
-   "dunia": "jalan_kota",
-   "cahaya": "siang",
-   "ubah": {
-    "tambah": [
-     [
-      "lubang_jalan",
-      -0.3,
-      -1.15,
+      -1.05,
       0,
       {
-       "besar": 1.15
+       "L": 2.5
       },
-      "lubang1"
+      "mejaP"
      ],
      [
-      "papan_nama_lubang",
-      1.15,
+      "kursi_plastik",
       -0.85,
-      -12,
-      {},
-      "papan1"
+      0.95,
+      180,
+      {
+       "warna": "#e0483a"
+      },
+      "kursiW1"
+     ],
+     [
+      "kursi_plastik",
+      0,
+      1.05,
+      180,
+      {
+       "warna": "#3f8fd0"
+      },
+      "kursiW2"
+     ],
+     [
+      "kursi_plastik",
+      0.85,
+      0.95,
+      180,
+      {
+       "warna": "#3f9f6f"
+      },
+      "kursiW3"
      ]
     ]
    },
    "aktor": {
-    "pj1": {
-     "pemeran": "pejabat",
+    "warga1": {
+     "pemeran": "warga1",
      "di": [
-      1.75,
+      -2.45,
       -0.35,
-      -35
+      80
      ],
      "wajah": "gembira",
      "aksi": [
@@ -3090,199 +1179,50 @@
        "jalan",
        {
         "ke": [
-         1.45,
-         -0.55,
-         -25
+         -1.3,
+         0.45,
+         60
         ],
-        "cepat": 1.1
+        "cepat": 1.15
        }
-      ],
-      [
-       "@nama",
-       "tepuk"
       ]
      ]
     },
-    "pj2": {
-     "pemeran": "pejabat2",
+    "warga2": {
+     "pemeran": "warga2",
      "di": [
-      2.15,
-      0.25,
-      -55
+      2.45,
+      -0.2,
+      -80
      ],
-     "wajah": "senyum",
+     "wajah": "gembira",
      "aksi": [
       [
        0,
-       "hadap",
+       "jalan",
        {
-        "ke": "papan1",
-        "ikut": 1
+        "ke": [
+         1.3,
+         0.6,
+         -60
+        ],
+        "cepat": 1.15
        }
-      ],
-      [
-       0.3,
-       "tepuk"
       ]
      ]
     },
-    "aku": {
-     "pemeran": "utama",
+    "kd": {
+     "pemeran": "kepala_dinas",
      "di": [
+      0,
       -1.8,
-      0.55,
-      70
+      0
      ],
      "wajah": "bingung",
      "aksi": [
       [
        0,
-       "hadap",
-       {
-        "ke": "papan1",
-        "ikut": 1
-       }
-      ],
-      [
-       "@nama",
-       "angkat_bahu"
-      ]
-     ]
-    }
-   },
-   "kamera": [
-    {
-     "jenis": "sedang",
-     "target": [
-      "papan1",
-      "lubang1"
-     ],
-     "sudut": 14,
-     "bingkai": 2.7,
-     "gerak": "orbit_kiri+maju",
-     "tinggi": 11,
-     "pinggir": 0.65,
-     "zum": [
-      [
-       "@nama",
-       1.13
-      ]
-     ]
-    }
-   ],
-   "sfx": [
-    [
-     "@nama",
-     "ding",
-     0.5
-    ]
-   ]
-  },
-  {
-   "id": "pasang-spanduk",
-   "kalimat": [
-    18
-   ],
-   "cerita": "Dua pejabat membentangkan spanduk besar di depan lubang.",
-   "dunia": "jalan_kota",
-   "cahaya": "siang",
-   "ubah": {
-    "tambah": [
-     [
-      "lubang_jalan",
-      0,
-      -1.5,
-      0,
-      {
-       "besar": 1.15
-      },
-      "lubang1"
-     ],
-     [
-      "spanduk_lubang",
-      0,
-      -0.45,
-      0,
-      {},
-      "spanduk1"
-     ]
-    ]
-   },
-   "aktor": {
-    "pj1": {
-     "pemeran": "pejabat",
-     "di": [
-      -1.45,
-      0.15,
-      55
-     ],
-     "wajah": "yakin",
-     "aksi": [
-      [
-       0,
-       "jalan",
-       {
-        "ke": [
-         -1.25,
-         -0.15,
-         40
-        ],
-        "cepat": 1.1
-       }
-      ],
-      [
-       "@spanduk",
-       "tunjuk_atas"
-      ]
-     ]
-    },
-    "pj2": {
-     "pemeran": "pejabat2",
-     "di": [
-      1.45,
-      0.15,
-      -55
-     ],
-     "wajah": "senyum",
-     "aksi": [
-      [
-       0,
-       "jalan",
-       {
-        "ke": [
-         1.25,
-         -0.15,
-         -40
-        ],
-        "cepat": 1.1
-       }
-      ],
-      [
-       0.3,
-       "tepuk"
-      ]
-     ]
-    },
-    "aku": {
-     "pemeran": "utama",
-     "di": [
-      0,
-      1.15,
-      180
-     ],
-     "wajah": "bingung",
-     "aksi": [
-      [
-       0,
-       "hadap",
-       {
-        "ke": "spanduk1",
-        "ikut": 1
-       }
-      ],
-      [
-       "@spanduk",
-       "garuk"
+       "diam"
       ]
      ]
     }
@@ -3291,263 +1231,1338 @@
     {
      "jenis": "lebar",
      "target": [
-      "spanduk1"
+      "kd",
+      "warga1"
      ],
-     "sudut": -10,
-     "bingkai": 3,
      "gerak": "orbit_kanan+maju",
-     "tinggi": 9,
+     "sudut": -24,
+     "bingkai": 4.4,
+     "tinggi": 14,
+     "pinggir": 0.6,
      "zum": [
       [
-       "@spanduk",
+       "@kursi",
        1.12
       ]
      ]
     }
-   ],
-   "sfx": [
-    [
-     "@spanduk",
-     "swipe",
-     0.5
-    ]
    ]
   },
   {
-   "id": "hati-hati",
+   "id": "p14-nonton",
    "kalimat": [
-    19,
-    20
+    13
    ],
-   "cerita": "Close-up spanduk: HATI-HATI LUBANG DALAM PEMBAHASAN, lubang menganga di belakangnya.",
-   "dunia": "jalan_kota",
-   "cahaya": "siang",
+   "cerita": "Warga duduk di kursi plastik nonton pejabat joget di depan meja pers.",
+   "dunia": "kantor",
+   "cahaya": "ruang_siang",
    "ubah": {
+    "buang": [
+     "meja1",
+     "meja2",
+     "kursi1",
+     "kursi2",
+     "laptop1",
+     "laptop2",
+     "gelas_kopi1",
+     "buku_tutup1"
+    ],
     "tambah": [
      [
-      "lubang_jalan",
+      "meja_pers",
       0,
-      -1.7,
+      -1.05,
       0,
       {
-       "besar": 1.2
+       "L": 2.5
       },
-      "lubang1"
+      "mejaP"
      ],
      [
-      "spanduk_lubang",
-      0,
-      -0.5,
-      0,
+      "kursi_plastik",
+      -0.85,
+      0.95,
+      180,
       {
-       "s": 1.15
+       "warna": "#e0483a"
       },
-      "spanduk1"
+      "kursiW1"
+     ],
+     [
+      "kursi_plastik",
+      0,
+      1.05,
+      180,
+      {
+       "warna": "#3f8fd0"
+      },
+      "kursiW2"
+     ],
+     [
+      "kursi_plastik",
+      0.85,
+      0.95,
+      180,
+      {
+       "warna": "#3f9f6f"
+      },
+      "kursiW3"
      ]
     ]
    },
    "aktor": {
-    "aku": {
-     "pemeran": "utama",
+    "warga1": {
+     "pemeran": "warga1",
      "di": [
-      -1.65,
-      0.75,
-      60
+      -0.85,
+      0.95,
+      180
      ],
-     "wajah": "datar",
+     "wajah": "gembira",
      "aksi": [
       [
        0,
-       "hadap",
+       "duduk",
        {
-        "ke": "spanduk1",
-        "ikut": 1
+        "di": "kursiW1.duduk",
+        "langsung": 1
        }
-      ],
+      ]
+     ]
+    },
+    "warga2": {
+     "pemeran": "warga2",
+     "di": [
+      0,
+      1.05,
+      180
+     ],
+     "wajah": "gembira",
+     "aksi": [
       [
-       "@pembahasan",
-       "tunjuk"
+       0,
+       "duduk",
+       {
+        "di": "kursiW2.duduk",
+        "langsung": 1
+       }
+      ]
+     ]
+    },
+    "warga3": {
+     "pemeran": "warga3",
+     "di": [
+      0.85,
+      0.95,
+      180
+     ],
+     "wajah": "gembira",
+     "aksi": [
+      [
+       0,
+       "duduk",
+       {
+        "di": "kursiW3.duduk",
+        "langsung": 1
+       }
+      ]
+     ]
+    },
+    "kd": {
+     "pemeran": "kepala_dinas",
+     "di": [
+      -0.55,
+      -0.15,
+      0
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "joget_rapenak",
+       {
+        "v": 1.15
+       }
+      ]
+     ]
+    },
+    "ps": {
+     "pemeran": "pejabat_sebelah",
+     "di": [
+      0.55,
+      -0.15,
+      0
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "joget_rapenak",
+       {
+        "v": 1.35
+       }
       ]
      ]
     }
    },
    "kamera": [
     {
-     "jenis": "detail",
+     "jenis": "lebar",
      "target": [
-      "spanduk1"
+      "kd",
+      "ps"
      ],
-     "sudut": 6,
-     "bingkai": 2.1,
-     "gerak": "maju",
-     "tinggi": 8,
+     "gerak": "naik+maju",
+     "sudut": 0,
+     "bingkai": 3.9,
+     "tinggi": 18,
+     "pinggir": 0.6,
      "zum": [
       [
-       "@pembahasan",
-       1.14
+       "@joget",
+       1.12
       ]
      ]
     }
-   ],
-   "sfx": [
-    [
-     "@hati",
-     "ding",
-     0.5
-    ]
    ]
   },
   {
-   "id": "teman-sabar",
+   "id": "p15-tulisan",
    "kalimat": [
-    21
+    14
    ],
-   "cerita": "Temanku menepuk bahuku santai di samping lubang berspanduk.",
-   "dunia": "jalan_kota",
-   "cahaya": "sore",
+   "cerita": "Kepala dinas angkat papan tulisan, mulut dikunci rapat.",
+   "dunia": "kantor",
+   "cahaya": "ruang_siang",
    "ubah": {
+    "buang": [
+     "meja1",
+     "meja2",
+     "kursi1",
+     "kursi2",
+     "laptop1",
+     "laptop2",
+     "gelas_kopi1",
+     "buku_tutup1"
+    ],
     "tambah": [
      [
-      "lubang_jalan",
-      0.9,
-      -1.4,
+      "meja_pers",
+      0,
+      -1.05,
       0,
       {
-       "besar": 1
+       "L": 2.5
       },
-      "lubang1"
-     ],
-     [
-      "spanduk_lubang",
-      0.9,
-      -0.55,
-      0,
-      {
-       "s": 0.8
-      },
-      "spanduk1"
+      "mejaP"
      ]
     ]
    },
    "aktor": {
-    "teman": {
-     "pemeran": "teman",
+    "kd": {
+     "pemeran": "kepala_dinas",
      "di": [
-      0.15,
-      0.15,
-      -55
+      0,
+      -1.7,
+      0
      ],
-     "wajah": "senyum",
+     "wajah": "yakin",
      "aksi": [
       [
        0,
-       "jalan",
-       {
-        "ke": [
-         -0.15,
-         0.05,
-         -65
-        ],
-        "cepat": 1.1
-       }
-      ],
-      [
-       "@Sabar",
-       "jelaskan"
+       "diam"
       ]
      ]
     },
-    "aku": {
-     "pemeran": "utama",
+    "ps": {
+     "pemeran": "pejabat_sebelah",
      "di": [
-      -0.75,
-      0.35,
-      60
+      1.15,
+      -1.8,
+      0
      ],
-     "wajah": "kecewa",
+     "wajah": "datar",
      "aksi": [
       [
        0,
-       "hadap",
-       {
-        "ke": "teman",
-        "ikut": 1
-       }
-      ],
-      [
-       "@diproses",
-       "geleng"
+       "diam"
       ]
      ]
+    }
+   },
+   "benda": {
+    "papan1": {
+     "aset": "papan_bohong",
+     "di": [
+      0.28,
+      -1.38,
+      0,
+      0.34
+     ],
+     "muncul": 0
     }
    },
    "kamera": [
     {
      "jenis": "sedang",
      "target": [
-      "aku",
-      "teman"
+      "kd"
      ],
-     "sudut": -18,
-     "bingkai": 2.3,
-     "gerak": "orbit_kanan+maju",
-     "tinggi": 7,
-     "pinggir": 0.62,
+     "gerak": "orbit_kiri+maju",
+     "sudut": -12,
+     "bingkai": 2.7,
      "zum": [
       [
-       "@diproses",
-       1.12
+       "@tulisan",
+       1.14
       ]
      ]
     }
-   ],
-   "sfx": [
-    [
-     "@Sabar",
-     "pop",
-     0.45
-    ]
    ]
   },
   {
-   "id": "sejak-seragam",
+   "id": "p16-tangan-joget",
    "kalimat": [
-    22
+    15
    ],
-   "cerita": "Aku menunjuk spanduk lubang yang sudah kusam, teman mengangkat bahu.",
-   "dunia": "jalan_kota",
-   "cahaya": "senja",
+   "cerita": "Papan tulisan goyang miring, tangan kepala dinas tetap joget.",
+   "dunia": "kantor",
+   "cahaya": "ruang_siang",
    "ubah": {
+    "buang": [
+     "meja1",
+     "meja2",
+     "kursi1",
+     "kursi2",
+     "laptop1",
+     "laptop2",
+     "gelas_kopi1",
+     "buku_tutup1"
+    ],
     "tambah": [
      [
-      "lubang_jalan",
-      0.7,
-      -1.35,
+      "meja_pers",
+      0,
+      -1.05,
       0,
       {
-       "besar": 1.15
+       "L": 2.5
       },
-      "lubang1"
-     ],
-     [
-      "spanduk_lubang",
-      0.7,
-      -0.5,
-      4,
-      {
-       "s": 0.85
-      },
-      "spanduk1"
+      "mejaP"
      ]
     ]
    },
    "aktor": {
-    "aku": {
-     "pemeran": "utama",
+    "kd": {
+     "pemeran": "kepala_dinas",
      "di": [
+      0,
+      -1.7,
+      0
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       "@bohong",
+       "joget_rapenak",
+       {
+        "v": 1.2
+       }
+      ]
+     ]
+    },
+    "ps": {
+     "pemeran": "pejabat_sebelah",
+     "di": [
+      1.15,
+      -1.8,
+      0
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "diam"
+      ]
+     ]
+    }
+   },
+   "benda": {
+    "papan1": {
+     "aset": "papan_bohong",
+     "di": [
+      0.28,
+      -1.38,
+      0,
+      0.34
+     ],
+     "muncul": 0
+    }
+   },
+   "gerak": {
+    "papan1": [
+     [
+      0,
+      0.28,
+      -1.38,
+      0,
+      0.34
+     ],
+     [
+      0.8,
+      0.35,
+      -1.38,
+      9,
+      0.32
+     ],
+     [
+      1.4,
+      0.21,
+      -1.38,
+      -9,
+      0.36
+     ],
+     [
+      2,
+      0.33,
+      -1.38,
+      7,
+      0.32
+     ]
+    ]
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "kd"
+     ],
+     "gerak": "orbit_kanan+maju",
+     "sudut": 14,
+     "bingkai": 2.6,
+     "hentak": [
+      [
+       "@bohong",
+       0.7
+      ]
+     ],
+     "zum": [
+      [
+       "@joget",
+       1.13
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p17-wakil-disuruh",
+   "kalimat": [
+    16
+   ],
+   "cerita": "Kepala dinas dorong wakil ke mic.",
+   "dunia": "kantor",
+   "cahaya": "ruang_siang",
+   "ubah": {
+    "buang": [
+     "meja1",
+     "meja2",
+     "kursi1",
+     "kursi2",
+     "laptop1",
+     "laptop2",
+     "gelas_kopi1",
+     "buku_tutup1"
+    ],
+    "tambah": [
+     [
+      "meja_pers",
+      0,
+      -1.05,
+      0,
+      {
+       "L": 2.5
+      },
+      "mejaP"
+     ]
+    ]
+   },
+   "aktor": {
+    "kd": {
+     "pemeran": "kepala_dinas",
+     "di": [
+      -0.75,
+      -1.75,
+      25
+     ],
+     "wajah": "licik",
+     "aksi": [
+      [
+       0,
+       "tunjuk"
+      ]
+     ]
+    },
+    "wakil": {
+     "pemeran": "wakil",
+     "di": [
+      0.15,
+      -1.7,
+      0
+     ],
+     "wajah": "bingung",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         0.45,
+         -1.65,
+         0
+        ],
+        "cepat": 0.9
+       }
+      ]
+     ],
+     "skala": 0.92
+    }
+   },
+   "benda": {
+    "mic1": {
+     "aset": "mikrofon",
+     "di": [
+      0.72,
+      -1.15,
+      0,
+      0.78
+     ],
+     "muncul": 0
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "wakil",
+      "kd"
+     ],
+     "gerak": "orbit_kiri+maju",
+     "sudut": -18,
+     "bingkai": 2.8,
+     "pinggir": 0.6
+    }
+   ]
+  },
+  {
+   "id": "p18-wakil-semangat",
+   "kalimat": [
+    17
+   ],
+   "cerita": "Wakil joget paling semangat tangan dibuka, warga tepuk tangan.",
+   "dunia": "kantor",
+   "cahaya": "ruang_siang",
+   "ubah": {
+    "buang": [
+     "meja1",
+     "meja2",
+     "kursi1",
+     "kursi2",
+     "laptop1",
+     "laptop2",
+     "gelas_kopi1",
+     "buku_tutup1"
+    ],
+    "tambah": [
+     [
+      "meja_pers",
+      0,
+      -1.05,
+      0,
+      {
+       "L": 2.5
+      },
+      "mejaP"
+     ],
+     [
+      "kursi_plastik",
       -0.85,
+      0.95,
+      180,
+      {
+       "warna": "#e0483a"
+      },
+      "kursiW1"
+     ],
+     [
+      "kursi_plastik",
+      0,
+      1.05,
+      180,
+      {
+       "warna": "#3f8fd0"
+      },
+      "kursiW2"
+     ],
+     [
+      "kursi_plastik",
+      0.85,
+      0.95,
+      180,
+      {
+       "warna": "#3f9f6f"
+      },
+      "kursiW3"
+     ]
+    ]
+   },
+   "aktor": {
+    "wakil": {
+     "pemeran": "wakil",
+     "di": [
+      0,
+      -0.1,
+      0
+     ],
+     "wajah": "gembira",
+     "aksi": [
+      [
+       0,
+       "joget_rapenak_buka",
+       {
+        "v": 1.6
+       }
+      ]
+     ],
+     "skala": 0.92
+    },
+    "kd": {
+     "pemeran": "kepala_dinas",
+     "di": [
+      -1.15,
+      -1.8,
+      0
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "joget_rapenak",
+       {
+        "v": 1
+       }
+      ]
+     ]
+    },
+    "warga2": {
+     "pemeran": "warga2",
+     "di": [
+      1.25,
+      0.95,
+      180
+     ],
+     "wajah": "gembira",
+     "aksi": [
+      [
+       0,
+       "duduk",
+       {
+        "di": "kursiW3.duduk",
+        "langsung": 1
+       }
+      ],
+      [
+       0.3,
+       "tepuk"
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "penuh",
+     "target": [
+      "wakil"
+     ],
+     "gerak": "orbit_kiri+maju",
+     "sudut": -14,
+     "bingkai": 3,
+     "hentak": [
+      [
+       "@semangat",
+       0.8
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p19-peresmian",
+   "kalimat": [
+    18
+   ],
+   "cerita": "Peresmian jalan sore, pita merah, wartawan angkat mic, lubang di depan pita.",
+   "dunia": "jalan_kota",
+   "cahaya": "sore",
+   "ubah": {
+    "tambah": [
+     [
+      "lubang_jalan",
+      0.95,
+      -0.9,
+      0,
+      {
+       "besar": 1.25
+      },
+      "lubang1"
+     ],
+     [
+      "lele",
+      0.95,
+      -0.8,
+      0,
+      {},
+      "lele1"
+     ],
+     [
+      "pita_peresmian",
+      -0.4,
+      -1.9,
+      0,
+      {
+       "L": 2.6
+      },
+      "pita1"
+     ]
+    ]
+   },
+   "aktor": {
+    "kd": {
+     "pemeran": "kepala_dinas",
+     "di": [
+      -0.75,
+      -2.25,
+      0
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "diam"
+      ]
+     ]
+    },
+    "ps": {
+     "pemeran": "pejabat_sebelah",
+     "di": [
+      0.05,
+      -2.3,
+      0
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "diam"
+      ]
+     ]
+    },
+    "wartawan": {
+     "pemeran": "wartawan",
+     "di": [
+      -1.65,
+      -1.15,
+      45
+     ],
+     "wajah": "yakin",
+     "aksi": [
+      [
+       0,
+       "mic"
+      ]
+     ]
+    }
+   },
+   "benda": {
+    "mic1": {
+     "aset": "mikrofon",
+     "di": "wartawan.r",
+     "muncul": 0
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "lebar",
+     "target": [
+      "kd",
+      "wartawan"
+     ],
+     "gerak": "orbit_kiri+maju",
+     "sudut": -14,
+     "bingkai": 3.4,
+     "pinggir": 0.6
+    }
+   ]
+  },
+  {
+   "id": "p20-wartawan-nanya",
+   "dari": "@Bapak",
+   "cerita": "Wartawan nunjuk lubang, nanya yakin jalan sudah diperbaiki.",
+   "dunia": "jalan_kota",
+   "cahaya": "sore",
+   "ubah": {
+    "tambah": [
+     [
+      "lubang_jalan",
+      0.95,
+      -0.9,
+      0,
+      {
+       "besar": 1.25
+      },
+      "lubang1"
+     ],
+     [
+      "lele",
+      0.95,
+      -0.8,
+      0,
+      {},
+      "lele1"
+     ],
+     [
+      "pita_peresmian",
+      -0.4,
+      -1.9,
+      0,
+      {
+       "L": 2.6
+      },
+      "pita1"
+     ]
+    ]
+   },
+   "aktor": {
+    "wartawan": {
+     "pemeran": "wartawan",
+     "di": [
+      -1.55,
+      -1.35,
+      55
+     ],
+     "wajah": "yakin",
+     "aksi": [
+      [
+       0,
+       "tunjuk"
+      ]
+     ]
+    },
+    "kd": {
+     "pemeran": "kepala_dinas",
+     "di": [
+      -0.55,
+      -2.2,
+      0
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "diam"
+      ]
+     ]
+    }
+   },
+   "benda": {
+    "mic1": {
+     "aset": "mikrofon",
+     "di": "wartawan.l",
+     "muncul": 0
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "kd",
+      "wartawan"
+     ],
+     "gerak": "orbit_kanan+maju",
+     "sudut": 16,
+     "bingkai": 3,
+     "kuat": 1.8,
+     "pinggir": 0.6,
+     "zum": [
+      [
+       "@diperbaiki",
+       1.14
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p21-sudah",
+   "kalimat": [
+    19
+   ],
+   "cerita": "Dekat wajah kepala dinas senyum, bilang sudah.",
+   "dunia": "jalan_kota",
+   "cahaya": "sore",
+   "ubah": {
+    "tambah": [
+     [
+      "lubang_jalan",
+      0.95,
+      -1.55,
+      0,
+      {
+       "besar": 1.25
+      },
+      "lubang1"
+     ],
+     [
+      "lele",
+      0.95,
+      -1.45,
+      0,
+      {},
+      "lele1"
+     ]
+    ]
+   },
+   "aktor": {
+    "kd": {
+     "pemeran": "kepala_dinas",
+     "di": [
+      -0.3,
+      -1.8,
+      0
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "bicara",
+       {
+        "vo": 1,
+        "lama": 1.6
+       }
+      ],
+      [
+       1.06,
+       "wajah",
+       "licik"
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "dekat",
+     "target": [
+      "kd"
+     ],
+     "gerak": "maju",
+     "sudut": 6,
+     "bingkai": 1.9,
+     "zum": [
+      [
+       1.06,
+       1.2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p22-klimaks",
+   "kalimat": [
+    21
+   ],
+   "cerita": "Ra Penak naik, konfeti, semua pejabat joget tangan dibuka di depan lubang.",
+   "dunia": "jalan_kota",
+   "cahaya": "sore",
+   "ubah": {
+    "tambah": [
+     [
+      "lubang_jalan",
+      0.95,
+      -1.55,
+      0,
+      {
+       "besar": 1.25
+      },
+      "lubang1"
+     ],
+     [
+      "lele",
+      0.95,
+      -1.45,
+      0,
+      {},
+      "lele1"
+     ]
+    ]
+   },
+   "cuaca": "konfeti",
+   "aktor": {
+    "kd": {
+     "pemeran": "kepala_dinas",
+     "di": [
+      -1.05,
+      -1.95,
+      0
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "joget_rapenak_buka",
+       {
+        "v": 1.3
+       }
+      ]
+     ]
+    },
+    "ps": {
+     "pemeran": "pejabat_sebelah",
+     "di": [
+      -0.3,
+      -2,
+      0
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "joget_rapenak_buka",
+       {
+        "v": 1.5
+       }
+      ]
+     ]
+    },
+    "wakil": {
+     "pemeran": "wakil",
+     "di": [
+      0.45,
+      -1.95,
+      0
+     ],
+     "wajah": "gembira",
+     "aksi": [
+      [
+       0,
+       "joget_rapenak_buka",
+       {
+        "v": 1.7
+       }
+      ]
+     ],
+     "skala": 0.92
+    },
+    "jb": {
+     "pemeran": "juru_bicara",
+     "di": [
+      1.65,
+      -2.05,
+      0
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "joget_rapenak_buka",
+       {
+        "v": 1.25
+       }
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "lebar",
+     "target": [
+      "ps"
+     ],
+     "gerak": "naik+maju",
+     "sudut": 0,
+     "bingkai": 3.5,
+     "tinggi": 16,
+     "hentak": [
+      [
+       "@naik",
+       0.9
+      ]
+     ],
+     "zum": [
+      [
+       "@joget",
+       1.14
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p23-dasi-lepas",
+   "kalimat": [
+    23
+   ],
+   "cerita": "Dasi merah kepala dinas lepas terbang, joget tidak berhenti.",
+   "dunia": "jalan_kota",
+   "cahaya": "sore",
+   "ubah": {
+    "tambah": [
+     [
+      "lubang_jalan",
+      0.95,
+      -1.55,
+      0,
+      {
+       "besar": 1.25
+      },
+      "lubang1"
+     ],
+     [
+      "lele",
+      0.95,
+      -1.45,
+      0,
+      {},
+      "lele1"
+     ]
+    ]
+   },
+   "aktor": {
+    "kd": {
+     "pemeran": "kepala_dinas",
+     "di": [
+      -0.3,
+      -1.8,
+      0
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "joget_rapenak_buka",
+       {
+        "v": 1.35
+       }
+      ]
+     ]
+    },
+    "ps": {
+     "pemeran": "pejabat_sebelah",
+     "di": [
+      0.7,
+      -1.9,
+      0
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "joget_rapenak_buka",
+       {
+        "v": 1.4
+       }
+      ]
+     ]
+    }
+   },
+   "benda": {
+    "dasi1": {
+     "aset": "dasi_merah",
+     "di": [
+      0.02,
+      -1.55,
+      20,
+      1.32
+     ],
+     "skala": 0.75,
+     "muncul": "@dasinya"
+    }
+   },
+   "gerak": {
+    "dasi1": [
+     [
+      1,
+      0.02,
+      -1.55,
+      20,
+      1.32
+     ],
+     [
+      1.5,
       0.4,
-      65
+      -1.4,
+      120,
+      1.55
+     ],
+     [
+      2,
+      0.75,
+      -1.25,
+      260,
+      1.35
+     ]
+    ]
+   },
+   "kamera": [
+    {
+     "jenis": "sedang",
+     "target": [
+      "kd"
+     ],
+     "gerak": "naik+maju",
+     "sudut": -10,
+     "bingkai": 2.5,
+     "zum": [
+      [
+       "@lepas",
+       1.16
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p24-teriak",
+   "kalimat": [
+    24
+   ],
+   "cerita": "Kepala dinas teriak belum diperbaiki, joget melambat.",
+   "dunia": "jalan_kota",
+   "cahaya": "sore",
+   "ubah": {
+    "tambah": [
+     [
+      "lubang_jalan",
+      0.95,
+      -1.55,
+      0,
+      {
+       "besar": 1.25
+      },
+      "lubang1"
+     ],
+     [
+      "lele",
+      0.95,
+      -1.45,
+      0,
+      {},
+      "lele1"
+     ]
+    ]
+   },
+   "aktor": {
+    "kd": {
+     "pemeran": "kepala_dinas",
+     "di": [
+      -0.3,
+      -1.8,
+      0
+     ],
+     "wajah": "marah",
+     "aksi": [
+      [
+       0,
+       "joget_rapenak",
+       {
+        "v": 0.55
+       }
+      ],
+      [
+       "@teriak",
+       "angkat_tangan"
+      ],
+      [
+       "@belum",
+       "wajah",
+       "tegang"
+      ]
+     ]
+    },
+    "ps": {
+     "pemeran": "pejabat_sebelah",
+     "di": [
+      0.7,
+      -1.9,
+      0
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "joget_rapenak",
+       {
+        "v": 0.6
+       }
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "dekat",
+     "target": [
+      "kd"
+     ],
+     "gerak": "melesat",
+     "sudut": 10,
+     "bingkai": 2.1,
+     "zum": [
+      [
+       "@belum",
+       1.18
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p25-anggaran-belum",
+   "kalimat": [
+    25
+   ],
+   "cerita": "Kepala dinas nunjuk pejabat sebelah, pejabat sebelah menunduk.",
+   "dunia": "jalan_kota",
+   "cahaya": "sore",
+   "ubah": {
+    "tambah": [
+     [
+      "lubang_jalan",
+      0.95,
+      -1.55,
+      0,
+      {
+       "besar": 1.25
+      },
+      "lubang1"
+     ],
+     [
+      "lele",
+      0.95,
+      -1.45,
+      0,
+      {},
+      "lele1"
+     ]
+    ]
+   },
+   "aktor": {
+    "kd": {
+     "pemeran": "kepala_dinas",
+     "di": [
+      -0.65,
+      -1.8,
+      20
      ],
      "wajah": "marah",
      "aksi": [
@@ -3556,31 +2571,28 @@
        "tunjuk"
       ],
       [
-       "@sekolah",
-       "kacak_pinggang"
+       0.8,
+       "jelaskan"
       ]
      ]
     },
-    "teman": {
-     "pemeran": "teman",
+    "ps": {
+     "pemeran": "pejabat_sebelah",
      "di": [
-      -0.05,
-      0.05,
-      -50
+      0.35,
+      -1.85,
+      0
      ],
-     "wajah": "datar",
+     "wajah": "malu",
      "aksi": [
       [
        0,
-       "hadap",
-       {
-        "ke": "aku",
-        "ikut": 1
-       }
+       "diam"
       ],
       [
-       "@sekolah",
-       "angkat_bahu"
+       "@meresmikan",
+       "wajah",
+       "sedih"
       ]
      ]
     }
@@ -3589,2534 +2601,37 @@
     {
      "jenis": "sedang",
      "target": [
-      "aku",
-      "teman"
+      "kd",
+      "ps"
      ],
-     "sudut": 20,
-     "bingkai": 2.4,
      "gerak": "orbit_kiri+maju",
-     "tinggi": 7,
-     "pinggir": 0.62,
-     "zum": [
-      [
-       "@sekolah",
-       1.13
-      ]
-     ]
-    }
-   ],
-   "sfx": [
-    [
-     "@sekolah",
-     "impact",
-     0.45
-    ]
-   ]
-  },
-  {
-   "id": "lubang-makin-besar",
-   "kalimat": [
-    23
-   ],
-   "cerita": "Lubang membesar menelan jalan, spanduk miring, aku mundur kaget.",
-   "dunia": "jalan_kota",
-   "cahaya": "mendung",
-   "ubah": {
-    "tambah": [
-     [
-      "lubang_jalan",
-      0,
-      -1.2,
-      0,
-      {
-       "besar": 1.7
-      },
-      "lubang1"
-     ],
-     [
-      "spanduk_lubang",
-      1.6,
-      -0.7,
-      18,
-      {
-       "s": 0.8
-      },
-      "spanduk1"
-     ]
-    ]
-   },
-   "aktor": {
-    "aku": {
-     "pemeran": "utama",
-     "di": [
-      -1.7,
-      0.8,
-      65
-     ],
-     "wajah": "syok",
-     "aksi": [
-      [
-       0,
-       "mundur",
-       {
-        "ke": [
-         -2.05,
-         1.25,
-         55
-        ],
-        "cepat": 1.4
-       }
-      ],
-      [
-       "@besar",
-       "tunjuk"
-      ]
-     ]
-    }
-   },
-   "kamera": [
-    {
-     "jenis": "lebar",
-     "target": [
-      "lubang1"
-     ],
      "sudut": -16,
-     "bingkai": 3.2,
-     "gerak": "melesat+orbit_kanan",
-     "tinggi": 16,
+     "bingkai": 2.8,
+     "pinggir": 0.6,
      "zum": [
       [
-       "@besar",
-       1.15
-      ]
-     ],
-     "hentak": [
-      [
-       "@besar",
-       0.5
-      ]
-     ]
-    }
-   ],
-   "sfx": [
-    [
-     "@besar",
-     "impact",
-     0.6
-    ]
-   ]
-  },
-  {
-   "id": "meja-nggak-muat",
-   "kalimat": [
-    24
-   ],
-   "cerita": "Meja rapat raksasa terjepit di ruang kantor sempit, pejabat berdesakan.",
-   "dunia": "kantor",
-   "cahaya": "ruang_siang",
-   "ubah": {
-    "buang": [
-     "meja1",
-     "meja2",
-     "kursi1",
-     "kursi2",
-     "laptop1",
-     "laptop2",
-     "gelas_kopi1",
-     "buku_tutup1"
-    ],
-    "tambah": [
-     [
-      "meja_rapat",
-      0,
-      -0.45,
-      0,
-      {
-       "L": 2.7
-      },
-      "mejaR"
-     ],
-     [
-      "kursi_kantor",
-      -1,
-      -1.15,
-      0,
-      {},
-      "kursiR1"
-     ],
-     [
-      "kursi_kantor",
-      -0.34,
-      -1.15,
-      0,
-      {},
-      "kursiR2"
-     ],
-     [
-      "kursi_kantor",
-      0.34,
-      -1.15,
-      0,
-      {},
-      "kursiR3"
-     ],
-     [
-      "kursi_kantor",
-      1,
-      -1.15,
-      0,
-      {},
-      "kursiR4"
-     ],
-     [
-      "kucing_notulen",
-      0.95,
-      -0.42,
-      15,
-      {
-       "y": 0.64
-      },
-      "kucing1"
-     ]
-    ]
-   },
-   "aktor": {
-    "pj1": {
-     "pemeran": "pejabat",
-     "di": [
-      -1,
-      -1.12,
-      0
-     ],
-     "wajah": "tegang",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR1.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.3,
-       "kaget"
-      ]
-     ]
-    },
-    "pj2": {
-     "pemeran": "pejabat2",
-     "di": [
-      -0.34,
-      -1.12,
-      0
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR2.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.5,
-       "angguk"
-      ]
-     ]
-    },
-    "pj3": {
-     "pemeran": "pegawai",
-     "di": [
-      0.34,
-      -1.12,
-      0
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR3.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.4,
-       "tulis"
-      ]
-     ]
-    },
-    "pj4": {
-     "pemeran": "wali",
-     "di": [
-      1,
-      -1.12,
-      0
-     ],
-     "wajah": "tegang",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR4.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.6,
-       "tepuk"
-      ]
-     ]
-    },
-    "aku": {
-     "pemeran": "utama",
-     "di": [
-      -1.9,
-      0.95,
-      45
-     ],
-     "wajah": "bingung",
-     "aksi": [
-      [
-       0,
-       "intip"
-      ],
-      [
-       "@muat",
-       "angkat_bahu"
-      ]
-     ]
-    }
-   },
-   "kamera": [
-    {
-     "jenis": "lebar",
-     "target": [
-      "mejaR"
-     ],
-     "sudut": 18,
-     "bingkai": 3.1,
-     "gerak": "orbit_kiri+maju",
-     "tinggi": 11,
-     "zum": [
-      [
-       "@muat",
+       "@turun",
        1.13
       ]
      ]
     }
-   ],
-   "sfx": [
-    [
-     "@muat",
-     "kursi_geser",
-     0.55
-    ]
    ]
   },
   {
-   "id": "rapat-dalam-lubang",
-   "kalimat": [
-    25
-   ],
-   "cerita": "Meja rapat dan pejabat kini di dalam lubang besar di jalan, rapat berlanjut di bawah.",
-   "dunia": "jalan_kota",
-   "cahaya": "siang",
-   "ubah": {
-    "tambah": [
-     [
-      "lubang_jalan",
-      0,
-      -0.9,
-      0,
-      {
-       "besar": 1.9
-      },
-      "lubang1"
-     ],
-     [
-      "meja_rapat",
-      0,
-      -1,
-      0,
-      {
-       "L": 2.2
-      },
-      "mejaR"
-     ],
-     [
-      "kursi_kantor",
-      -0.7,
-      -1.7,
-      0,
-      {},
-      "kursiR1"
-     ],
-     [
-      "kursi_kantor",
-      0.7,
-      -1.7,
-      0,
-      {},
-      "kursiR2"
-     ],
-     [
-      "kucing_notulen",
-      0.8,
-      -0.95,
-      10,
-      {
-       "y": 0.64
-      },
-      "kucing1"
-     ]
-    ]
-   },
-   "aktor": {
-    "pj1": {
-     "pemeran": "pejabat",
-     "di": [
-      -0.7,
-      -1.68,
-      0
-     ],
-     "wajah": "yakin",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR1.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.2,
-       "jelaskan"
-      ]
-     ]
-    },
-    "pj2": {
-     "pemeran": "pejabat2",
-     "di": [
-      0.7,
-      -1.68,
-      0
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR2.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.4,
-       "tulis"
-      ]
-     ]
-    },
-    "aku": {
-     "pemeran": "utama",
-     "di": [
-      -2,
-      0.75,
-      70
-     ],
-     "wajah": "syok",
-     "aksi": [
-      [
-       0,
-       "hadap",
-       {
-        "ke": "lubang1",
-        "ikut": 1
-       }
-      ],
-      [
-       "@lubang",
-       "tunjuk"
-      ]
-     ]
-    }
-   },
-   "kamera": [
-    {
-     "jenis": "lebar",
-     "target": [
-      "lubang1"
-     ],
-     "sudut": -18,
-     "bingkai": 3.3,
-     "gerak": "orbit_kanan+maju",
-     "tinggi": 20,
-     "zum": [
-      [
-       "@lubang",
-       1.13
-      ]
-     ]
-    }
-   ],
-   "sfx": [
-    [
-     "@pindah",
-     "whoosh",
-     0.5
-    ],
-    [
-     "@lubang",
-     "pop",
-     0.5
-    ]
-   ]
-  },
-  {
-   "id": "snack-datang",
+   "id": "p26-berhenti",
    "kalimat": [
     26
    ],
-   "cerita": "Pelayan membawa kotak snack masuk ke rapat dalam lubang, pejabat bersorak.",
-   "dunia": "jalan_kota",
-   "cahaya": "siang",
-   "ubah": {
-    "tambah": [
-     [
-      "lubang_jalan",
-      0.5,
-      -1.1,
-      0,
-      {
-       "besar": 1.7
-      },
-      "lubang1"
-     ],
-     [
-      "meja_rapat",
-      0.5,
-      -1.15,
-      0,
-      {
-       "L": 2
-      },
-      "mejaR"
-     ],
-     [
-      "kursi_kantor",
-      -0.1,
-      -1.8,
-      0,
-      {},
-      "kursiR1"
-     ],
-     [
-      "kursi_kantor",
-      1.1,
-      -1.8,
-      0,
-      {},
-      "kursiR2"
-     ]
-    ]
-   },
-   "aktor": {
-    "pj1": {
-     "pemeran": "pejabat",
-     "di": [
-      -0.1,
-      -1.78,
-      0
-     ],
-     "wajah": "gembira",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR1.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       "@datang",
-       "sorak"
-      ]
-     ]
-    },
-    "pj2": {
-     "pemeran": "pejabat2",
-     "di": [
-      1.1,
-      -1.78,
-      0
-     ],
-     "wajah": "senyum",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR2.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.2,
-       "tepuk"
-      ]
-     ]
-    },
-    "pelayan": {
-     "pemeran": "mbak",
-     "di": [
-      -2,
-      0.55,
-      85
-     ],
-     "wajah": "senyum",
-     "aksi": [
-      [
-       0,
-       "jalan",
-       {
-        "ke": [
-         -0.75,
-         -0.25,
-         95
-        ],
-        "cepat": 2.2
-       }
-      ]
-     ]
-    }
-   },
-   "benda": {
-    "snack1": {
-     "aset": "kotak_snack",
-     "di": "pelayan.r",
-     "skala": 1.3
-    }
-   },
-   "kamera": [
-    {
-     "jenis": "sedang",
-     "target": [
-      "pelayan",
-      "mejaR"
-     ],
-     "sudut": -22,
-     "bingkai": 2.7,
-     "gerak": "ikuti+orbit_kanan",
-     "tinggi": 13,
-     "pinggir": 0.65,
-     "zum": [
-      [
-       "@datang",
-       1.12
-      ]
-     ]
-    }
-   ],
-   "sfx": [
-    [
-     "@datang",
-     "ding",
-     0.5
-    ]
-   ]
-  },
-  {
-   "id": "kopi-datang",
-   "kalimat": [
-    27
-   ],
-   "cerita": "Kopi datang ke meja rapat dalam lubang, pejabat menyeruput santai.",
-   "dunia": "jalan_kota",
-   "cahaya": "siang",
-   "ubah": {
-    "tambah": [
-     [
-      "lubang_jalan",
-      0,
-      -1,
-      0,
-      {
-       "besar": 1.8
-      },
-      "lubang1"
-     ],
-     [
-      "meja_rapat",
-      0,
-      -1.05,
-      0,
-      {
-       "L": 2.1
-      },
-      "mejaR"
-     ],
-     [
-      "kursi_kantor",
-      -0.65,
-      -1.72,
-      0,
-      {},
-      "kursiR1"
-     ],
-     [
-      "kursi_kantor",
-      0.65,
-      -1.72,
-      0,
-      {},
-      "kursiR2"
-     ],
-     [
-      "gelas_kopi",
-      -0.3,
-      -0.95,
-      0,
-      {
-       "s": 1.4
-      },
-      "kopi1"
-     ],
-     [
-      "gelas_kopi",
-      0.35,
-      -0.95,
-      0,
-      {
-       "s": 1.4
-      },
-      "kopi2"
-     ],
-     [
-      "kotak_snack",
-      0.05,
-      -0.85,
-      8,
-      {},
-      "snack1"
-     ]
-    ]
-   },
-   "aktor": {
-    "pj1": {
-     "pemeran": "pejabat",
-     "di": [
-      -0.65,
-      -1.7,
-      0
-     ],
-     "wajah": "puas",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR1.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       "@datang",
-       "minum"
-      ]
-     ]
-    },
-    "pj2": {
-     "pemeran": "pejabat2",
-     "di": [
-      0.65,
-      -1.7,
-      0
-     ],
-     "wajah": "senyum",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR2.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.2,
-       "angguk"
-      ]
-     ]
-    }
-   },
-   "kamera": [
-    {
-     "jenis": "sedang",
-     "target": [
-      "mejaR"
-     ],
-     "sudut": 18,
-     "bingkai": 2.5,
-     "gerak": "orbit_kiri+maju",
-     "tinggi": 14,
-     "zum": [
-      [
-       "@datang",
-       1.12
-      ]
-     ]
-    }
-   ],
-   "sfx": [
-    [
-     "@datang",
-     "taruh_gelas",
-     0.5
-    ],
-    [
-     "@Kopi",
-     "seruput",
-     0.45
-    ]
-   ]
-  },
-  {
-   "id": "keputusan-nggak-datang",
-   "kalimat": [
-    28
-   ],
-   "cerita": "Pejabat menunggu sambil melihat jam, kursi keputusan kosong, aku geleng-geleng.",
-   "dunia": "jalan_kota",
-   "cahaya": "senja",
-   "ubah": {
-    "tambah": [
-     [
-      "lubang_jalan",
-      0.4,
-      -1.15,
-      0,
-      {
-       "besar": 1.7
-      },
-      "lubang1"
-     ],
-     [
-      "meja_rapat",
-      0.4,
-      -1.2,
-      0,
-      {
-       "L": 2
-      },
-      "mejaR"
-     ],
-     [
-      "kursi_kantor",
-      -0.2,
-      -1.85,
-      0,
-      {},
-      "kursiR1"
-     ],
-     [
-      "kursi_kantor",
-      1,
-      -1.85,
-      0,
-      {},
-      "kursiR2"
-     ],
-     [
-      "kursi_kantor",
-      1.85,
-      -1.2,
-      -35,
-      {},
-      "kursiK"
-     ]
-    ]
-   },
-   "aktor": {
-    "pj1": {
-     "pemeran": "pejabat",
-     "di": [
-      -0.2,
-      -1.83,
-      0
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR1.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       "@datang",
-       "angkat_bahu"
-      ]
-     ]
-    },
-    "pj2": {
-     "pemeran": "pejabat2",
-     "di": [
-      1,
-      -1.83,
-      0
-     ],
-     "wajah": "kecewa",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR2.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.3,
-       "pikir"
-      ]
-     ]
-    },
-    "aku": {
-     "pemeran": "utama",
-     "di": [
-      -1.85,
-      0.7,
-      70
-     ],
-     "wajah": "kecewa",
-     "aksi": [
-      [
-       0,
-       "hadap",
-       {
-        "ke": "kursiK",
-        "ikut": 1
-       }
-      ],
-      [
-       "@datang",
-       "geleng"
-      ]
-     ]
-    }
-   },
-   "kamera": [
-    {
-     "jenis": "sedang",
-     "target": [
-      "kursiK",
-      "mejaR"
-     ],
-     "sudut": -16,
-     "bingkai": 2.8,
-     "gerak": "orbit_kanan+maju",
-     "tinggi": 13,
-     "pinggir": 0.65,
-     "zum": [
-      [
-       "@datang",
-       1.13
-      ]
-     ]
-    }
-   ],
-   "sfx": [
-    [
-     "@Keputusan",
-     "ding",
-     0.4
-    ]
-   ]
-  },
-  {
-   "id": "tutup-sendiri",
-   "kalimat": [
-    29
-   ],
-   "cerita": "Malam hari, aku mencangkul tanah menutup lubang sendirian di bawah lampu jalan.",
-   "dunia": "jalan_kota",
-   "cahaya": "malam",
-   "ubah": {
-    "tambah": [
-     [
-      "lubang_jalan",
-      0.5,
-      -1.15,
-      0,
-      {
-       "besar": 1.45
-      },
-      "lubang1"
-     ]
-    ]
-   },
-   "aktor": {
-    "aku": {
-     "pemeran": "utama",
-     "di": [
-      -0.75,
-      0.15,
-      72
-     ],
-     "wajah": "yakin",
-     "aksi": [
-      [
-       0,
-       "cangkul",
-       {
-        "lama": 1.8
-       }
-      ],
-      [
-       "@sendiri",
-       "wajah",
-       "puas"
-      ]
-     ]
-    }
-   },
-   "benda": {
-    "cangkul1": {
-     "aset": "cangkul",
-     "di": "aku.r",
-     "skala": 1.2
-    }
-   },
-   "kamera": [
-    {
-     "jenis": "sedang",
-     "target": [
-      "aku",
-      "lubang1"
-     ],
-     "sudut": -20,
-     "bingkai": 2.6,
-     "gerak": "orbit_kiri+maju",
-     "tinggi": 11,
-     "pinggir": 0.65,
-     "zum": [
-      [
-       "@sendiri",
-       1.12
-      ]
-     ]
-    }
-   ],
-   "sfx": [
-    [
-     "@tutup",
-     "impact",
-     0.5
-    ]
-   ]
-  },
-  {
-   "id": "pakai-tanah",
-   "kalimat": [
-    30
-   ],
-   "cerita": "Close-up cangkul menguruk tanah ke lubang malam hari.",
-   "dunia": "jalan_kota",
-   "cahaya": "malam",
-   "ubah": {
-    "tambah": [
-     [
-      "lubang_jalan",
-      0.35,
-      -1,
-      0,
-      {
-       "besar": 1.3
-      },
-      "lubang1"
-     ]
-    ]
-   },
-   "aktor": {
-    "aku": {
-     "pemeran": "utama",
-     "di": [
-      -0.85,
-      0.25,
-      75
-     ],
-     "wajah": "yakin",
-     "aksi": [
-      [
-       0,
-       "cangkul",
-       {
-        "lama": 1
-       }
-      ]
-     ]
-    }
-   },
-   "benda": {
-    "cangkul1": {
-     "aset": "cangkul",
-     "di": "aku.r",
-     "skala": 1.25
-    }
-   },
-   "kamera": [
-    {
-     "jenis": "detail",
-     "target": [
-      "lubang1"
-     ],
-     "sudut": 14,
-     "bingkai": 1.9,
-     "gerak": "orbit_kanan+maju",
-     "tinggi": 15,
-     "zum": [
-      [
-       "@tanah",
-       1.14
-      ]
-     ]
-    }
-   ],
-   "sfx": [
-    [
-     "@tanah",
-     "impact",
-     0.55
-    ]
-   ]
-  },
-  {
-   "id": "pakai-cangkulku",
-   "kalimat": [
-    31
-   ],
-   "cerita": "Aku mengangkat cangkulku bangga, lubang hampir rata.",
-   "dunia": "jalan_kota",
-   "cahaya": "malam",
-   "ubah": {
-    "tambah": [
-     [
-      "lubang_jalan",
-      0.6,
-      -1.2,
-      0,
-      {
-       "besar": 0.85
-      },
-      "lubang1"
-     ]
-    ]
-   },
-   "aktor": {
-    "aku": {
-     "pemeran": "utama",
-     "di": [
-      -0.55,
-      0.3,
-      55
-     ],
-     "wajah": "puas",
-     "aksi": [
-      [
-       0,
-       "cangkul",
-       {
-        "lama": 0.7
-       }
-      ],
-      [
-       "@cangkulku",
-       "jempol"
-      ]
-     ]
-    }
-   },
-   "benda": {
-    "cangkul1": {
-     "aset": "cangkul",
-     "di": "aku.r",
-     "skala": 1.2
-    }
-   },
-   "kamera": [
-    {
-     "jenis": "sedang",
-     "target": [
-      "aku"
-     ],
-     "sudut": 18,
-     "bingkai": 2.1,
-     "gerak": "orbit_kiri+maju",
-     "tinggi": 8,
-     "zum": [
-      [
-       "@cangkulku",
-       1.14
-      ]
-     ]
-    }
-   ],
-   "sfx": [
-    [
-     "@cangkulku",
-     "ding",
-     0.5
-    ]
-   ]
-  },
-  {
-   "id": "besok-bingung",
-   "kalimat": [
-    32
-   ],
-   "cerita": "Besok pagi pejabat berdiri bingung di jalan yang sudah rata, aku santai di samping.",
-   "dunia": "jalan_kota",
-   "cahaya": "pagi",
-   "aktor": {
-    "pj1": {
-     "pemeran": "pejabat",
-     "di": [
-      0.55,
-      -0.7,
-      -25
-     ],
-     "wajah": "bingung",
-     "aksi": [
-      [
-       0,
-       "jalan",
-       {
-        "ke": [
-         0.35,
-         -0.95,
-         -15
-        ],
-        "cepat": 1
-       }
-      ],
-      [
-       "@bingung",
-       "garuk"
-      ]
-     ]
-    },
-    "pj2": {
-     "pemeran": "pejabat2",
-     "di": [
-      1.25,
-      -0.35,
-      -45
-     ],
-     "wajah": "kaget",
-     "aksi": [
-      [
-       0,
-       "hadap",
-       {
-        "ke": [
-         0,
-         -1.2,
-         0
-        ],
-        "ikut": 1
-       }
-      ],
-      [
-       0.3,
-       "angkat_bahu"
-      ]
-     ]
-    },
-    "aku": {
-     "pemeran": "utama",
-     "di": [
-      -1.35,
-      0.45,
-      60
-     ],
-     "wajah": "senyum",
-     "aksi": [
-      [
-       0,
-       "hadap",
-       {
-        "ke": "pj1",
-        "ikut": 1
-       }
-      ],
-      [
-       "@bingung",
-       "jempol"
-      ]
-     ]
-    }
-   },
-   "benda": {
-    "cangkul1": {
-     "aset": "cangkul",
-     "di": "aku.r",
-     "skala": 1.1
-    }
-   },
-   "kamera": [
-    {
-     "jenis": "sedang",
-     "target": [
-      "pj1",
-      "aku"
-     ],
-     "sudut": -16,
-     "bingkai": 2.7,
-     "gerak": "orbit_kanan+maju",
-     "tinggi": 9,
-     "pinggir": 0.68,
-     "zum": [
-      [
-       "@bingung",
-       1.12
-      ]
-     ]
-    }
-   ],
-   "sfx": [
-    [
-     "@bingung",
-     "pop",
-     0.45
-    ]
-   ]
-  },
-  {
-   "id": "lubangnya-kemana",
-   "kalimat": [
-    33
-   ],
-   "cerita": "Pejabat menunjuk jalan rata dengan wajah tidak percaya.",
-   "dunia": "jalan_kota",
-   "cahaya": "pagi",
-   "aktor": {
-    "pj1": {
-     "pemeran": "pejabat",
-     "di": [
-      0.3,
-      -0.55,
-      -20
-     ],
-     "wajah": "kaget",
-     "aksi": [
-      [
-       0,
-       "tunjuk"
-      ],
-      [
-       "@mana",
-       "angkat_bahu"
-      ]
-     ]
-    },
-    "pj2": {
-     "pemeran": "pejabat2",
-     "di": [
-      1.05,
-      -0.2,
-      -50
-     ],
-     "wajah": "bingung",
-     "aksi": [
-      [
-       0,
-       "hadap",
-       {
-        "ke": [
-         0,
-         -1.3,
-         0
-        ],
-        "ikut": 1
-       }
-      ],
-      [
-       0.25,
-       "garuk"
-      ]
-     ]
-    }
-   },
-   "kamera": [
-    {
-     "jenis": "sedang",
-     "target": [
-      "pj1"
-     ],
-     "sudut": 20,
-     "bingkai": 2.1,
-     "gerak": "orbit_kiri+maju",
-     "tinggi": 8,
-     "zum": [
-      [
-       "@mana",
-       1.15
-      ]
-     ]
-    }
-   ],
-   "sfx": [
-    [
-     "@mana",
-     "pop",
-     0.5
-    ]
-   ]
-  },
-  {
-   "id": "kok-rata",
-   "kalimat": [
-    34
-   ],
-   "cerita": "Pejabat lain jongkok menyentuh aspal rata, makin bingung.",
-   "dunia": "jalan_kota",
-   "cahaya": "pagi",
-   "aktor": {
-    "pj2": {
-     "pemeran": "pejabat2",
-     "di": [
-      0.35,
-      -0.75,
-      -30
-     ],
-     "wajah": "syok",
-     "aksi": [
-      [
-       0,
-       "jongkok"
-      ],
-      [
-       "@rata",
-       "wajah",
-       "bingung"
-      ]
-     ]
-    },
-    "pj1": {
-     "pemeran": "pejabat",
-     "di": [
-      -0.65,
-      -0.35,
-      35
-     ],
-     "wajah": "bingung",
-     "aksi": [
-      [
-       0,
-       "hadap",
-       {
-        "ke": "pj2",
-        "ikut": 1
-       }
-      ],
-      [
-       0.3,
-       "angkat_bahu"
-      ]
-     ]
-    },
-    "aku": {
-     "pemeran": "utama",
-     "di": [
-      -1.7,
-      0.7,
-      65
-     ],
-     "wajah": "senyum",
-     "aksi": [
-      [
-       0,
-       "hadap",
-       {
-        "ke": "pj2",
-        "ikut": 1
-       }
-      ]
-     ]
-    }
-   },
-   "kamera": [
-    {
-     "jenis": "sedang",
-     "target": [
-      "pj2"
-     ],
-     "sudut": -18,
-     "bingkai": 2.2,
-     "gerak": "orbit_kanan+maju",
-     "tinggi": 12,
-     "zum": [
-      [
-       "@rata",
-       1.14
-      ]
-     ]
-    }
-   ],
-   "sfx": [
-    [
-     "@rata",
-     "pop",
-     0.5
-    ]
-   ]
-  },
-  {
-   "id": "rapat-darurat",
-   "kalimat": [
-    35
-   ],
-   "cerita": "Pejabat langsung rapat darurat di tengah jalan rata, meja dibawa keluar.",
-   "dunia": "jalan_kota",
-   "cahaya": "siang",
-   "ubah": {
-    "tambah": [
-     [
-      "meja_rapat",
-      0.3,
-      -1,
-      0,
-      {
-       "L": 2.3
-      },
-      "mejaR"
-     ],
-     [
-      "kursi_kantor",
-      -0.35,
-      -1.68,
-      0,
-      {},
-      "kursiR1"
-     ],
-     [
-      "kursi_kantor",
-      0.95,
-      -1.68,
-      0,
-      {},
-      "kursiR2"
-     ],
-     [
-      "kucing_notulen",
-      1.15,
-      -0.95,
-      10,
-      {
-       "y": 0.64
-      },
-      "kucing1"
-     ]
-    ]
-   },
-   "aktor": {
-    "pj1": {
-     "pemeran": "pejabat",
-     "di": [
-      -0.35,
-      -1.66,
-      0
-     ],
-     "wajah": "tegang",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR1.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.15,
-       "jelaskan"
-      ]
-     ]
-    },
-    "pj2": {
-     "pemeran": "pejabat2",
-     "di": [
-      0.95,
-      -1.66,
-      0
-     ],
-     "wajah": "tegang",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR2.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.3,
-       "tulis"
-      ]
-     ]
-    },
-    "aku": {
-     "pemeran": "utama",
-     "di": [
-      -1.85,
-      0.7,
-      70
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "hadap",
-       {
-        "ke": "mejaR",
-        "ikut": 1
-       }
-      ],
-      [
-       "@darurat",
-       "geleng"
-      ]
-     ]
-    }
-   },
-   "kamera": [
-    {
-     "jenis": "lebar",
-     "target": [
-      "mejaR"
-     ],
-     "sudut": 16,
-     "bingkai": 3,
-     "gerak": "melesat+orbit_kiri",
-     "tinggi": 10,
-     "zum": [
-      [
-       "@darurat",
-       1.14
-      ]
-     ]
-    }
-   ],
-   "sfx": [
-    [
-     "@darurat",
-     "impact",
-     0.55
-    ]
-   ]
-  },
-  {
-   "id": "tiga-jam",
-   "kalimat": [
-    36
-   ],
-   "cerita": "Jam dinding berputar, pejabat tetap rapat darurat, kucing tidur.",
-   "dunia": "kantor",
-   "cahaya": "senja",
-   "ubah": {
-    "buang": [
-     "meja1",
-     "meja2",
-     "kursi1",
-     "kursi2",
-     "laptop1",
-     "laptop2",
-     "gelas_kopi1",
-     "buku_tutup1"
-    ],
-    "tambah": [
-     [
-      "meja_rapat",
-      0,
-      -0.45,
-      0,
-      {
-       "L": 2.7
-      },
-      "mejaR"
-     ],
-     [
-      "kursi_kantor",
-      -1,
-      -1.15,
-      0,
-      {},
-      "kursiR1"
-     ],
-     [
-      "kursi_kantor",
-      -0.34,
-      -1.15,
-      0,
-      {},
-      "kursiR2"
-     ],
-     [
-      "kursi_kantor",
-      0.34,
-      -1.15,
-      0,
-      {},
-      "kursiR3"
-     ],
-     [
-      "kursi_kantor",
-      1,
-      -1.15,
-      0,
-      {},
-      "kursiR4"
-     ],
-     [
-      "kucing_notulen",
-      0.95,
-      -0.42,
-      15,
-      {
-       "y": 0.64
-      },
-      "kucing1"
-     ]
-    ]
-   },
-   "aktor": {
-    "pj1": {
-     "pemeran": "pejabat",
-     "di": [
-      -1,
-      -1.12,
-      0
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR1.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.3,
-       "jelaskan"
-      ]
-     ]
-    },
-    "pj2": {
-     "pemeran": "pejabat2",
-     "di": [
-      -0.34,
-      -1.12,
-      0
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR2.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.5,
-       "angguk"
-      ]
-     ]
-    },
-    "pj3": {
-     "pemeran": "pegawai",
-     "di": [
-      0.34,
-      -1.12,
-      0
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR3.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.4,
-       "tulis"
-      ]
-     ]
-    },
-    "pj4": {
-     "pemeran": "wali",
-     "di": [
-      1,
-      -1.12,
-      0
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR4.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.6,
-       "tepuk"
-      ]
-     ]
-    }
-   },
-   "kamera": [
-    {
-     "jenis": "sedang",
-     "target": [
-      "pj2",
-      "pj3"
-     ],
-     "sudut": -20,
-     "bingkai": 2.6,
-     "gerak": "orbit_kanan+maju",
-     "tinggi": 9,
-     "pinggir": 0.65,
-     "zum": [
-      [
-       "@jam",
-       1.13
-      ]
-     ]
-    }
-   ],
-   "sfx": [
-    [
-     "@jam",
-     "ding",
-     0.5
-    ]
-   ]
-  },
-  {
-   "id": "lima-belas-orang",
-   "kalimat": [
-    37
-   ],
-   "cerita": "Ruang rapat penuh sesak pejabat dan warga, semua menatap meja.",
-   "dunia": "kantor",
-   "cahaya": "ruang_siang",
-   "figuran": 8,
-   "ubah": {
-    "buang": [
-     "meja1",
-     "meja2",
-     "kursi1",
-     "kursi2",
-     "laptop1",
-     "laptop2",
-     "gelas_kopi1",
-     "buku_tutup1"
-    ],
-    "tambah": [
-     [
-      "meja_rapat",
-      0,
-      -0.45,
-      0,
-      {
-       "L": 2.7
-      },
-      "mejaR"
-     ],
-     [
-      "kursi_kantor",
-      -1,
-      -1.15,
-      0,
-      {},
-      "kursiR1"
-     ],
-     [
-      "kursi_kantor",
-      -0.34,
-      -1.15,
-      0,
-      {},
-      "kursiR2"
-     ],
-     [
-      "kursi_kantor",
-      0.34,
-      -1.15,
-      0,
-      {},
-      "kursiR3"
-     ],
-     [
-      "kursi_kantor",
-      1,
-      -1.15,
-      0,
-      {},
-      "kursiR4"
-     ],
-     [
-      "kucing_notulen",
-      0.95,
-      -0.42,
-      15,
-      {
-       "y": 0.64
-      },
-      "kucing1"
-     ]
-    ]
-   },
-   "aktor": {
-    "pj1": {
-     "pemeran": "pejabat",
-     "di": [
-      -1,
-      -1.12,
-      0
-     ],
-     "wajah": "yakin",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR1.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.3,
-       "jelaskan"
-      ]
-     ]
-    },
-    "pj2": {
-     "pemeran": "pejabat2",
-     "di": [
-      -0.34,
-      -1.12,
-      0
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR2.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.5,
-       "angguk"
-      ]
-     ]
-    },
-    "pj3": {
-     "pemeran": "pegawai",
-     "di": [
-      0.34,
-      -1.12,
-      0
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR3.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.4,
-       "tulis"
-      ]
-     ]
-    },
-    "pj4": {
-     "pemeran": "wali",
-     "di": [
-      1,
-      -1.12,
-      0
-     ],
-     "wajah": "yakin",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR4.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.6,
-       "tepuk"
-      ]
-     ]
-    },
-    "aku": {
-     "pemeran": "utama",
-     "di": [
-      -1.9,
-      0.95,
-      45
-     ],
-     "wajah": "bingung",
-     "aksi": [
-      [
-       0,
-       "intip"
-      ],
-      [
-       "@orang",
-       "angkat_bahu"
-      ]
-     ]
-    }
-   },
-   "kamera": [
-    {
-     "jenis": "lebar",
-     "target": [
-      "pj2",
-      "pj3"
-     ],
-     "sudut": 14,
-     "bingkai": 3.2,
-     "gerak": "orbit_kiri+maju",
-     "tinggi": 11,
-     "pinggir": 0.72,
-     "zum": [
-      [
-       "@orang",
-       1.12
-      ]
-     ]
-    }
-   ],
-   "sfx": [
-    [
-     "@orang",
-     "pop",
-     0.5
-    ]
-   ]
-  },
-  {
-   "id": "satu-keputusan",
-   "kalimat": [
-    38
-   ],
-   "cerita": "Pejabat mengangkat satu jari, keputusan akhirnya keluar, semua tepuk tangan.",
-   "dunia": "kantor",
-   "cahaya": "ruang_siang",
-   "ubah": {
-    "buang": [
-     "meja1",
-     "meja2",
-     "kursi1",
-     "kursi2",
-     "laptop1",
-     "laptop2",
-     "gelas_kopi1",
-     "buku_tutup1"
-    ],
-    "tambah": [
-     [
-      "meja_rapat",
-      0,
-      -0.45,
-      0,
-      {
-       "L": 2.7
-      },
-      "mejaR"
-     ],
-     [
-      "kursi_kantor",
-      -1,
-      -1.15,
-      0,
-      {},
-      "kursiR1"
-     ],
-     [
-      "kursi_kantor",
-      -0.34,
-      -1.15,
-      0,
-      {},
-      "kursiR2"
-     ],
-     [
-      "kursi_kantor",
-      0.34,
-      -1.15,
-      0,
-      {},
-      "kursiR3"
-     ],
-     [
-      "kursi_kantor",
-      1,
-      -1.15,
-      0,
-      {},
-      "kursiR4"
-     ],
-     [
-      "kucing_notulen",
-      0.95,
-      -0.42,
-      15,
-      {
-       "y": 0.64
-      },
-      "kucing1"
-     ]
-    ]
-   },
-   "aktor": {
-    "pj1": {
-     "pemeran": "pejabat",
-     "di": [
-      -1,
-      -1.12,
-      0
-     ],
-     "wajah": "gembira",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR1.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.3,
-       "tunjuk_atas"
-      ]
-     ]
-    },
-    "pj2": {
-     "pemeran": "pejabat2",
-     "di": [
-      -0.34,
-      -1.12,
-      0
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR2.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.5,
-       "angguk"
-      ]
-     ]
-    },
-    "pj3": {
-     "pemeran": "pegawai",
-     "di": [
-      0.34,
-      -1.12,
-      0
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR3.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.4,
-       "tulis"
-      ]
-     ]
-    },
-    "pj4": {
-     "pemeran": "wali",
-     "di": [
-      1,
-      -1.12,
-      0
-     ],
-     "wajah": "gembira",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR4.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.6,
-       "tepuk"
-      ]
-     ]
-    },
-    "aku": {
-     "pemeran": "utama",
-     "di": [
-      -1.55,
-      0.85,
-      35
-     ],
-     "wajah": "kaget",
-     "aksi": [
-      [
-       0,
-       "hadap",
-       {
-        "ke": "pj1",
-        "ikut": 1
-       }
-      ],
-      [
-       "@keputusan",
-       "tunjuk"
-      ]
-     ]
-    }
-   },
-   "kamera": [
-    {
-     "jenis": "sedang",
-     "target": [
-      "pj1"
-     ],
-     "sudut": 18,
-     "bingkai": 2.2,
-     "gerak": "orbit_kanan+maju",
-     "tinggi": 8,
-     "zum": [
-      [
-       "@keputusan",
-       1.15
-      ]
-     ]
-    }
-   ],
-   "sfx": [
-    [
-     "@keputusan",
-     "ding",
-     0.55
-    ]
-   ]
-  },
-  {
-   "id": "digali-lagi",
-   "kalimat": [
-    39
-   ],
-   "cerita": "Pekerja menggali lagi jalan yang sudah rata atas perintah pejabat.",
-   "dunia": "jalan_kota",
-   "cahaya": "siang",
-   "ubah": {
-    "tambah": [
-     [
-      "lubang_jalan",
-      0.5,
-      -1.15,
-      0,
-      {
-       "besar": 1.2
-      },
-      "lubang1"
-     ]
-    ]
-   },
-   "aktor": {
-    "pekerja": {
-     "pemeran": "pekerja",
-     "di": [
-      -0.55,
-      0.05,
-      72
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "cangkul",
-       {
-        "lama": 1.2
-       }
-      ]
-     ]
-    },
-    "pj1": {
-     "pemeran": "pejabat",
-     "di": [
-      1.75,
-      -0.4,
-      -55
-     ],
-     "wajah": "yakin",
-     "aksi": [
-      [
-       0,
-       "tunjuk"
-      ],
-      [
-       "@lagi",
-       "angguk"
-      ]
-     ]
-    },
-    "aku": {
-     "pemeran": "utama",
-     "di": [
-      -1.85,
-      0.85,
-      65
-     ],
-     "wajah": "syok",
-     "aksi": [
-      [
-       0,
-       "hadap",
-       {
-        "ke": "lubang1",
-        "ikut": 1
-       }
-      ],
-      [
-       "@lagi",
-       "wajah",
-       "kecewa"
-      ]
-     ]
-    }
-   },
-   "benda": {
-    "cangkul2": {
-     "aset": "cangkul",
-     "di": "pekerja.r",
-     "skala": 1.15
-    }
-   },
-   "kamera": [
-    {
-     "jenis": "sedang",
-     "target": [
-      "lubang1",
-      "pekerja"
-     ],
-     "sudut": -18,
-     "bingkai": 2.7,
-     "gerak": "orbit_kiri+maju",
-     "tinggi": 12,
-     "pinggir": 0.65,
-     "zum": [
-      [
-       "@digali",
-       1.13
-      ]
-     ]
-    }
-   ],
-   "sfx": [
-    [
-     "@digali",
-     "impact",
-     0.55
-    ]
-   ]
-  },
-  {
-   "id": "ditutup-resmi",
-   "kalimat": [
-    40
-   ],
-   "cerita": "Pejabat berjas meresmikan penutupan lubang dengan spanduk, padahal lubangnya baru digali lagi.",
-   "dunia": "jalan_kota",
-   "cahaya": "siang",
-   "ubah": {
-    "tambah": [
-     [
-      "lubang_jalan",
-      -0.5,
-      -1.3,
-      0,
-      {
-       "besar": 1.15
-      },
-      "lubang1"
-     ],
-     [
-      "spanduk_lubang",
-      0.95,
-      -0.75,
-      -8,
-      {
-       "s": 0.85
-      },
-      "spanduk1"
-     ]
-    ]
-   },
-   "aktor": {
-    "pj1": {
-     "pemeran": "pejabat",
-     "di": [
-      1.85,
-      -0.25,
-      -50
-     ],
-     "wajah": "gembira",
-     "aksi": [
-      [
-       0,
-       "lambai"
-      ],
-      [
-       "@resmi",
-       "tepuk"
-      ]
-     ]
-    },
-    "pj2": {
-     "pemeran": "pejabat2",
-     "di": [
-      1.25,
-      0.35,
-      -65
-     ],
-     "wajah": "senyum",
-     "aksi": [
-      [
-       0,
-       "hadap",
-       {
-        "ke": "spanduk1",
-        "ikut": 1
-       }
-      ],
-      [
-       0.3,
-       "tepuk"
-      ]
-     ]
-    },
-    "aku": {
-     "pemeran": "utama",
-     "di": [
-      -1.85,
-      0.7,
-      70
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "hadap",
-       {
-        "ke": "pj1",
-        "ikut": 1
-       }
-      ],
-      [
-       "@resmi",
-       "geleng"
-      ]
-     ]
-    }
-   },
-   "kamera": [
-    {
-     "jenis": "lebar",
-     "target": [
-      "spanduk1",
-      "lubang1"
-     ],
-     "sudut": 16,
-     "bingkai": 3,
-     "gerak": "orbit_kanan+maju",
-     "tinggi": 10,
-     "pinggir": 0.65,
-     "zum": [
-      [
-       "@resmi",
-       1.12
-      ]
-     ]
-    }
-   ],
-   "sfx": [
-    [
-     "@resmi",
-     "ding",
-     0.5
-    ]
-   ]
-  },
-  {
-   "id": "cta-kotamu",
-   "kalimat": [
-    41,
-    42
-   ],
-   "cerita": "Aku menoleh ke kamera bertanya, di belakang pejabat masih rapat mengelilingi lubang.",
+   "tenang": 1,
+   "cerita": "Musik berhenti, semua membeku di pose joget, senyap.",
    "dunia": "jalan_kota",
    "cahaya": "sore",
    "ubah": {
     "tambah": [
      [
       "lubang_jalan",
-      1.1,
-      -1.5,
+      0.95,
+      -1.55,
       0,
       {
        "besar": 1.25
@@ -6124,30 +2639,263 @@
       "lubang1"
      ],
      [
-      "meja_rapat",
-      1.1,
+      "lele",
+      0.95,
+      -1.45,
+      0,
+      {},
+      "lele1"
+     ]
+    ]
+   },
+   "aktor": {
+    "kd": {
+     "pemeran": "kepala_dinas",
+     "di": [
+      -0.85,
+      -1.9,
+      0
+     ],
+     "wajah": "tegang",
+     "aksi": [
+      [
+       0,
+       "joget_rapenak",
+       {
+        "v": 0.8
+       }
+      ],
+      [
+       0.3,
+       "diam"
+      ]
+     ]
+    },
+    "ps": {
+     "pemeran": "pejabat_sebelah",
+     "di": [
+      -0.1,
+      -1.95,
+      0
+     ],
+     "wajah": "tegang",
+     "aksi": [
+      [
+       0,
+       "joget_rapenak",
+       {
+        "v": 0.8
+       }
+      ],
+      [
+       0.3,
+       "diam"
+      ]
+     ]
+    },
+    "wakil": {
+     "pemeran": "wakil",
+     "di": [
+      0.65,
+      -1.9,
+      0
+     ],
+     "wajah": "bingung",
+     "aksi": [
+      [
+       0,
+       "joget_rapenak",
+       {
+        "v": 0.8
+       }
+      ],
+      [
+       0.3,
+       "diam"
+      ]
+     ],
+     "skala": 0.92
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "lebar",
+     "target": [
+      "ps"
+     ],
+     "gerak": "diam",
+     "sudut": 0,
+     "bingkai": 3.3
+    }
+   ]
+  },
+  {
+   "id": "p27-warga-diam",
+   "kalimat": [
+    28
+   ],
+   "cerita": "Warga diam di kursi plastik, lubang dan lele masih di situ.",
+   "dunia": "jalan_kota",
+   "cahaya": "sore",
+   "ubah": {
+    "tambah": [
+     [
+      "lubang_jalan",
+      0.95,
       -1.55,
       0,
       {
-       "L": 1.9
+       "besar": 1.25
       },
-      "mejaR"
+      "lubang1"
      ],
      [
-      "kursi_kantor",
-      0.55,
-      -2.15,
+      "lele",
+      0.95,
+      -1.45,
       0,
       {},
-      "kursiR1"
+      "lele1"
      ],
      [
-      "kursi_kantor",
-      1.65,
-      -2.15,
+      "kursi_plastik",
+      -1.4,
+      -1.2,
+      0,
+      {
+       "warna": "#e0483a"
+      },
+      "kursiW1"
+     ],
+     [
+      "kursi_plastik",
+      -0.55,
+      -1.0999999999999999,
+      0,
+      {
+       "warna": "#3f8fd0"
+      },
+      "kursiW2"
+     ],
+     [
+      "kursi_plastik",
+      0.29999999999999993,
+      -1.2,
+      0,
+      {
+       "warna": "#3f9f6f"
+      },
+      "kursiW3"
+     ]
+    ]
+   },
+   "aktor": {
+    "warga1": {
+     "pemeran": "warga1",
+     "di": [
+      -1.4,
+      -1.2,
+      0
+     ],
+     "wajah": "datar",
+     "aksi": [
+      [
+       0,
+       "duduk",
+       {
+        "di": "kursiW1.duduk",
+        "langsung": 1
+       }
+      ]
+     ]
+    },
+    "warga2": {
+     "pemeran": "warga2",
+     "di": [
+      -0.55,
+      -1.1,
+      0
+     ],
+     "wajah": "datar",
+     "aksi": [
+      [
+       0,
+       "duduk",
+       {
+        "di": "kursiW2.duduk",
+        "langsung": 1
+       }
+      ]
+     ]
+    },
+    "warga3": {
+     "pemeran": "warga3",
+     "di": [
+      0.3,
+      -1.2,
+      0
+     ],
+     "wajah": "datar",
+     "aksi": [
+      [
+       0,
+       "duduk",
+       {
+        "di": "kursiW3.duduk",
+        "langsung": 1
+       }
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "jenis": "lebar",
+     "target": [
+      "warga2",
+      "lubang1"
+     ],
+     "gerak": "turun+maju",
+     "sudut": 8,
+     "bingkai": 3.4,
+     "tinggi": 12,
+     "pinggir": 0.6,
+     "zum": [
+      [
+       "@situ",
+       1.12
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p28-kotamu",
+   "kalimat": [
+    30
+   ],
+   "cerita": "Narator hadap kamera nanya penonton, barisan pejabat diam di belakang.",
+   "dunia": "jalan_kota",
+   "cahaya": "sore",
+   "ubah": {
+    "tambah": [
+     [
+      "lubang_jalan",
+      0.95,
+      -1.55,
+      0,
+      {
+       "besar": 1.25
+      },
+      "lubang1"
+     ],
+     [
+      "lele",
+      0.95,
+      -1.45,
       0,
       {},
-      "kursiR2"
+      "lele1"
      ]
     ]
    },
@@ -6155,79 +2903,67 @@
     "aku": {
      "pemeran": "utama",
      "di": [
-      -0.75,
-      0.45,
-      18
+      -0.55,
+      -0.7,
+      0
      ],
      "wajah": "senyum",
      "aksi": [
       [
        0,
-       "jalan",
-       {
-        "ke": [
-         -0.6,
-         0.15,
-         8
-        ],
-        "cepat": 1
-       }
-      ],
-      [
-       "@kotamu",
-       "tunjuk"
-      ],
-      [
-       "@komentar",
-       "jempol"
-      ]
-     ]
-    },
-    "pj1": {
-     "pemeran": "pejabat",
-     "di": [
-      0.55,
-      -2.13,
-      0
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR1.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.3,
        "jelaskan"
+      ],
+      [
+       "@siapa",
+       "tunjuk"
       ]
      ]
     },
-    "pj2": {
-     "pemeran": "pejabat2",
+    "kd": {
+     "pemeran": "kepala_dinas",
      "di": [
-      1.65,
-      -2.13,
+      -1.25,
+      -1.95,
       0
      ],
      "wajah": "datar",
      "aksi": [
       [
        0,
-       "duduk",
-       {
-        "di": "kursiR2.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.4,
-       "angguk"
+       "diam"
       ]
      ]
+    },
+    "ps": {
+     "pemeran": "pejabat_sebelah",
+     "di": [
+      -0.4,
+      -2,
+      0
+     ],
+     "wajah": "datar",
+     "aksi": [
+      [
+       0,
+       "diam"
+      ]
+     ]
+    },
+    "wakil": {
+     "pemeran": "wakil",
+     "di": [
+      0.45,
+      -1.95,
+      0
+     ],
+     "wajah": "datar",
+     "aksi": [
+      [
+       0,
+       "diam"
+      ]
+     ],
+     "skala": 0.92
     }
    },
    "kamera": [
@@ -6236,192 +2972,91 @@
      "target": [
       "aku"
      ],
-     "sudut": -10,
-     "bingkai": 2.2,
-     "gerak": "orbit_kiri+maju",
-     "tinggi": 7,
+     "gerak": "maju",
+     "sudut": 0,
+     "bingkai": 2.9,
      "zum": [
       [
-       "@dirapatkan",
-       1.13
+       "@joget",
+       1.12
       ]
      ]
     }
-   ],
-   "sfx": [
-    [
-     "@kotamu",
-     "pop",
-     0.45
-    ]
    ]
   },
   {
-   "id": "semua-dirapatkan",
+   "id": "p29-berjanji",
    "kalimat": [
-    43,
-    44
+    31
    ],
-   "cerita": "Montase akhir: ruang rapat penuh, semua masalah dirapatkan setiap hari, kucing tidur di berkas.",
-   "dunia": "kantor",
-   "cahaya": "ruang_siang",
-   "figuran": 5,
+   "cerita": "Pejabat sebelah maju buka mulut berjanji, semua menoleh.",
+   "dunia": "jalan_kota",
+   "cahaya": "sore",
    "ubah": {
-    "buang": [
-     "meja1",
-     "meja2",
-     "kursi1",
-     "kursi2",
-     "laptop1",
-     "laptop2",
-     "gelas_kopi1",
-     "buku_tutup1"
-    ],
     "tambah": [
      [
-      "meja_rapat",
-      0,
-      -0.45,
-      0,
-      {
-       "L": 2.7
-      },
-      "mejaR"
-     ],
-     [
-      "kursi_kantor",
-      -1,
-      -1.15,
-      0,
-      {},
-      "kursiR1"
-     ],
-     [
-      "kursi_kantor",
-      -0.34,
-      -1.15,
-      0,
-      {},
-      "kursiR2"
-     ],
-     [
-      "kursi_kantor",
-      0.34,
-      -1.15,
-      0,
-      {},
-      "kursiR3"
-     ],
-     [
-      "kursi_kantor",
-      1,
-      -1.15,
-      0,
-      {},
-      "kursiR4"
-     ],
-     [
-      "kucing_notulen",
+      "lubang_jalan",
       0.95,
-      -0.42,
-      15,
+      -1.55,
+      0,
       {
-       "y": 0.64
+       "besar": 1.25
       },
-      "kucing1"
+      "lubang1"
+     ],
+     [
+      "lele",
+      0.95,
+      -1.45,
+      0,
+      {},
+      "lele1"
      ]
     ]
    },
    "aktor": {
-    "pj1": {
-     "pemeran": "pejabat",
+    "ps": {
+     "pemeran": "pejabat_sebelah",
      "di": [
-      -1,
-      -1.12,
+      0.1,
+      -1.55,
       0
      ],
-     "wajah": "yakin",
+     "wajah": "senyum",
      "aksi": [
       [
        0,
-       "duduk",
+       "jalan",
        {
-        "di": "kursiR1.duduk",
-        "langsung": 1
+        "ke": [
+         0.1,
+         -1.3,
+         0
+        ],
+        "cepat": 0.8
        }
       ],
       [
-       0.3,
-       "jelaskan"
+       "@kami",
+       "bicara",
+       {
+        "lama": 1
+       }
       ]
      ]
     },
-    "pj2": {
-     "pemeran": "pejabat2",
+    "kd": {
+     "pemeran": "kepala_dinas",
      "di": [
-      -0.34,
-      -1.12,
-      0
+      -0.95,
+      -1.9,
+      30
      ],
-     "wajah": "datar",
+     "wajah": "kaget",
      "aksi": [
       [
        0,
-       "duduk",
-       {
-        "di": "kursiR2.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.5,
-       "angguk"
-      ]
-     ]
-    },
-    "pj3": {
-     "pemeran": "pegawai",
-     "di": [
-      0.34,
-      -1.12,
-      0
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR3.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.4,
-       "tulis"
-      ]
-     ]
-    },
-    "pj4": {
-     "pemeran": "wali",
-     "di": [
-      1,
-      -1.12,
-      0
-     ],
-     "wajah": "yakin",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR4.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.6,
-       "tepuk"
+       "diam"
       ]
      ]
     },
@@ -6429,327 +3064,178 @@
      "pemeran": "utama",
      "di": [
       -1.6,
-      0.9,
-      40
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "hadap",
-       {
-        "ke": "mejaR",
-        "ikut": 1
-       }
-      ],
-      [
-       "@hari",
-       "geleng"
-      ]
-     ]
-    }
-   },
-   "kamera": [
-    {
-     "jenis": "lebar",
-     "target": [
-      "pj2",
-      "pj3"
-     ],
-     "sudut": 16,
-     "bingkai": 3.1,
-     "gerak": "orbit_kanan+maju",
-     "tinggi": 10,
-     "pinggir": 0.7,
-     "zum": [
-      [
-       "@dirapatkan",
-       1.12
-      ]
-     ]
-    }
-   ],
-   "sfx": [
-    [
-     "@dirapatkan",
-     "pop",
-     0.5
-    ]
-   ]
-  },
-  {
-   "id": "kecuali-lagi",
-   "kalimat": [
-    45
-   ],
-   "cerita": "Lubang sendirian di jalan senja, spanduk berkibar, tidak ada yang menutup.",
-   "dunia": "jalan_kota",
-   "cahaya": "senja",
-   "ubah": {
-    "tambah": [
-     [
-      "lubang_jalan",
-      0,
-      -1.2,
-      0,
-      {
-       "besar": 1.35
-      },
-      "lubang1"
-     ],
-     [
-      "spanduk_lubang",
-      1.55,
       -0.8,
-      14,
-      {
-       "s": 0.8
-      },
-      "spanduk1"
-     ]
-    ]
-   },
-   "aktor": {
-    "aku": {
-     "pemeran": "utama",
-     "di": [
-      -1.7,
-      0.7,
-      68
+      45
      ],
-     "wajah": "datar",
+     "wajah": "kaget",
      "aksi": [
       [
        0,
-       "hadap",
-       {
-        "ke": "lubang1",
-        "ikut": 1
-       }
-      ],
-      [
-       "@masalahnya",
-       "tunjuk"
+       "diam"
       ]
      ]
-    }
-   },
-   "benda": {
-    "cangkul1": {
-     "aset": "cangkul",
-     "di": "aku.r",
-     "skala": 1.1
     }
    },
    "kamera": [
     {
      "jenis": "sedang",
      "target": [
-      "lubang1"
+      "ps"
      ],
-     "sudut": -16,
-     "bingkai": 2.6,
-     "gerak": "orbit_kiri+maju",
-     "tinggi": 13,
+     "gerak": "orbit_kanan+maju",
+     "sudut": 20,
+     "bingkai": 2.7,
      "zum": [
       [
-       "@masalahnya",
-       1.14
+       "@berjanji",
+       1.16
       ]
      ]
     }
-   ],
-   "sfx": [
-    [
-     "@masalahnya",
-     "impact",
-     0.45
-    ]
    ]
   },
   {
-   "id": "masalah-ikut-rapat",
+   "id": "p30-loop",
    "kalimat": [
-    46,
-    47
+    32
    ],
-   "cerita": "Punchline: rapat berlanjut di dalam lubang, kucing notulen tidur, masalahnya ikut rapat.",
+   "cerita": "Musik mulai lagi, kaki pejabat sebelah joget, loop ke panel pertama.",
    "dunia": "jalan_kota",
-   "cahaya": "senja",
+   "cahaya": "siang",
    "ubah": {
     "tambah": [
      [
       "lubang_jalan",
-      0,
-      -1,
+      0.95,
+      -1.55,
       0,
       {
-       "besar": 1.9
+       "besar": 1.25
       },
       "lubang1"
      ],
      [
-      "meja_rapat",
-      0,
-      -1.05,
-      0,
-      {
-       "L": 2.2
-      },
-      "mejaR"
-     ],
-     [
-      "kursi_kantor",
-      -0.7,
-      -1.72,
+      "lele",
+      0.95,
+      -1.45,
       0,
       {},
-      "kursiR1"
-     ],
-     [
-      "kursi_kantor",
-      0.7,
-      -1.72,
-      0,
-      {},
-      "kursiR2"
-     ],
-     [
-      "kucing_notulen",
-      0.82,
-      -1,
-      10,
-      {
-       "y": 0.64
-      },
-      "kucing1"
-     ],
-     [
-      "spanduk_lubang",
-      -1.85,
-      -0.7,
-      20,
-      {
-       "s": 0.75
-      },
-      "spanduk1"
+      "lele1"
      ]
     ]
    },
    "aktor": {
-    "pj1": {
-     "pemeran": "pejabat",
-     "di": [
-      -0.7,
-      -1.7,
-      0
-     ],
-     "wajah": "yakin",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR1.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.2,
-       "jelaskan"
-      ]
-     ]
-    },
-    "pj2": {
-     "pemeran": "pejabat2",
-     "di": [
-      0.7,
-      -1.7,
-      0
-     ],
-     "wajah": "datar",
-     "aksi": [
-      [
-       0,
-       "duduk",
-       {
-        "di": "kursiR2.duduk",
-        "langsung": 1
-       }
-      ],
-      [
-       0.4,
-       "tulis"
-      ]
-     ]
-    },
     "aku": {
      "pemeran": "utama",
      "di": [
-      -2.05,
-      0.85,
-      72
+      -0.55,
+      -0.7,
+      0
      ],
-     "wajah": "datar",
+     "wajah": "kaget",
      "aksi": [
       [
        0,
-       "hadap",
-       {
-        "ke": "lubang1",
-        "ikut": 1
-       }
-      ],
-      [
-       "@rapat",
-       "angkat_bahu"
+       "diam"
       ]
      ]
-    }
-   },
-   "benda": {
-    "cangkul1": {
-     "aset": "cangkul",
-     "di": "aku.r",
-     "skala": 1.1
+    },
+    "kd": {
+     "pemeran": "kepala_dinas",
+     "di": [
+      -1.25,
+      -1.9,
+      0
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "diam"
+      ]
+     ]
+    },
+    "ps": {
+     "pemeran": "pejabat_sebelah",
+     "di": [
+      -0.45,
+      -1.95,
+      0
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       "@lagi",
+       "joget_rapenak",
+       {
+        "v": 1.3
+       }
+      ]
+     ]
+    },
+    "wakil": {
+     "pemeran": "wakil",
+     "di": [
+      0.35,
+      -1.9,
+      0
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "diam"
+      ]
+     ],
+     "skala": 0.92
+    },
+    "warga1": {
+     "pemeran": "warga1",
+     "di": [
+      1.55,
+      -2,
+      0
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "diam"
+      ]
+     ]
     }
    },
    "kamera": [
     {
      "jenis": "lebar",
      "target": [
-      "lubang1"
+      "aku",
+      "ps"
      ],
-     "sudut": 18,
-     "bingkai": 3.3,
-     "gerak": "orbit_kanan+maju",
-     "tinggi": 19,
+     "gerak": "maju",
+     "sudut": 0,
+     "bingkai": 3.4,
+     "pinggir": 0.6,
+     "hentak": [
+      [
+       "@lagi",
+       0.8
+      ]
+     ],
      "zum": [
       [
-       "@rapat",
-       1.15
+       "@lagi",
+       1.13
       ]
      ]
     }
-   ],
-   "sfx": [
-    [
-     "@lubang",
-     "pop",
-     0.5
-    ],
-    [
-     "@rapat",
-     "ding",
-     0.55
-    ]
    ]
   }
  ],
  "thumbnail": {
-  "t": 1.2,
-  "teks": "SEMUA DIRAPATKAN|KECUALI MASALAHNYA",
+  "t": 49,
+  "teks": "YANG BERBOHONG|JOGET",
   "posisi": "atas",
-  "ukuran": 150
+  "ukuran": 160
  }
 }
