@@ -5,7 +5,7 @@ const { buka_proyek, FPS } = await import(path.join(AKAR, 'mesin/engines/pipelin
 const { proyekHalaman } = await import(path.join(AKAR, 'mesin/engines/pipeline_engine/render.mjs'));
 const { buka } = await import(path.join(AKAR, 'mesin/engines/rendering_engine/peramban.mjs'));
 const P = await buka_proyek(path.join(AKAR, 'proyek'));
-if (P.galat.length) { console.error('GALAT', P.galat); process.exit(1); }
+if (P.galat.length) { console.log('::error::GALAT '+JSON.stringify(P.galat).replace(/%/g,'%25')); process.exit(1); }
 const pr = proyekHalaman(P);
 const p = await buka({ diam: 1, tambahan: P.tambahan });
 await p.mutu(2);
