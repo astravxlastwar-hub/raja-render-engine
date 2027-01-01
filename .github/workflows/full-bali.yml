@@ -1,0 +1,79 @@
+name: full-bali-61dtk
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'proyek-bali/**'
+      - 'render-isi-bali.mjs'
+permissions:
+  contents: write
+jobs:
+  shard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Siapkan ffmpeg dan Chrome
+        run: |
+          command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          for c in google-chrome google-chrome-stable chromium chromium-browser; do command -v $c && break; done
+          echo "CHROME=$(command -v google-chrome || command -v google-chrome-stable || command -v chromium || command -v chromium-browser)" >> "$GITHUB_ENV"
+      - name: Pasang paket mesin dan buka berkas biner
+        run: |
+          cd mesin && npm ci --no-audit --no-fund
+          cd ..
+          find mesin -name '*.b64' -print0 | while IFS= read -r -d '' f; do base64 -d "$f" > "${f%.b64}" && rm "$f"; done
+      - name: Tes 20 frame (shard 0 saja)
+        if: matrix.shard == 0
+        run: node render-isi-bali.mjs 0 20 tes20.mp4 && ffprobe -v error -show_entries stream=nb_frames,width,height -of csv tes20.mp4
+      - name: Render shard ${{ matrix.shard }} dari 1832 frame bagi 16
+        run: |
+          MULAI=$(( ${{ matrix.shard }} * 115 ))
+          AKHIR=$(( MULAI + 115 ))
+          if [ $AKHIR -gt 1832 ]; then AKHIR=1832; fi
+          echo "shard ${{ matrix.shard }} frame $MULAI-$AKHIR"
+          node render-isi-bali.mjs $MULAI $AKHIR shard-bali-${{ matrix.shard }}.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: shard-bali-${{ matrix.shard }}
+          path: shard-bali-${{ matrix.shard }}.mp4
+          retention-days: 3
+  gabung:
+    needs: shard
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: shard-bali-*
+          merge-multiple: true
+      - name: Gabung 16 shard jadi video senyap penuh 61 detik
+        run: |
+          command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          for i in 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15; do echo "file 'shard-bali-$i.mp4'"; done > daftar.txt
+          mkdir -p hasil
+          ffmpeg -v error -y -f concat -safe 0 -i daftar.txt -c copy -movflags +faststart hasil/full-bali-senyap.mp4
+          ffprobe -v error -show_entries format=duration -show_entries stream=width,height,r_frame_rate,nb_frames -of default=noprint_wrappers=1 hasil/full-bali-senyap.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: full-bali-senyap
+          path: hasil/full-bali-senyap.mp4
+          retention-days: 3
+      - name: Simpan hasil ke branch hasil-full-bali
+        run: |
+          git config user.name "raja-render"
+          git config user.email "raja-render@users.noreply.github.com"
+          git checkout --orphan hasil-full-bali
+          git rm -rf --cached . >/dev/null 2>&1 || true
+          git add -f hasil/full-bali-senyap.mp4
+          git commit -m "Video senyap penuh Bali Look Down First (run ${{ github.run_id }})"
+          git push -f origin hasil-full-bali
