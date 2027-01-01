@@ -1,79 +1,58 @@
 TIMESTAMP TERUKUR DARI AUDIO
 NASKAH = kata yang diucapkan (jadi subtitle) · TAG = bunyi ekspresi, bukan kata (tidak jadi subtitle)
 
-0:00.06 - 0:03.60  NASKAH  If you go to Bali, don't wear your sunglasses before you meet the monkeys.
-                       If 0.06 · you 0.16 · go 0.30 · to 0.40 · Bali, 0.52 · don't 1.12 · wear 1.40 · your 1.60 · sunglasses 1.76 · before 2.42 · you 2.72 · meet 2.90 · the 3.08 · monkeys. 3.20
-0:04.02 - 0:06.18  NASKAH  In this town, everyone holds their things tight.
-                       In 4.02 · this 4.14 · town, 4.32 · everyone 4.78 · holds 5.26 · their 5.48 · things 5.64 · tight. 5.92
-0:06.52 - 0:07.84  NASKAH  The tourist holds her phone.
-                       The 6.52 · tourist 6.64 · holds 6.98 · her 7.18 · phone. 7.34
-0:07.86 - 0:08.94  NASKAH  The driver holds his hat.
-                       The 7.86 · driver 7.96 · holds 8.28 · his 8.48 · hat. 8.64
-0:09.24 - 0:10.36  NASKAH  Grandma holds her bag.
-                       Grandma 9.24 · holds 9.62 · her 9.84 · bag. 10.00
-0:10.68 - 0:12.00  NASKAH  Even I hold my sunglasses.
-                       Even 10.68 · I 10.96 · hold 11.08 · my 11.26 · sunglasses. 11.42
-0:12.46 - 0:12.80  NASKAH  Why?
-                       Why? 12.46
-0:13.12 - 0:14.86  NASKAH  Because the monkeys here are not thieves.
-                       Because 13.12 · the 13.36 · monkeys 13.54 · here 13.86 · are 14.04 · not 14.18 · thieves. 14.42
-0:14.94 - 0:15.96  NASKAH  They are businessmen.
-                       They 14.94 · are 15.10 · businessmen. 15.36
-0:16.44 - 0:19.24  NASKAH  At Uluwatu Temple, a monkey took my sunglasses.
-                       At 16.44 · Uluwatu 16.68 · Temple, 17.22 · a 17.78 · monkey 17.90 · took 18.22 · my 18.48 · sunglasses. 18.64
-0:19.54 - 0:20.48  NASKAH  He sat on the wall.
-                       He 19.54 · sat 19.68 · on 19.86 · the 19.96 · wall. 20.08 · He 20.48
-0:20.48 - 0:21.17  NASKAH  He waited.
-                       He 20.48 · waited. 20.68
-0:21.50 - 0:22.46  NASKAH  I offered a banana.
-                       I 21.50 · offered 21.62 · a 21.86 · banana. 21.92
-0:22.64 - 0:23.44  NASKAH  He looked away.
-                       He 22.64 · looked 22.80 · away. 23.02
-0:23.90 - 0:24.58  NASKAH  One banana?
-                       One 23.90 · banana? 24.08
-0:24.66 - 0:25.54  NASKAH  For sunglasses?
-                       For 24.66 · sunglasses? 24.84
-0:25.94 - 0:26.96  NASKAH  The temple keeper laughed.
-                       The 25.94 · temple 26.06 · keeper 26.32 · laughed. 26.62
-0:27.30 - 0:28.47  NASKAH  "He knows the price."
-                       He 27.30 · knows 27.50 · the 27.86 · price. 27.98
-0:28.82 - 0:29.88  NASKAH  So we added mango.
-                       So 28.82 · we 28.94 · added 29.06 · mango. 29.32
-0:29.92 - 0:30.55  NASKAH  Then an egg.
-                       Then 29.92 · an 30.08 · egg. 30.25
-0:30.88 - 0:31.94  NASKAH  The monkey checked the egg.
-                       The 30.88 · monkey 31.00 · checked 31.30 · the 31.58 · egg. 31.76
-0:32.18 - 0:33.44  NASKAH  Then he dropped my glasses.
-                       Then 32.18 · he 32.32 · dropped 32.46 · my 32.84 · glasses. 32.98
-0:33.96 - 0:35.68  NASKAH  Researchers watched them for years.
-                       Researchers 33.96 · watched 34.48 · them 34.74 · for 34.88 · years. 35.18
-0:35.94 - 0:38.47  NASKAH  The monkeys steal phones, glasses, and wallets.
-                       The 35.94 · monkeys 36.06 · steal 36.40 · phones, 36.74 · glasses, 37.32 · and 37.88 · wallets. 38.04
-0:38.76 - 0:39.62  NASKAH  Not to eat them.
-                       Not 38.76 · to 38.90 · eat 39.12 · them. 39.34
-0:39.84 - 0:40.61  NASKAH  To trade them.
-                       To 39.84 · trade 40.00 · them. 40.44
-0:41.02 - 0:43.88  NASKAH  And the more valuable your thing is, the more food they demand.
-                       And 41.02 · the 41.14 · more 41.24 · valuable 41.48 · your 41.94 · thing 42.10 · is, 42.36 · the 42.74 · more 42.86 · food 43.08 · they 43.36 · demand. 43.52
-0:44.26 - 0:45.12  NASKAH  A hat is cheap.
-                       A 44.26 · hat 44.36 · is 44.62 · cheap. 44.80
-0:45.38 - 0:46.48  NASKAH  A phone is expensive.
-                       A 45.38 · phone 45.50 · is 45.76 · expensive. 45.88
-0:46.78 - 0:47.58  NASKAH  My sunglasses?
-                       My 46.78 · sunglasses? 46.94
-0:47.90 - 0:48.71  NASKAH  Three snacks.
-                       Three 47.90 · snacks. 48.22
-0:49.06 - 0:49.97  NASKAH  So if you go to Bali...
-                       So 49.06 · if 49.20 · you 49.30 · go 49.42 · to 49.52 · Bali... 49.62
-0:50.26 - 0:51.00  NASKAH  Zip your bag.
-                       Zip 50.26 · your 50.56 · bag. 50.72
-0:51.12 - 0:51.85  NASKAH  Hold your phone.
-                       Hold 51.12 · your 51.38 · phone. 51.56
-0:51.86 - 0:53.48  NASKAH  And never negotiate alone.
-                       And 51.86 · never 52.24 · negotiate 52.64 · alone. 53.16
-0:53.80 - 0:57.00  NASKAH  Because in Bali, even the monkeys know what your things are worth.
-                       Because 53.80 · in 54.20 · Bali, 54.34 · even 55.06 · the 55.26 · monkeys 55.50 · know 55.94 · what 56.12 · your 56.24 · things 56.38 · are 56.60 · worth. 56.74
-0:57.50 - 0:58.46  NASKAH  What would they charge you?
-                       What 57.50 · would 57.62 · they 57.74 · charge 57.88 · you? 58.20
-0:58.82 - 0:59.41  NASKAH  Tell me below.
-                       Tell 58.82 · me 58.98 · below. 59.10
+0:00.06 - 0:04.30  NASKAH  If you go to Bali, don't trust the shortcut before you see Canggu traffic.
+                       If 0.06 · you 0.16 · go 0.32 · to 0.44 · Bali, 0.58 · don't 1.26 · trust 1.54 · the 1.86 · shortcut 2.00 · before 2.60 · you 2.90 · see 3.06 · Canggu 3.38 · traffic. 3.86
+0:04.76 - 0:08.02  NASKAH  In this town, everybody leaves at exactly the same time.
+                       In 4.76 · this 4.88 · town, 5.08 · everybody 5.64 · leaves 6.26 · at 6.54 · exactly 6.66 · the 7.34 · same 7.46 · time. 7.72
+0:08.42 - 0:10.23  NASKAH  The surfer rides toward the sunset.
+                       The 8.42 · surfer 8.58 · rides 9.02 · toward 9.32 · the 9.54 · sunset. 9.66
+0:10.50 - 0:12.05  NASKAH  The tourist rides toward dinner.
+                       The 10.50 · tourist 10.64 · rides 11.08 · toward 11.34 · dinner. 11.62
+0:12.30 - 0:14.22  NASKAH  The driver rides toward one more pickup.
+                       The 12.30 · driver 12.42 · rides 12.88 · toward 13.12 · one 13.44 · more 13.64 · pickup. 13.84
+0:14.76 - 0:17.78  NASKAH  Even I ride, because my map says fifteen minutes.
+                       Even 14.76 · I 15.06 · ride, 15.22 · because 15.62 · my 16.10 · map 16.26 · says 16.52 · fifteen 16.86 · minutes. 17.38
+0:18.18 - 0:19.19  NASKAH  Fifteen minutes!
+                       Fifteen 18.18 · minutes! 18.70
+0:19.50 - 0:20.74  NASKAH  On a road this small?
+                       On 19.50 · a 19.64 · road 19.74 · this 20.04 · small? 20.28
+0:21.20 - 0:24.15  NASKAH  The shortcut was once a farmer's path through rice fields.
+                       The 21.20 · shortcut 21.32 · was 21.84 · once 22.15 · a 22.36 · farmer's 22.48 · path 22.96 · through 23.22 · rice 23.48 · fields. 23.76
+0:24.52 - 0:28.17  NASKAH  Now scooters squeeze past cafes, villas, and construction trucks.
+                       Now 24.52 · scooters 24.80 · squeeze 25.30 · past 25.68 · cafes, 25.98 · villas, 26.72 · and 27.14 · construction 27.28 · trucks. 27.82
+0:28.61 - 0:29.65  NASKAH  One car enters.
+                       One 28.61 · car 28.88 · enters. 29.18
+0:29.92 - 0:31.08  NASKAH  Another car faces it.
+                       Another 29.92 · car 30.28 · faces 30.54 · it. 30.96
+0:31.38 - 0:31.53  TAG     [?]  (bunyi)
+0:31.56 - 0:32.44  NASKAH  Nobody can move.
+                       Nobody 31.56 · can 32.00 · move. 32.18
+0:32.68 - 0:33.79  NASKAH  Nobody can turn around.
+                       Nobody 32.68 · can 33.10 · turn 33.26 · around. 33.48
+0:34.26 - 0:35.50  NASKAH  A scooter slips through.
+                       A 34.26 · scooter 34.36 · slips 34.76 · through. 35.06
+0:35.76 - 0:36.62  NASKAH  Then another.
+                       Then 35.76 · another. 36.10 · Then 36.62
+0:36.62 - 0:37.73  NASKAH  Then fifty more.
+                       Then 36.62 · fifty 36.96 · more. 37.36
+0:38.16 - 0:40.80  NASKAH  The car driver smiles and waves us past.
+                       The 38.16 · car 38.32 · driver 38.64 · smiles 39.05 · and 39.68 · waves 39.86 · us 40.20 · past. 40.38
+0:41.24 - 0:43.22  NASKAH  That is the real traffic rule here.
+                       That 41.24 · is 41.56 · the 41.70 · real 41.98 · traffic 42.34 · rule 42.76 · here. 43.00
+0:43.58 - 0:44.24  NASKAH  Cars wait.
+                       Cars 43.58 · wait. 43.96
+0:44.66 - 0:46.18  NASKAH  Scooters flow like water.
+                       Scooters 44.66 · flow 45.24 · like 45.62 · water. 45.86
+0:46.66 - 0:49.00  NASKAH  My fifteen minutes became forty-five.
+                       My 46.66 · fifteen 46.92 · minutes 47.38 · became 47.82 · forty-five. 48.24
+0:49.34 - 0:52.23  NASKAH  But the rice fields were green, and the sky turned gold.
+                       But 49.34 · the 49.58 · rice 49.72 · fields 50.00 · were 50.26 · green, 50.44 · and 50.94 · the 51.06 · sky 51.20 · turned 51.52 · gold. 51.82
+0:52.58 - 0:53.83  NASKAH  So if you go to Canggu...
+                       So 52.58 · if 52.90 · you 52.98 · go 53.10 · to 53.22 · Canggu... 53.32
+0:54.20 - 0:57.88  NASKAH  Leave early, ride a scooter, and never trust the shortcut.
+                       Leave 54.20 · early, 54.48 · ride 55.08 · a 55.34 · scooter, 55.42 · and 56.06 · never 56.52 · trust 56.96 · the 57.26 · shortcut. 57.38
+0:58.40 - 0:59.36  NASKAH  How long were you stuck?
+                       How 58.40 · long 58.54 · were 58.72 · you 58.86 · stuck? 59.06
+0:59.64 - 1:00.32  NASKAH  Tell me below.
+                       Tell 59.64 · me 59.82 · below. 59.94
