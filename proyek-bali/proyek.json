@@ -1,5 +1,5 @@
 {
- "judul": "Look Down First — Bali",
+ "judul": "The Monkey Price — Bali",
  "rasio": [
   "9:16"
  ],
@@ -11,7 +11,7 @@
   "on": true,
   "maks": 5
  },
- "ekor": 0.7,
+ "ekor": 1.489,
  "efek": {
   "pbr": 1.7,
   "atmosfer": {
@@ -46,12 +46,12 @@
  },
  "adegan": [
   {
-   "id": "01-hook-kaki",
+   "id": "01-hook-kacamata",
    "kalimat": [
     0
    ],
-   "cerita": "Close kaki tokoh udeng berhenti di atas canang sari, ia menunduk kaget, warung+gapura+motor ramai di belakang.",
-   "dunia": "jalan_bali",
+   "cerita": "Hook: tokoh pegang erat kacamata hitam, monyet mengintai dari tembok batu, tebing+laut+gapura di belakang.",
+   "dunia": "uluwatu",
    "cahaya": "pagi",
    "cuaca": "cerah",
    "figuran": 6,
@@ -71,9 +71,9 @@
       "sepatu": "#8a5a34"
      },
      "di": [
-      -0.45,
-      0.55,
-      55
+      -0.55,
+      0.45,
+      38
      ],
      "wajah": "kaget",
      "aksi": [
@@ -82,46 +82,16 @@
        "jalan",
        {
         "ke": [
-         0.1,
-         0.55
-        ],
-        "cepat": 0.55
-       }
-      ],
-      [
-       "@down",
-       "wajah",
-       "kaget"
-      ]
-     ]
-    },
-    "nenek": {
-     "pemeran": "nenek",
-     "ubah": {
-      "baju": "kebaya",
-      "warna": "#f4f0e4",
-      "wc": "#f2c93a",
-      "rok": "#a8462e",
-      "motif": "#ffd86a",
-      "sepatu": "#8a5a34"
-     },
-     "di": [
-      1.15,
-      -0.15,
-      -35
-     ],
-     "wajah": "yakin",
-     "aksi": [
-      [
-       0,
-       "jalan",
-       {
-        "ke": [
-         0.75,
-         0.1
+         0.05,
+         0.35
         ],
         "cepat": 0.5
        }
+      ],
+      [
+       "@monkeys",
+       "wajah",
+       "kaget"
       ]
      ]
     }
@@ -133,31 +103,38 @@
      "target": [
       "aku"
      ],
-     "sudut": 28,
-     "tinggi": 6,
+     "sudut": 26,
+     "tinggi": 8,
      "gerak": "orbit_kiri:1.1+maju",
-     "bingkai": 2.5
+     "bingkai": 2.9
     },
     {
-     "t": "@sidewalk",
+     "t": "@sunglasses",
      "jenis": "dekat",
      "target": [
-      "canang1"
+      "monyet1"
      ],
-     "sudut": 20,
-     "tinggi": 14,
+     "sudut": -34,
+     "tinggi": 10,
      "gerak": "maju",
-     "bingkai": 1.15
+     "bingkai": 2.25
     }
-   ]
+   ],
+   "benda": {
+    "kacamata": {
+     "aset": "kacamata_hitam",
+     "di": "aku.r",
+     "skala": 1.15
+    }
+   }
   },
   {
-   "id": "02-semua-menunduk",
+   "id": "02-semua-pegang-erat",
    "kalimat": [
     1
    ],
-   "cerita": "Wide jalan Bali ramai: semua warga jalan sambil menunduk mengitari canang, tokoh di tengah.",
-   "dunia": "jalan_bali",
+   "cerita": "Wide plaza Uluwatu ramai: semua orang jalan sambil memegang barangnya erat-erat, monyet berderet di tembok.",
+   "dunia": "uluwatu",
    "cahaya": "pagi",
    "cuaca": "cerah",
    "figuran": 8,
@@ -177,9 +154,9 @@
       "sepatu": "#8a5a34"
      },
      "di": [
-      -1.6,
-      0.8,
-      80
+      -1.7,
+      0.75,
+      78
      ],
      "wajah": "bingung",
      "aksi": [
@@ -188,44 +165,52 @@
        "jalan",
        {
         "ke": [
-         0.9,
-         0.8
-        ],
-        "cepat": 0.95
-       }
-      ]
-     ]
-    },
-    "gadis": {
-     "pemeran": "gadis_bali",
-     "di": [
-      2.2,
-      -0.5,
-      -80
-     ],
-     "wajah": "senyum",
-     "aksi": [
-      [
-       0,
-       "jalan",
-       {
-        "ke": [
-         -1.2,
-         -0.5
+         -0.2,
+         0.7
         ],
         "cepat": 0.9
        }
       ]
      ]
     },
-    "pria": {
-     "pemeran": "pria_bali",
+    "turis": {
+     "pemeran": "wisatawan",
      "di": [
-      -2.6,
-      -1.0,
-      85
+      1.9,
+      0.1,
+      -78
      ],
-     "wajah": "senyum",
+     "wajah": "tegang",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         0.6,
+         0.05
+        ],
+        "cepat": 0.85
+       }
+      ]
+     ]
+    },
+    "nenek": {
+     "pemeran": "nenek",
+     "ubah": {
+      "baju": "kebaya",
+      "warna": "#f4f0e4",
+      "wc": "#f2c93a",
+      "rok": "#a8462e",
+      "motif": "#ffd86a",
+      "sepatu": "#8a5a34"
+     },
+     "di": [
+      2.5,
+      -0.55,
+      -80
+     ],
+     "wajah": "yakin",
      "aksi": [
       [
        0,
@@ -233,9 +218,9 @@
        {
         "ke": [
          1.4,
-         -1.0
+         -0.5
         ],
-        "cepat": 0.9
+        "cepat": 0.7
        }
       ]
      ]
@@ -248,52 +233,89 @@
      "target": [
       "aku"
      ],
-     "sudut": -18,
-     "tinggi": 10,
+     "sudut": -16,
+     "tinggi": 12,
      "gerak": "orbit_kanan:1.2+maju",
-     "bingkai": 4.6
+     "bingkai": 4.8
+    },
+    {
+     "t": "@holds",
+     "jenis": "lebar",
+     "target": [
+      "turis"
+     ],
+     "sudut": 18,
+     "tinggi": 14,
+     "gerak": "orbit_kiri:1.1+maju",
+     "bingkai": 4.2
     }
-   ]
+   ],
+   "benda": {
+    "kacamata": {
+     "aset": "kacamata_hitam",
+     "di": "aku.r",
+     "skala": 1.1
+    },
+    "hp": {
+     "aset": "hp",
+     "di": "turis.r",
+     "skala": 1.15
+    },
+    "tas": {
+     "aset": "tas_zip",
+     "di": "nenek.r",
+     "skala": 1.0
+    }
+   }
   },
   {
-   "id": "03-penjual-motor",
+   "id": "03-turis-driver",
    "kalimat": [
     2,
     3
    ],
-   "cerita": "Penjual warung menunduk lihat canang depan warung, lalu pengendara motor pelan menunduk di jalan.",
-   "dunia": "jalan_bali",
+   "cerita": "Turis memeluk HP-nya, lalu sopir memegang topi jeraminya; monyet menonton dari tembok.",
+   "dunia": "uluwatu",
    "cahaya": "pagi",
    "cuaca": "cerah",
    "figuran": 6,
    "aktor": {
-    "penjual": {
-     "pemeran": "penjual",
-     "di": "warung1.penjual",
-     "wajah": "senyum",
+    "turis": {
+     "pemeran": "wisatawan",
+     "di": [
+      -0.65,
+      0.4,
+      28
+     ],
+     "wajah": "tegang",
      "aksi": [
       [
        0,
-       "membungkuk"
+       "main_hp",
+       {
+        "lama": 1.7
+       }
       ]
      ]
     },
-    "rider": {
+    "driver": {
      "pemeran": "bapak",
-     "ubah": {
-      "baju": "jaket",
-      "warna": "#2f6fd0",
-      "topi": "helm_motor",
-      "wt": "#c4262b"
-     },
-     "di": "motor1.pengemudi",
-     "wajah": "yakin",
+     "di": [
+      1.35,
+      0.55,
+      -35
+     ],
+     "wajah": "kaget",
      "aksi": [
       [
        0,
-       "naik",
+       "jalan",
        {
-        "benda": "motor1.pengemudi"
+        "ke": [
+         0.7,
+         0.45
+        ],
+        "cepat": 0.5
        }
       ]
      ]
@@ -304,50 +326,46 @@
      "t": 0,
      "jenis": "sedang",
      "target": [
-      "penjual"
+      "turis"
      ],
-     "sudut": 16,
+     "sudut": 24,
      "tinggi": 8,
      "gerak": "orbit_kiri+maju",
-     "bingkai": 3.0
+     "bingkai": 2.7
     },
     {
-     "t": "@scooter",
+     "t": "@driver",
      "jenis": "sedang",
      "target": [
-      "motor1"
+      "driver"
      ],
-     "sudut": -30,
+     "sudut": -26,
      "tinggi": 8,
-     "gerak": "ikuti",
-     "bingkai": 3.0
+     "gerak": "orbit_kanan+maju",
+     "bingkai": 2.7
     }
    ],
-   "gerak": {
-    "motor1": [
-     [
-      0,
-      -3.4,
-      3.1,
-      90
-     ],
-     [
-      2.6,
-      2.8,
-      3.1,
-      90
-     ]
-    ]
+   "benda": {
+    "hp": {
+     "aset": "hp",
+     "di": "turis.r",
+     "skala": 1.65
+    },
+    "topi": {
+     "aset": "topi_jerami",
+     "di": "driver.r",
+     "skala": 1.1
+    }
    }
   },
   {
-   "id": "04-nenek-anjing",
+   "id": "04-nenek-aku",
    "kalimat": [
     4,
     5
    ],
-   "cerita": "Nenek kebaya menunduk bawa canang, anjing Bali melangkah mengitari canang di trotoar.",
-   "dunia": "jalan_bali",
+   "cerita": "Nenek memegang tasnya, lalu tokoh memegang kacamata hitamnya sambil melirik monyet.",
+   "dunia": "uluwatu",
    "cahaya": "pagi",
    "cuaca": "cerah",
    "figuran": 6,
@@ -363,21 +381,21 @@
       "sepatu": "#8a5a34"
      },
      "di": [
-      -1.3,
-      0.2,
-      75
+      -0.75,
+      0.35,
+      35
      ],
-     "wajah": "senyum",
+     "wajah": "yakin",
      "aksi": [
       [
        0,
        "jalan",
        {
         "ke": [
-         0.1,
-         0.15
+         0.0,
+         0.25
         ],
-        "cepat": 0.75
+        "cepat": 0.5
        }
       ]
      ]
@@ -397,19 +415,19 @@
       "sepatu": "#8a5a34"
      },
      "di": [
-      1.9,
-      0.9,
-      -60
+      1.15,
+      0.55,
+      -30
      ],
-     "wajah": "bingung",
+     "wajah": "tegang",
      "aksi": [
       [
        0,
        "lirik",
        {
         "ke": [
-         0,
-         -1
+         0.8,
+         0.2
         ]
        }
       ]
@@ -424,166 +442,44 @@
       "nenek"
      ],
      "sudut": 22,
-     "tinggi": 9,
+     "tinggi": 8,
      "gerak": "orbit_kanan+maju",
      "bingkai": 2.7
     },
     {
-     "t": "@dog",
-     "jenis": "dekat",
-     "target": [
-      "anjing1"
-     ],
-     "sudut": -24,
-     "tinggi": 12,
-     "gerak": "ikuti",
-     "bingkai": 1.9
-    }
-   ],
-   "gerak": {
-    "anjing1": [
-     [
-      0,
-      1.35,
-      1.25,
-      -70
-     ],
-     [
-      1.4,
-      0.35,
-      1.55,
-      -95
-     ],
-     [
-      2.4,
-      -0.7,
-      1.3,
-      -80
-     ]
-    ]
-   }
-  },
-  {
-   "id": "05-trotoar-penuh",
-   "kalimat": [
-    6,
-    7
-   ],
-   "cerita": "Overhead trotoar penuh canang berderet di antara kaki warga yang lalu-lalang.",
-   "dunia": "jalan_bali",
-   "cahaya": "pagi",
-   "cuaca": "cerah",
-   "figuran": 8,
-   "aktor": {
-    "aku": {
-     "pemeran": "dio",
-     "skala": 0.95,
-     "ubah": {
-      "baju": "adat_bali",
-      "warna": "#ffffff",
-      "saput": "#f2c93a",
-      "sabuk": "#c8322e",
-      "rok": "#6b3a22",
-      "motif": "#e2b765",
-      "topi": "udeng",
-      "wt": "#c8462e",
-      "sepatu": "#8a5a34"
-     },
-     "di": [
-      -0.8,
-      1.15,
-      65
-     ],
-     "wajah": "bingung",
-     "aksi": [
-      [
-       0,
-       "jalan",
-       {
-        "ke": [
-         0.35,
-         1.05
-        ],
-        "cepat": 0.6
-       }
-      ]
-     ]
-    },
-    "gadis": {
-     "pemeran": "gadis_bali",
-     "di": [
-      1.6,
-      -0.7,
-      -75
-     ],
-     "wajah": "senyum",
-     "aksi": [
-      [
-       0,
-       "jalan",
-       {
-        "ke": [
-         -1.0,
-         -0.7
-        ],
-        "cepat": 0.9
-       }
-      ]
-     ]
-    },
-    "turis": {
-     "pemeran": "wisatawan",
-     "di": [
-      -2.4,
-      0.1,
-      80
-     ],
-     "wajah": "kaget",
-     "aksi": [
-      [
-       0,
-       "jalan",
-       {
-        "ke": [
-         -0.9,
-         0.25
-        ],
-        "cepat": 0.85
-       }
-      ]
-     ]
-    }
-   },
-   "kamera": [
-    {
-     "t": 0,
-     "jenis": "lebar",
+     "t": "@Even",
+     "jenis": "sedang",
      "target": [
       "aku"
      ],
-     "sudut": 8,
-     "tinggi": 42,
-     "gerak": "orbit_kiri:1.3+turun",
-     "bingkai": 4.2,
-     "zum": [
-      [
-       1.1,
-       1.16
-      ]
-     ]
+     "sudut": -24,
+     "tinggi": 8,
+     "gerak": "orbit_kiri+maju",
+     "bingkai": 2.7
     }
-   ]
+   ],
+   "benda": {
+    "tas": {
+     "aset": "tas_zip",
+     "di": "nenek.r",
+     "skala": 1.05
+    },
+    "kacamata": {
+     "aset": "kacamata_hitam",
+     "di": "aku.r",
+     "skala": 1.2
+    }
+   }
   },
   {
-   "id": "06-macro-canang",
+   "id": "05-pengusaha",
    "kalimat": [
-    8,
-    9,
-    10,
-    11
+    6,
+    7,
+    8
    ],
-   "cerita": "Macro canang sari: bunga warna-warni, dupa berasap, tokoh+nenek menunduk di sisi frame.",
-   "dunia": "jalan_bali",
+   "cerita": "Monyet duduk tegak di tembok memakai kacamata hitam, uang+pisang di depannya seperti meja kasir; tokoh bingung.",
+   "dunia": "uluwatu",
    "cahaya": "pagi",
    "cuaca": "cerah",
    "figuran": 4,
@@ -603,215 +499,15 @@
       "sepatu": "#8a5a34"
      },
      "di": [
-      -0.62,
-      0.5,
-      55
-     ],
-     "wajah": "pikir",
-     "aksi": [
-      [
-       0,
-       "jongkok"
-      ]
-     ]
-    },
-    "nenek": {
-     "pemeran": "nenek",
-     "ubah": {
-      "baju": "kebaya",
-      "warna": "#f4f0e4",
-      "wc": "#f2c93a",
-      "rok": "#a8462e",
-      "motif": "#ffd86a",
-      "sepatu": "#8a5a34"
-     },
-     "di": [
-      0.72,
-      0.35,
-      -50
-     ],
-     "wajah": "senyum",
-     "aksi": [
-      [
-       0,
-       "jongkok"
-      ]
-     ]
-    }
-   },
-   "kamera": [
-    {
-     "t": 0,
-     "jenis": "detail",
-     "target": [
-      "canang1"
-     ],
-     "sudut": 18,
-     "tinggi": 26,
-     "gerak": "orbit_kanan:1.4+maju",
-     "bingkai": 0.85,
-     "zum": [
-      [
-       1.1,
-       1.16
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "07-canang-pagi",
-   "kalimat": [
-    12,
-    13
-   ],
-   "cerita": "Gadis Bali menaruh canang pagi di depan lapak, asap dupa naik, tokoh memperhatikan.",
-   "dunia": "jalan_bali",
-   "cahaya": "pagi",
-   "cuaca": "cerah",
-   "figuran": 6,
-   "aktor": {
-    "gadis": {
-     "pemeran": "gadis_bali",
-     "di": [
-      0.55,
-      -0.75,
-      -25
-     ],
-     "wajah": "senyum",
-     "aksi": [
-      [
-       0,
-       "jongkok"
-      ],
-      [
-       "@morning",
-       "sembah",
-       {
-        "dada": 1,
-        "lama": 1.6
-       }
-      ]
-     ]
-    },
-    "aku": {
-     "pemeran": "dio",
-     "skala": 0.95,
-     "ubah": {
-      "baju": "adat_bali",
-      "warna": "#ffffff",
-      "saput": "#f2c93a",
-      "sabuk": "#c8322e",
-      "rok": "#6b3a22",
-      "motif": "#e2b765",
-      "topi": "udeng",
-      "wt": "#c8462e",
-      "sepatu": "#8a5a34"
-     },
-     "di": [
-      -0.75,
-      0.35,
+      -0.85,
+      0.3,
       45
-     ],
-     "wajah": "pikir",
-     "aksi": [
-      [
-       0,
-       "lirik",
-       {
-        "ke": [
-         0,
-         -1
-        ]
-       }
-      ]
-     ]
-    }
-   },
-   "kamera": [
-    {
-     "t": 0,
-     "jenis": "sedang",
-     "target": [
-      "gadis",
-      "aku"
-     ],
-     "sudut": -20,
-     "tinggi": 10,
-     "gerak": "orbit_kiri+maju",
-     "bingkai": 2.9,
-     "pinggir": 0.6,
-     "zum": [
-      [
-       1.1,
-       1.16
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "08-turis-foto",
-   "kalimat": [
-    14,
-    15
-   ],
-   "cerita": "Turis angkat HP mau foto canang, lalu menurunkan HP dan jalan mengitari.",
-   "dunia": "jalan_bali",
-   "cahaya": "pagi",
-   "cuaca": "cerah",
-   "figuran": 6,
-   "aktor": {
-    "turis": {
-     "pemeran": "wisatawan",
-     "di": [
-      0.85,
-      0.75,
-      -55
-     ],
-     "wajah": "gembira",
-     "aksi": [
-      [
-       0,
-       "foto"
-      ],
-      [
-       "@photo",
-       "jalan",
-       {
-        "ke": [
-         -0.9,
-         0.95
-        ],
-        "cepat": 0.7
-       }
-      ]
-     ]
-    },
-    "aku": {
-     "pemeran": "dio",
-     "skala": 0.95,
-     "ubah": {
-      "baju": "adat_bali",
-      "warna": "#ffffff",
-      "saput": "#f2c93a",
-      "sabuk": "#c8322e",
-      "rok": "#6b3a22",
-      "motif": "#e2b765",
-      "topi": "udeng",
-      "wt": "#c8462e",
-      "sepatu": "#8a5a34"
-     },
-     "di": [
-      -1.15,
-      0.45,
-      60
      ],
      "wajah": "bingung",
      "aksi": [
       [
        0,
-       "geleng"
+       "angkat_bahu"
       ]
      ]
     }
@@ -821,712 +517,79 @@
      "t": 0,
      "jenis": "sedang",
      "target": [
-      "turis"
+      "aku"
      ],
-     "sudut": -38,
-     "tinggi": 9,
-     "gerak": "orbit_kanan+maju",
+     "sudut": 28,
+     "tinggi": 8,
+     "gerak": "orbit_kiri+maju",
      "bingkai": 2.8
+    },
+    {
+     "t": "@monkeys",
+     "jenis": "dekat",
+     "target": [
+      "monyet1"
+     ],
+     "sudut": -20,
+     "tinggi": 9,
+     "gerak": "maju",
+     "bingkai": 2.0
+    },
+    {
+     "t": "@businessmen",
+     "jenis": "dekat",
+     "target": [
+      "monyet1"
+     ],
+     "sudut": -14,
+     "tinggi": 9,
+     "gerak": "orbit_kanan:1.2",
+     "bingkai": 1.85
     }
    ],
    "benda": {
-    "hp": {
-     "aset": "hp",
-     "di": "turis.r",
-     "skala": 1
+    "kacamata": {
+     "aset": "kacamata_hitam",
+     "di": [
+      0.95,
+      -1.44,
+      -10,
+      1.84
+     ],
+     "skala": 1.1
+    },
+    "uang": {
+     "aset": "uang",
+     "di": [
+      0.52,
+      -1.55,
+      15,
+      1.12
+     ],
+     "skala": 1.25
+    },
+    "pisang": {
+     "aset": "pisang",
+     "di": [
+      1.45,
+      -1.6,
+      -20,
+      1.1
+     ],
+     "skala": 1.1
     }
    }
   },
   {
-   "id": "09-gapura-pura",
+   "id": "06-dicuri-uluwatu",
    "kalimat": [
-    16,
-    17,
-    18
+    9
    ],
-   "cerita": "Depan gapura bentar: pria+gadis Bali sembah, tokoh menunduk hormat, penjor berkibar.",
-   "dunia": "jalan_bali",
+   "cerita": "Di Pura Uluwatu tebing laut: monyet menyambar kacamata dari tangan tokoh lalu balik ke tembok.",
+   "dunia": "uluwatu",
    "cahaya": "pagi",
    "cuaca": "cerah",
-   "figuran": 5,
-   "aktor": {
-    "pria": {
-     "pemeran": "pria_bali",
-     "di": [
-      -0.85,
-      -2.6,
-      180
-     ],
-     "wajah": "puas",
-     "aksi": [
-      [
-       0,
-       "duduk_lantai"
-      ],
-      [
-       0.1,
-       "sembah",
-       {
-        "lama": 2.4
-       }
-      ]
-     ]
-    },
-    "gadis": {
-     "pemeran": "gadis_bali",
-     "di": [
-      0.85,
-      -2.6,
-      180
-     ],
-     "wajah": "puas",
-     "aksi": [
-      [
-       0,
-       "duduk_lantai"
-      ],
-      [
-       0.1,
-       "sembah",
-       {
-        "lama": 2.4
-       }
-      ]
-     ]
-    },
-    "aku": {
-     "pemeran": "dio",
-     "skala": 0.95,
-     "ubah": {
-      "baju": "adat_bali",
-      "warna": "#ffffff",
-      "saput": "#f2c93a",
-      "sabuk": "#c8322e",
-      "rok": "#6b3a22",
-      "motif": "#e2b765",
-      "topi": "udeng",
-      "wt": "#c8462e",
-      "sepatu": "#8a5a34"
-     },
-     "di": [
-      0,
-      -0.9,
-      180
-     ],
-     "wajah": "puas",
-     "aksi": [
-      [
-       0,
-       "membungkuk"
-      ]
-     ]
-    }
-   },
-   "kamera": [
-    {
-     "t": 0,
-     "jenis": "lebar",
-     "target": [
-      "aku"
-     ],
-     "sudut": -14,
-     "tinggi": 12,
-     "gerak": "orbit_kiri:1.1+maju",
-     "bingkai": 4.4,
-     "zum": [
-      [
-       1.1,
-       1.16
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "10-aku-hampir",
-   "kalimat": [
-    19,
-    20
-   ],
-   "cerita": "Tokoh jalan sambil lihat turis, tidak lihat bawah, hampir menginjak canang.",
-   "dunia": "jalan_bali",
-   "cahaya": "pagi",
-   "cuaca": "cerah",
-   "figuran": 6,
-   "aktor": {
-    "aku": {
-     "pemeran": "dio",
-     "skala": 0.95,
-     "ubah": {
-      "baju": "adat_bali",
-      "warna": "#ffffff",
-      "saput": "#f2c93a",
-      "sabuk": "#c8322e",
-      "rok": "#6b3a22",
-      "motif": "#e2b765",
-      "topi": "udeng",
-      "wt": "#c8462e",
-      "sepatu": "#8a5a34"
-     },
-     "di": [
-      -1.7,
-      0.6,
-      85
-     ],
-     "wajah": "gembira",
-     "aksi": [
-      [
-       0,
-       "jalan",
-       {
-        "ke": [
-         0.05,
-         0.58
-        ],
-        "cepat": 1.05
-       }
-      ]
-     ]
-    },
-    "turis": {
-     "pemeran": "wisatawan",
-     "di": [
-      1.8,
-      0.2,
-      -70
-     ],
-     "wajah": "senyum",
-     "aksi": [
-      [
-       0,
-       "jalan",
-       {
-        "ke": [
-         0.9,
-         0.35
-        ],
-        "cepat": 0.6
-       }
-      ]
-     ]
-    },
-    "nenek": {
-     "pemeran": "nenek",
-     "ubah": {
-      "baju": "kebaya",
-      "warna": "#f4f0e4",
-      "wc": "#f2c93a",
-      "rok": "#a8462e",
-      "motif": "#ffd86a",
-      "sepatu": "#8a5a34"
-     },
-     "di": [
-      1.25,
-      -0.55,
-      -45
-     ],
-     "wajah": "kaget",
-     "aksi": [
-      [
-       0,
-       "jalan",
-       {
-        "ke": [
-         0.8,
-         -0.1
-        ],
-        "cepat": 0.8
-       }
-      ]
-     ]
-    }
-   },
-   "kamera": [
-    {
-     "t": 0,
-     "jenis": "sedang",
-     "target": [
-      "aku"
-     ],
-     "sudut": -26,
-     "tinggi": 8,
-     "gerak": "ikuti+orbit_kanan",
-     "bingkai": 2.9
-    }
-   ]
-  },
-  {
-   "id": "11-kaki-beku",
-   "kalimat": [
-    21
-   ],
-   "cerita": "Freeze: kaki tokoh satu inci di atas bunga canang, wajah syok, semua menoleh.",
-   "dunia": "jalan_bali",
-   "cahaya": "pagi",
-   "cuaca": "cerah",
-   "figuran": 5,
-   "aktor": {
-    "aku": {
-     "pemeran": "dio",
-     "skala": 0.95,
-     "ubah": {
-      "baju": "adat_bali",
-      "warna": "#ffffff",
-      "saput": "#f2c93a",
-      "sabuk": "#c8322e",
-      "rok": "#6b3a22",
-      "motif": "#e2b765",
-      "topi": "udeng",
-      "wt": "#c8462e",
-      "sepatu": "#8a5a34"
-     },
-     "di": [
-      -0.42,
-      0.55,
-      55
-     ],
-     "wajah": "syok",
-     "aksi": [
-      [
-       0,
-       "kaget"
-      ]
-     ]
-    },
-    "nenek": {
-     "pemeran": "nenek",
-     "ubah": {
-      "baju": "kebaya",
-      "warna": "#f4f0e4",
-      "wc": "#f2c93a",
-      "rok": "#a8462e",
-      "motif": "#ffd86a",
-      "sepatu": "#8a5a34"
-     },
-     "di": [
-      0.85,
-      -0.05,
-      -50
-     ],
-     "wajah": "kaget",
-     "aksi": [
-      [
-       0,
-       "jalan",
-       {
-        "ke": [
-         0.55,
-         0.15
-        ],
-        "cepat": 0.9
-       }
-      ]
-     ]
-    }
-   },
-   "kamera": [
-    {
-     "t": 0,
-     "jenis": "dekat",
-     "target": [
-      "canang1",
-      "aku"
-     ],
-     "sudut": 24,
-     "tinggi": 7,
-     "gerak": "melesat",
-     "irama": "sentak",
-     "bingkai": 2.1,
-     "pinggir": 0.6,
-     "geser": [
-      0,
-      -0.3,
-      0
-     ],
-     "zum": [
-      [
-       1.1,
-       1.16
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "12-nenek-narik",
-   "kalimat": [
-    22,
-    23
-   ],
-   "cerita": "Nenek menarik baju tokoh menjauh dari canang sambil bilang Look down first.",
-   "dunia": "jalan_bali",
-   "cahaya": "pagi",
-   "cuaca": "cerah",
-   "figuran": 6,
-   "aktor": {
-    "nenek": {
-     "pemeran": "nenek",
-     "ubah": {
-      "baju": "kebaya",
-      "warna": "#f4f0e4",
-      "wc": "#f2c93a",
-      "rok": "#a8462e",
-      "motif": "#ffd86a",
-      "sepatu": "#8a5a34"
-     },
-     "di": [
-      0.32,
-      0.32,
-      -55
-     ],
-     "wajah": "yakin",
-     "aksi": [
-      [
-       0,
-       "sentuh",
-       {
-        "ke": "aku",
-        "lama": 1.8
-       }
-      ]
-     ]
-    },
-    "aku": {
-     "pemeran": "dio",
-     "skala": 0.95,
-     "ubah": {
-      "baju": "adat_bali",
-      "warna": "#ffffff",
-      "saput": "#f2c93a",
-      "sabuk": "#c8322e",
-      "rok": "#6b3a22",
-      "motif": "#e2b765",
-      "topi": "udeng",
-      "wt": "#c8462e",
-      "sepatu": "#8a5a34"
-     },
-     "di": [
-      -0.35,
-      0.55,
-      50
-     ],
-     "wajah": "syok",
-     "aksi": [
-      [
-       0,
-       "jalan",
-       {
-        "ke": [
-         -0.85,
-         0.75
-        ],
-        "cepat": 0.8
-       }
-      ]
-     ]
-    }
-   },
-   "kamera": [
-    {
-     "t": 0,
-     "jenis": "sedang",
-     "target": [
-      "nenek",
-      "aku"
-     ],
-     "sudut": 20,
-     "tinggi": 9,
-     "gerak": "orbit_kiri+maju",
-     "bingkai": 3.1,
-     "pinggir": 0.6,
-     "zum": [
-      [
-       1.1,
-       1.16
-      ]
-     ]
-    }
-   ],
-   "dialog": [
-    {
-     "oleh": "nenek",
-     "teks": "Look down first.",
-     "t": "@Look",
-     "sampai": "@first",
-     "vo": 1
-    }
-   ]
-  },
-  {
-   "id": "13-semua-berhenti",
-   "kalimat": [
-    24,
-    25
-   ],
-   "cerita": "Penjual berhenti di warung, motor berhenti di jalan, semua menatap canang yang sama.",
-   "dunia": "jalan_bali",
-   "cahaya": "pagi",
-   "cuaca": "cerah",
-   "figuran": 6,
-   "aktor": {
-    "penjual": {
-     "pemeran": "penjual",
-     "di": [
-      -3.6,
-      -0.8,
-      35
-     ],
-     "wajah": "kaget",
-     "aksi": [
-      [
-       0,
-       "kaget"
-      ]
-     ]
-    },
-    "rider": {
-     "pemeran": "bapak",
-     "ubah": {
-      "baju": "jaket",
-      "warna": "#2f6fd0",
-      "topi": "helm_motor",
-      "wt": "#c4262b"
-     },
-     "di": "motor1.pengemudi",
-     "wajah": "kaget",
-     "aksi": [
-      [
-       0,
-       "naik",
-       {
-        "benda": "motor1.pengemudi"
-       }
-      ]
-     ]
-    },
-    "aku": {
-     "pemeran": "dio",
-     "skala": 0.95,
-     "ubah": {
-      "baju": "adat_bali",
-      "warna": "#ffffff",
-      "saput": "#f2c93a",
-      "sabuk": "#c8322e",
-      "rok": "#6b3a22",
-      "motif": "#e2b765",
-      "topi": "udeng",
-      "wt": "#c8462e",
-      "sepatu": "#8a5a34"
-     },
-     "di": [
-      -0.7,
-      0.7,
-      40
-     ],
-     "wajah": "syok",
-     "aksi": [
-      [
-       0,
-       "diam"
-      ]
-     ]
-    }
-   },
-   "kamera": [
-    {
-     "t": 0,
-     "jenis": "lebar",
-     "target": [
-      "aku",
-      "motor1"
-     ],
-     "sudut": 32,
-     "tinggi": 17,
-     "gerak": "orbit_kanan:1.2",
-     "bingkai": 5.4,
-     "zum": [
-      [
-       1.1,
-       1.16
-      ]
-     ]
-    }
-   ],
-   "gerak": {
-    "motor1": [
-     [
-      0,
-      -1.2,
-      3.1,
-      90
-     ],
-     [
-      0.9,
-      0.6,
-      3.1,
-      90
-     ],
-     [
-      2.4,
-      0.6,
-      3.1,
-      90
-     ]
-    ]
-   }
-  },
-  {
-   "id": "14-jalan-beku",
-   "kalimat": [
-    26,
-    27
-   ],
-   "cerita": "Anjing berhenti duduk di trotoar, jalan ramai membeku tiga detik.",
-   "dunia": "jalan_bali",
-   "cahaya": "pagi",
-   "cuaca": "cerah",
-   "figuran": 8,
-   "aktor": {
-    "aku": {
-     "pemeran": "dio",
-     "skala": 0.95,
-     "ubah": {
-      "baju": "adat_bali",
-      "warna": "#ffffff",
-      "saput": "#f2c93a",
-      "sabuk": "#c8322e",
-      "rok": "#6b3a22",
-      "motif": "#e2b765",
-      "topi": "udeng",
-      "wt": "#c8462e",
-      "sepatu": "#8a5a34"
-     },
-     "di": [
-      -0.7,
-      0.7,
-      45
-     ],
-     "wajah": "syok",
-     "aksi": [
-      [
-       0,
-       "diam"
-      ]
-     ]
-    },
-    "nenek": {
-     "pemeran": "nenek",
-     "ubah": {
-      "baju": "kebaya",
-      "warna": "#f4f0e4",
-      "wc": "#f2c93a",
-      "rok": "#a8462e",
-      "motif": "#ffd86a",
-      "sepatu": "#8a5a34"
-     },
-     "di": [
-      0.65,
-      0.2,
-      -45
-     ],
-     "wajah": "yakin",
-     "aksi": [
-      [
-       0,
-       "diam"
-      ]
-     ]
-    },
-    "turis": {
-     "pemeran": "wisatawan",
-     "di": [
-      1.9,
-      0.8,
-      -60
-     ],
-     "wajah": "kaget",
-     "aksi": [
-      [
-       0,
-       "diam"
-      ]
-     ]
-    },
-    "gadis": {
-     "pemeran": "gadis_bali",
-     "di": [
-      -2.0,
-      -0.4,
-      60
-     ],
-     "wajah": "kaget",
-     "aksi": [
-      [
-       0,
-       "diam"
-      ]
-     ]
-    }
-   },
-   "kamera": [
-    {
-     "t": 0,
-     "jenis": "dekat",
-     "target": [
-      "anjing1"
-     ],
-     "sudut": -22,
-     "tinggi": 14,
-     "gerak": "maju+orbit_kanan:1.3",
-     "bingkai": 1.9
-    },
-    {
-     "t": "@street",
-     "jenis": "lebar",
-     "target": [
-      "aku"
-     ],
-     "sudut": 16,
-     "tinggi": 13,
-     "gerak": "mundur+orbit_kiri:1.4",
-     "bingkai": 4.8
-    }
-   ],
-   "gerak": {
-    "anjing1": [
-     [
-      0,
-      0.9,
-      1.35,
-      -80
-     ],
-     [
-      1.0,
-      0.55,
-      1.3,
-      -60
-     ],
-     [
-      3.2,
-      0.55,
-      1.3,
-      -60
-     ]
-    ]
-   }
-  },
-  {
-   "id": "15-satu-keranjang",
-   "kalimat": [
-    28,
-    29,
-    30
-   ],
-   "cerita": "Satu canang kecil di tengah, dua puluh orang berhenti mengitarinya, nol langkah.",
-   "dunia": "jalan_bali",
-   "cahaya": "pagi",
-   "cuaca": "cerah",
-   "figuran": 10,
+   "figuran": 7,
    "aktor": {
     "aku": {
      "pemeran": "dio",
@@ -1544,73 +607,30 @@
      },
      "di": [
       -0.75,
-      0.85,
-      50
+      0.5,
+      55
      ],
-     "wajah": "pikir",
+     "wajah": "senyum",
      "aksi": [
       [
        0,
-       "lirik",
+       "jalan",
        {
         "ke": [
-         0,
-         -1
-        ]
+         0.35,
+         0.4
+        ],
+        "cepat": 0.75
        }
-      ]
-     ]
-    },
-    "nenek": {
-     "pemeran": "nenek",
-     "ubah": {
-      "baju": "kebaya",
-      "warna": "#f4f0e4",
-      "wc": "#f2c93a",
-      "rok": "#a8462e",
-      "motif": "#ffd86a",
-      "sepatu": "#8a5a34"
-     },
-     "di": [
-      0.8,
-      0.55,
-      -50
-     ],
-     "wajah": "senyum",
-     "aksi": [
+      ],
       [
-       0,
-       "diam"
-      ]
-     ]
-    },
-    "pria": {
-     "pemeran": "pria_bali",
-     "di": [
-      -1.8,
-      -0.5,
-      70
-     ],
-     "wajah": "senyum",
-     "aksi": [
+       "@took",
+       "wajah",
+       "syok"
+      ],
       [
-       0,
-       "diam"
-      ]
-     ]
-    },
-    "turis": {
-     "pemeran": "wisatawan",
-     "di": [
-      1.9,
-      0.9,
-      -65
-     ],
-     "wajah": "kaget",
-     "aksi": [
-      [
-       0,
-       "diam"
+       "@took",
+       "kaget"
       ]
      ]
     }
@@ -1620,64 +640,89 @@
      "t": 0,
      "jenis": "lebar",
      "target": [
-      "canang1"
+      "aku"
      ],
-     "sudut": 10,
-     "tinggi": 30,
-     "gerak": "orbit_kanan:1.3+mundur",
-     "bingkai": 4.6,
-     "zum": [
-      [
-       1.1,
-       1.16
-      ]
-     ]
+     "sudut": 30,
+     "tinggi": 11,
+     "gerak": "orbit_kiri:1.2+maju",
+     "bingkai": 4.4
+    },
+    {
+     "t": "@took",
+     "jenis": "sedang",
+     "target": [
+      "aku"
+     ],
+     "sudut": -20,
+     "tinggi": 9,
+     "gerak": "melesat",
+     "bingkai": 2.8
     }
-   ]
+   ],
+   "benda": {
+    "kacamataA": {
+     "aset": "kacamata_hitam",
+     "di": "aku.r",
+     "skala": 1.15,
+     "hilang": "@took"
+    },
+    "kacamataB": {
+     "aset": "kacamata_hitam",
+     "di": [
+      0.78,
+      -1.36,
+      -14,
+      1.56
+     ],
+     "skala": 1.1,
+     "muncul": "@took"
+    }
+   },
+   "gerak": {
+    "monyet1": [
+     [
+      0,
+      0.95,
+      -1.68,
+      -12,
+      1.0
+     ],
+     [
+      1.45,
+      0.15,
+      -0.55,
+      -35,
+      0.45
+     ],
+     [
+      1.8,
+      0.35,
+      -0.9,
+      -20,
+      0.8
+     ],
+     [
+      2.35,
+      0.95,
+      -1.68,
+      -12,
+      1.0
+     ]
+    ]
+   }
   },
   {
-   "id": "16-jalan-mengitari",
+   "id": "07-duduk-menunggu",
    "kalimat": [
-    31,
-    32,
-    33
+    10,
+    11
    ],
-   "cerita": "Nenek tersenyum jalan mengitari canang, tokoh dan semua warga ikut mengitari.",
-   "dunia": "jalan_bali",
+   "cerita": "Monyet duduk di tembok batu memegang kacamata, menunggu tenang; tokoh menatap dari bawah, laut di belakang.",
+   "dunia": "uluwatu",
    "cahaya": "pagi",
    "cuaca": "cerah",
-   "figuran": 8,
+   "figuran": 5,
    "aktor": {
-    "nenek": {
-     "pemeran": "nenek",
-     "ubah": {
-      "baju": "kebaya",
-      "warna": "#f4f0e4",
-      "wc": "#f2c93a",
-      "rok": "#a8462e",
-      "motif": "#ffd86a",
-      "sepatu": "#8a5a34"
-     },
-     "di": [
-      0.8,
-      0.2,
-      -80
-     ],
-     "wajah": "gembira",
-     "aksi": [
-      [
-       0,
-       "jalan",
-       {
-        "ke": [
-         -1.1,
-         0.35
-        ],
-        "cepat": 0.9
-       }
-      ]
-     ]
-    },
     "aku": {
      "pemeran": "dio",
      "skala": 0.95,
@@ -1693,43 +738,20 @@
       "sepatu": "#8a5a34"
      },
      "di": [
-      -0.8,
-      0.95,
-      80
+      -0.55,
+      0.15,
+      48
      ],
-     "wajah": "gembira",
+     "wajah": "kecewa",
      "aksi": [
       [
        0,
-       "jalan",
+       "lirik",
        {
         "ke": [
-         1.1,
-         1.0
-        ],
-        "cepat": 0.95
-       }
-      ]
-     ]
-    },
-    "gadis": {
-     "pemeran": "gadis_bali",
-     "di": [
-      1.9,
-      -0.6,
-      -80
-     ],
-     "wajah": "gembira",
-     "aksi": [
-      [
-       0,
-       "jalan",
-       {
-        "ke": [
-         -1.2,
-         -0.55
-        ],
-        "cepat": 0.9
+         0.7,
+         0.5
+        ]
        }
       ]
      ]
@@ -1738,60 +760,258 @@
    "kamera": [
     {
      "t": 0,
-     "jenis": "lebar",
+     "jenis": "sedang",
      "target": [
-      "aku"
+      "monyet1"
      ],
-     "sudut": -18,
-     "tinggi": 12,
-     "gerak": "orbit_kiri:1.2+maju",
-     "bingkai": 4.5,
-     "zum": [
+     "sudut": -20,
+     "tinggi": 7,
+     "gerak": "orbit_kanan:1.1+maju",
+     "bingkai": 2.6
+    }
+   ],
+   "benda": {
+    "kacamata": {
+     "aset": "kacamata_hitam",
+     "di": [
+      0.78,
+      -1.36,
+      -14,
+      1.56
+     ],
+     "skala": 1.15
+    }
+   }
+  },
+  {
+   "id": "08-pisang-ditolak",
+   "kalimat": [
+    12,
+    13
+   ],
+   "cerita": "Tokoh mengulurkan pisang, monyet menoleh pergi menolak sambil tetap memegang kacamata.",
+   "dunia": "uluwatu",
+   "cahaya": "pagi",
+   "cuaca": "cerah",
+   "figuran": 5,
+   "aktor": {
+    "aku": {
+     "pemeran": "dio",
+     "skala": 0.95,
+     "ubah": {
+      "baju": "adat_bali",
+      "warna": "#ffffff",
+      "saput": "#f2c93a",
+      "sabuk": "#c8322e",
+      "rok": "#6b3a22",
+      "motif": "#e2b765",
+      "topi": "udeng",
+      "wt": "#c8462e",
+      "sepatu": "#8a5a34"
+     },
+     "di": [
+      -0.6,
+      0.1,
+      52
+     ],
+     "wajah": "yakin",
+     "aksi": [
       [
-       1.1,
-       1.16
+       0,
+       "ulurkan",
+       {
+        "lama": 2.2
+       }
+      ],
+      [
+       "@away",
+       "wajah",
+       "kecewa"
       ]
      ]
     }
-   ]
+   },
+   "kamera": [
+    {
+     "t": 0,
+     "jenis": "sedang",
+     "target": [
+      "aku"
+     ],
+     "sudut": 26,
+     "tinggi": 8,
+     "gerak": "orbit_kiri+maju",
+     "bingkai": 2.9
+    },
+    {
+     "t": "@looked",
+     "jenis": "dekat",
+     "target": [
+      "monyet1"
+     ],
+     "sudut": 16,
+     "tinggi": 9,
+     "gerak": "maju",
+     "bingkai": 2.0
+    }
+   ],
+   "benda": {
+    "pisang": {
+     "aset": "pisang",
+     "di": "aku.r",
+     "skala": 1.2
+    },
+    "kacamata": {
+     "aset": "kacamata_hitam",
+     "di": [
+      0.78,
+      -1.36,
+      -14,
+      1.56
+     ],
+     "skala": 1.1
+    }
+   },
+   "gerak": {
+    "monyet1": [
+     [
+      0,
+      0.95,
+      -1.68,
+      -12,
+      1.0
+     ],
+     [
+      1.15,
+      0.95,
+      -1.68,
+      88,
+      1.0
+     ],
+     [
+      1.9,
+      0.95,
+      -1.68,
+      88,
+      1.0
+     ]
+    ]
+   }
   },
   {
-   "id": "17-pagi-baru",
+   "id": "09-satu-pisang",
    "kalimat": [
-    34
+    14,
+    15
    ],
-   "cerita": "Pagi berikutnya: nenek menaruh canang baru di trotoar, tokoh jongkok memperhatikan.",
-   "dunia": "jalan_bali",
+   "cerita": "Macro pisang kecil di tangan tokoh vs kacamata di tangan monyet: satu pisang saja tidak cukup.",
+   "dunia": "uluwatu",
    "cahaya": "pagi",
    "cuaca": "cerah",
    "figuran": 3,
    "aktor": {
-    "nenek": {
-     "pemeran": "nenek",
+    "aku": {
+     "pemeran": "dio",
+     "skala": 0.95,
      "ubah": {
-      "baju": "kebaya",
-      "warna": "#f4f0e4",
-      "wc": "#f2c93a",
-      "rok": "#a8462e",
-      "motif": "#ffd86a",
+      "baju": "adat_bali",
+      "warna": "#ffffff",
+      "saput": "#f2c93a",
+      "sabuk": "#c8322e",
+      "rok": "#6b3a22",
+      "motif": "#e2b765",
+      "topi": "udeng",
+      "wt": "#c8462e",
       "sepatu": "#8a5a34"
      },
      "di": [
-      0.5,
-      -0.35,
-      -30
+      -0.65,
+      0.05,
+      50
      ],
-     "wajah": "senyum",
+     "wajah": "bingung",
      "aksi": [
       [
        0,
-       "jongkok"
+       "ulurkan",
+       {
+        "lama": 2.0
+       }
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "t": 0,
+     "jenis": "sedang",
+     "target": [
+      "aku"
+     ],
+     "sudut": 24,
+     "tinggi": 10,
+     "gerak": "orbit_kanan:1.3+maju",
+     "bingkai": 2.45
+    },
+    {
+     "t": "@sunglasses",
+     "jenis": "dekat",
+     "target": [
+      "monyet1"
+     ],
+     "sudut": -16,
+     "tinggi": 9,
+     "gerak": "maju",
+     "bingkai": 1.9
+    }
+   ],
+   "benda": {
+    "pisang": {
+     "aset": "pisang",
+     "di": "aku.r",
+     "skala": 1.45
+    },
+    "kacamata": {
+     "aset": "kacamata_hitam",
+     "di": [
+      0.78,
+      -1.36,
+      -14,
+      1.56
+     ],
+     "skala": 1.2
+    }
+   }
+  },
+  {
+   "id": "10-penjaga-tawa",
+   "kalimat": [
+    16,
+    17
+   ],
+   "cerita": "Penjaga pura tertawa, bilang monyet tahu harganya; tokoh dan monyet saling menatap.",
+   "dunia": "uluwatu",
+   "cahaya": "pagi",
+   "cuaca": "cerah",
+   "figuran": 6,
+   "aktor": {
+    "penjaga": {
+     "pemeran": "pemangku",
+     "di": [
+      0.35,
+      0.35,
+      -30
+     ],
+     "wajah": "tawa",
+     "aksi": [
+      [
+       0,
+       "tertawa"
       ],
       [
-       "@place",
-       "sembah",
+       "@knows",
+       "jelaskan",
        {
-        "dada": 1,
         "lama": 1.4
        }
       ]
@@ -1812,15 +1032,21 @@
       "sepatu": "#8a5a34"
      },
      "di": [
-      -0.8,
+      -0.95,
       0.45,
-      50
+      48
      ],
-     "wajah": "puas",
+     "wajah": "bingung",
      "aksi": [
       [
        0,
-       "jongkok"
+       "lirik",
+       {
+        "ke": [
+         0.8,
+         0.3
+        ]
+       }
       ]
      ]
     }
@@ -1830,53 +1056,59 @@
      "t": 0,
      "jenis": "sedang",
      "target": [
-      "nenek",
-      "aku"
+      "penjaga"
      ],
-     "sudut": 22,
-     "tinggi": 10,
+     "sudut": -22,
+     "tinggi": 8,
      "gerak": "orbit_kanan+maju",
-     "bingkai": 2.8,
-     "pinggir": 0.6
+     "bingkai": 3.0
+    },
+    {
+     "t": "@laughed",
+     "jenis": "dekat",
+     "target": [
+      "penjaga"
+     ],
+     "sudut": -6,
+     "tinggi": 8,
+     "gerak": "maju",
+     "bingkai": 2.9
+    }
+   ],
+   "benda": {
+    "kacamata": {
+     "aset": "kacamata_hitam",
+     "di": [
+      0.78,
+      -1.36,
+      -14,
+      1.56
+     ],
+     "skala": 1.1
+    }
+   },
+   "dialog": [
+    {
+     "oleh": "penjaga",
+     "teks": "He knows the price.",
+     "t": "@He",
+     "sampai": "@price",
+     "vo": 1
     }
    ]
   },
   {
-   "id": "18-macro-pagi",
+   "id": "11-tambah-mangga-telur",
    "kalimat": [
-    35,
-    36,
-    37
+    18,
+    19
    ],
-   "cerita": "Macro canang baru: janur, bunga, asap dupa naik kena cahaya pagi.",
-   "dunia": "jalan_bali",
+   "cerita": "Pisang sudah di tembok, tokoh menambah mangga, penjaga menambah telur; monyet memperhatikan.",
+   "dunia": "uluwatu",
    "cahaya": "pagi",
    "cuaca": "cerah",
-   "figuran": 4,
+   "figuran": 5,
    "aktor": {
-    "nenek": {
-     "pemeran": "nenek",
-     "ubah": {
-      "baju": "kebaya",
-      "warna": "#f4f0e4",
-      "wc": "#f2c93a",
-      "rok": "#a8462e",
-      "motif": "#ffd86a",
-      "sepatu": "#8a5a34"
-     },
-     "di": [
-      0.68,
-      0.2,
-      -50
-     ],
-     "wajah": "senyum",
-     "aksi": [
-      [
-       0,
-       "jongkok"
-      ]
-     ]
-    },
     "aku": {
      "pemeran": "dio",
      "skala": 0.95,
@@ -1892,14 +1124,144 @@
       "sepatu": "#8a5a34"
      },
      "di": [
-      -0.66,
-      0.42,
-      55
+      -0.75,
+      0.1,
+      50
      ],
-     "wajah": "puas",
+     "wajah": "yakin",
      "aksi": [
       [
        0,
+       "ulurkan",
+       {
+        "lama": 2.0
+       }
+      ]
+     ]
+    },
+    "penjaga": {
+     "pemeran": "pemangku",
+     "di": [
+      0.15,
+      0.35,
+      -42
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "ulurkan",
+       {
+        "lama": 2.0
+       }
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "t": 0,
+     "jenis": "sedang",
+     "target": [
+      "aku"
+     ],
+     "sudut": 25,
+     "tinggi": 8,
+     "gerak": "orbit_kiri+maju",
+     "bingkai": 3.0
+    },
+    {
+     "t": "@egg",
+     "jenis": "dekat",
+     "target": [
+      "penjaga"
+     ],
+     "sudut": -20,
+     "tinggi": 10,
+     "gerak": "maju",
+     "bingkai": 2.2
+    }
+   ],
+   "benda": {
+    "pisang": {
+     "aset": "pisang",
+     "di": [
+      0.3,
+      -1.6,
+      18,
+      1.1
+     ],
+     "skala": 1.15
+    },
+    "mangga": {
+     "aset": "mangga",
+     "di": "aku.r",
+     "skala": 1.2
+    },
+    "telur": {
+     "aset": "telur_rebus",
+     "di": "penjaga.r",
+     "skala": 1.25,
+     "muncul": "@Then"
+    },
+    "kacamata": {
+     "aset": "kacamata_hitam",
+     "di": [
+      0.78,
+      -1.36,
+      -14,
+      1.56
+     ],
+     "skala": 1.1
+    }
+   }
+  },
+  {
+   "id": "12-periksa-jatuhkan",
+   "kalimat": [
+    20,
+    21
+   ],
+   "cerita": "Monyet memeriksa telur di tembok, lalu menjatuhkan kacamata ke tanah; tokoh jongkok mengambilnya.",
+   "dunia": "uluwatu",
+   "cahaya": "pagi",
+   "cuaca": "cerah",
+   "figuran": 5,
+   "aktor": {
+    "aku": {
+     "pemeran": "dio",
+     "skala": 0.95,
+     "ubah": {
+      "baju": "adat_bali",
+      "warna": "#ffffff",
+      "saput": "#f2c93a",
+      "sabuk": "#c8322e",
+      "rok": "#6b3a22",
+      "motif": "#e2b765",
+      "topi": "udeng",
+      "wt": "#c8462e",
+      "sepatu": "#8a5a34"
+     },
+     "di": [
+      -0.5,
+      0.25,
+      45
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       "@dropped",
+       "jalan",
+       {
+        "ke": [
+         0.25,
+         -0.35
+        ],
+        "cepat": 1.0
+       }
+      ],
+      [
+       "@glasses",
        "jongkok"
       ]
      ]
@@ -1908,62 +1270,220 @@
    "kamera": [
     {
      "t": 0,
-     "jenis": "detail",
+     "jenis": "dekat",
      "target": [
-      "canang1"
+      "monyet1"
      ],
-     "sudut": -16,
-     "tinggi": 24,
-     "gerak": "orbit_kiri:1.4+maju",
-     "bingkai": 0.9,
-     "zum": [
-      [
-       1.1,
-       1.16
-      ]
-     ]
+     "sudut": -18,
+     "tinggi": 9,
+     "gerak": "orbit_kanan:1.2",
+     "bingkai": 2.1
+    },
+    {
+     "t": "@dropped",
+     "jenis": "sedang",
+     "target": [
+      "aku"
+     ],
+     "sudut": 24,
+     "tinggi": 12,
+     "gerak": "mundur+orbit_kiri",
+     "bingkai": 2.8
     }
-   ]
+   ],
+   "benda": {
+    "telur": {
+     "aset": "telur_rebus",
+     "di": [
+      0.62,
+      -1.42,
+      0,
+      1.32
+     ],
+     "skala": 1.3
+    },
+    "pisang": {
+     "aset": "pisang",
+     "di": [
+      0.25,
+      -1.62,
+      18,
+      1.1
+     ],
+     "skala": 1.1
+    },
+    "mangga": {
+     "aset": "mangga",
+     "di": [
+      1.42,
+      -1.62,
+      -15,
+      1.13
+     ],
+     "skala": 1.1
+    },
+    "kacamataAtas": {
+     "aset": "kacamata_hitam",
+     "di": [
+      0.78,
+      -1.36,
+      -14,
+      1.56
+     ],
+     "skala": 1.1,
+     "hilang": "@dropped"
+    },
+    "kacamataBawah": {
+     "aset": "kacamata_hitam",
+     "di": [
+      0.42,
+      -0.5,
+      25,
+      0.12
+     ],
+     "skala": 1.6,
+     "muncul": "@dropped"
+    }
+   },
+   "gerak": {
+    "monyet1": [
+     [
+      0,
+      0.95,
+      -1.68,
+      -12,
+      1.0
+     ],
+     [
+      0.7,
+      0.88,
+      -1.62,
+      -30,
+      1.0
+     ],
+     [
+      1.35,
+      0.95,
+      -1.68,
+      35,
+      1.0
+     ],
+     [
+      2.4,
+      0.95,
+      -1.68,
+      35,
+      1.0
+     ]
+    ]
+   }
   },
   {
-   "id": "19-syukur",
+   "id": "13-peneliti",
    "kalimat": [
-    38,
-    39,
-    40,
-    41
+    22
    ],
-   "cerita": "Nenek berdiri tersenyum, tokoh jalan mengitari canang sambil melambai ke kamera.",
-   "dunia": "jalan_bali",
+   "cerita": "Dua peneliti mencatat perilaku monyet di tembok selama bertahun-tahun, buku+pena di tangan.",
+   "dunia": "uluwatu",
    "cahaya": "pagi",
    "cuaca": "cerah",
    "figuran": 6,
    "aktor": {
-    "nenek": {
-     "pemeran": "nenek",
-     "ubah": {
-      "baju": "kebaya",
-      "warna": "#f4f0e4",
-      "wc": "#f2c93a",
-      "rok": "#a8462e",
-      "motif": "#ffd86a",
-      "sepatu": "#8a5a34"
-     },
+    "peneliti": {
+     "pemeran": "ilmuwan",
      "di": [
-      0.75,
-      -0.2,
-      -35
+      -0.8,
+      0.35,
+      48
      ],
-     "wajah": "gembira",
+     "wajah": "pikir",
      "aksi": [
       [
        0,
-       "berdiri"
-      ],
+       "tulis",
+       {
+        "lama": 2.4
+       }
+      ]
+     ]
+    },
+    "peneliti2": {
+     "pemeran": "ilmuwan",
+     "di": [
+      0.55,
+      0.65,
+      -38
+     ],
+     "wajah": "yakin",
+     "ubah": {
+      "warna": "#7ab04a",
+      "dasi": "#2f6fd0"
+     },
+     "aksi": [
       [
-       "@gratitude",
-       "wajah",
-       "gembira"
+       0,
+       "tunjuk",
+       {
+        "lama": 1.8
+       }
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "t": 0,
+     "jenis": "sedang",
+     "target": [
+      "peneliti"
+     ],
+     "sudut": 26,
+     "tinggi": 9,
+     "gerak": "orbit_kiri:1.2+maju",
+     "bingkai": 3.1
+    }
+   ],
+   "benda": {
+    "buku": {
+     "aset": "buku",
+     "di": "peneliti.l",
+     "skala": 1.1
+    },
+    "pena": {
+     "aset": "pena",
+     "di": "peneliti.r",
+     "skala": 1.4
+    },
+    "kamera": {
+     "aset": "kamera",
+     "di": "peneliti2.r",
+     "skala": 1.0
+    }
+   }
+  },
+  {
+   "id": "14-rampasan",
+   "kalimat": [
+    23
+   ],
+   "cerita": "Tumpukan rampasan di tembok: HP, kacamata, dompet berderet, monyet berjaga di belakangnya, turis kaget.",
+   "dunia": "uluwatu",
+   "cahaya": "pagi",
+   "cuaca": "cerah",
+   "figuran": 4,
+   "aktor": {
+    "turis": {
+     "pemeran": "wisatawan",
+     "di": [
+      -1.15,
+      0.4,
+      45
+     ],
+     "wajah": "syok",
+     "aksi": [
+      [
+       0,
+       "kaget"
       ]
      ]
     },
@@ -1982,19 +1502,684 @@
       "sepatu": "#8a5a34"
      },
      "di": [
-      -1.3,
-      0.85,
-      75
+      2.5,
+      0.75,
+      -45
      ],
-     "wajah": "gembira",
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "tunjuk",
+       {
+        "lama": 2.0
+       }
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "t": 0,
+     "jenis": "lebar",
+     "target": [
+      "monyet1"
+     ],
+     "sudut": -14,
+     "tinggi": 11,
+     "gerak": "orbit_kanan:1.2+maju",
+     "bingkai": 3.8
+    },
+    {
+     "t": "@phones",
+     "jenis": "sedang",
+     "target": [
+      "monyet1"
+     ],
+     "sudut": 10,
+     "tinggi": 12,
+     "gerak": "maju",
+     "bingkai": 2.8
+    },
+    {
+     "t": "@wallets",
+     "jenis": "dekat",
+     "target": [
+      "monyet1"
+     ],
+     "sudut": 12,
+     "tinggi": 13,
+     "gerak": "maju",
+     "bingkai": 2.2
+    }
+   ],
+   "benda": {
+    "hp1": {
+     "aset": "hp",
+     "di": [
+      0.18,
+      -1.58,
+      12,
+      1.14
+     ],
+     "skala": 1.3
+    },
+    "hp2": {
+     "aset": "hp",
+     "di": [
+      0.48,
+      -1.66,
+      -18,
+      1.14
+     ],
+     "skala": 1.3
+    },
+    "kacamata": {
+     "aset": "kacamata_hitam",
+     "di": [
+      0.95,
+      -1.55,
+      -8,
+      1.16
+     ],
+     "skala": 1.25
+    },
+    "dompet1": {
+     "aset": "dompet",
+     "di": [
+      1.42,
+      -1.6,
+      20,
+      1.13
+     ],
+     "skala": 1.25
+    },
+    "dompet2": {
+     "aset": "dompet",
+     "di": [
+      1.72,
+      -1.66,
+      -25,
+      1.13
+     ],
+     "skala": 1.15
+    }
+   }
+  },
+  {
+   "id": "15-bukan-makan-tukar",
+   "kalimat": [
+    24,
+    25
+   ],
+   "cerita": "Monyet memegang HP rampasan, di depannya deret pisang-mangga-telur sebagai alat tukar di tembok.",
+   "dunia": "uluwatu",
+   "cahaya": "pagi",
+   "cuaca": "cerah",
+   "figuran": 3,
+   "aktor": {
+    "aku": {
+     "pemeran": "dio",
+     "skala": 0.95,
+     "ubah": {
+      "baju": "adat_bali",
+      "warna": "#ffffff",
+      "saput": "#f2c93a",
+      "sabuk": "#c8322e",
+      "rok": "#6b3a22",
+      "motif": "#e2b765",
+      "topi": "udeng",
+      "wt": "#c8462e",
+      "sepatu": "#8a5a34"
+     },
+     "di": [
+      -0.9,
+      0.2,
+      48
+     ],
+     "wajah": "bingung",
+     "aksi": [
+      [
+       0,
+       "geleng"
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "t": 0,
+     "jenis": "dekat",
+     "target": [
+      "monyet1"
+     ],
+     "sudut": -18,
+     "tinggi": 9,
+     "gerak": "orbit_kiri:1.3+maju",
+     "bingkai": 2.2
+    },
+    {
+     "t": "@trade",
+     "jenis": "dekat",
+     "target": [
+      "monyet1"
+     ],
+     "sudut": 14,
+     "tinggi": 11,
+     "gerak": "orbit_kanan:1.2+maju",
+     "bingkai": 2.0
+    }
+   ],
+   "benda": {
+    "hp": {
+     "aset": "hp",
+     "di": [
+      0.8,
+      -1.4,
+      -12,
+      1.42
+     ],
+     "skala": 1.3
+    },
+    "pisang": {
+     "aset": "pisang",
+     "di": [
+      0.15,
+      -1.6,
+      18,
+      1.1
+     ],
+     "skala": 1.15
+    },
+    "mangga": {
+     "aset": "mangga",
+     "di": [
+      0.5,
+      -1.64,
+      -10,
+      1.13
+     ],
+     "skala": 1.15
+    },
+    "telur": {
+     "aset": "telur_rebus",
+     "di": [
+      1.5,
+      -1.6,
+      0,
+      1.14
+     ],
+     "skala": 1.25
+    }
+   }
+  },
+  {
+   "id": "16-makin-berharga",
+   "kalimat": [
+    26
+   ],
+   "cerita": "Semakin berharga barangnya semakin banyak makanan dituntut: topi+1 pisang di kiri, HP+tumpukan camilan di kanan.",
+   "dunia": "uluwatu",
+   "cahaya": "pagi",
+   "cuaca": "cerah",
+   "figuran": 6,
+   "aktor": {
+    "aku": {
+     "pemeran": "dio",
+     "skala": 0.95,
+     "ubah": {
+      "baju": "adat_bali",
+      "warna": "#ffffff",
+      "saput": "#f2c93a",
+      "sabuk": "#c8322e",
+      "rok": "#6b3a22",
+      "motif": "#e2b765",
+      "topi": "udeng",
+      "wt": "#c8462e",
+      "sepatu": "#8a5a34"
+     },
+     "di": [
+      -1.55,
+      0.55,
+      55
+     ],
+     "wajah": "yakin",
+     "aksi": [
+      [
+       0,
+       "tunjuk",
+       {
+        "lama": 2.6
+       }
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "t": 0,
+     "jenis": "lebar",
+     "target": [
+      "monyet1"
+     ],
+     "sudut": 8,
+     "tinggi": 30,
+     "gerak": "orbit_kanan:1.1+mundur",
+     "bingkai": 4.2
+    },
+    {
+     "t": "@valuable",
+     "jenis": "sedang",
+     "target": [
+      "monyet1"
+     ],
+     "sudut": -18,
+     "tinggi": 22,
+     "gerak": "orbit_kiri:1.2+maju",
+     "bingkai": 3.4
+    },
+    {
+     "t": "@demand",
+     "jenis": "lebar",
+     "target": [
+      "aku"
+     ],
+     "sudut": 20,
+     "tinggi": 26,
+     "gerak": "mundur",
+     "bingkai": 4.0
+    }
+   ],
+   "benda": {
+    "topi": {
+     "aset": "topi_jerami",
+     "di": [
+      -0.85,
+      -1.62,
+      10,
+      1.12
+     ],
+     "skala": 1.0
+    },
+    "pisang1": {
+     "aset": "pisang",
+     "di": [
+      -0.35,
+      -1.62,
+      18,
+      1.1
+     ],
+     "skala": 1.1
+    },
+    "hp": {
+     "aset": "hp",
+     "di": [
+      1.15,
+      -1.6,
+      -10,
+      1.14
+     ],
+     "skala": 1.35
+    },
+    "pisang2": {
+     "aset": "pisang",
+     "di": [
+      1.55,
+      -1.66,
+      25,
+      1.1
+     ],
+     "skala": 1.1
+    },
+    "mangga": {
+     "aset": "mangga",
+     "di": [
+      1.85,
+      -1.6,
+      -12,
+      1.13
+     ],
+     "skala": 1.15
+    },
+    "telur": {
+     "aset": "telur_rebus",
+     "di": [
+      2.15,
+      -1.64,
+      0,
+      1.14
+     ],
+     "skala": 1.25
+    },
+    "pisang3": {
+     "aset": "pisang",
+     "di": [
+      1.7,
+      -1.5,
+      -30,
+      1.24
+     ],
+     "skala": 1.05
+    }
+   }
+  },
+  {
+   "id": "17-topi-murah-hp-mahal",
+   "kalimat": [
+    27,
+    28
+   ],
+   "cerita": "Topi murah cukup satu pisang, HP mahal ditukar tumpukan camilan; kamera menyapu kiri ke kanan.",
+   "dunia": "uluwatu",
+   "cahaya": "pagi",
+   "cuaca": "cerah",
+   "figuran": 6,
+   "aktor": {
+    "driver": {
+     "pemeran": "bapak",
+     "di": [
+      -1.35,
+      0.35,
+      42
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "ulurkan",
+       {
+        "lama": 1.8
+       }
+      ]
+     ]
+    },
+    "turis": {
+     "pemeran": "wisatawan",
+     "di": [
+      1.55,
+      0.45,
+      -28
+     ],
+     "wajah": "tegang",
+     "aksi": [
+      [
+       0,
+       "main_hp",
+       {
+        "lama": 2.0
+       }
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "t": 0,
+     "jenis": "sedang",
+     "target": [
+      "driver"
+     ],
+     "sudut": 24,
+     "tinggi": 9,
+     "gerak": "orbit_kiri+maju",
+     "bingkai": 2.8
+    },
+    {
+     "t": "@phone",
+     "jenis": "sedang",
+     "target": [
+      "turis"
+     ],
+     "sudut": -24,
+     "tinggi": 9,
+     "gerak": "orbit_kanan+maju",
+     "bingkai": 2.8
+    }
+   ],
+   "benda": {
+    "topi": {
+     "aset": "topi_jerami",
+     "di": "driver.r",
+     "skala": 1.1
+    },
+    "pisang1": {
+     "aset": "pisang",
+     "di": [
+      -0.55,
+      -1.62,
+      18,
+      1.1
+     ],
+     "skala": 1.1
+    },
+    "hp": {
+     "aset": "hp",
+     "di": "turis.r",
+     "skala": 1.3
+    },
+    "pisang2": {
+     "aset": "pisang",
+     "di": [
+      0.75,
+      -1.64,
+      22,
+      1.1
+     ],
+     "skala": 1.1
+    },
+    "mangga": {
+     "aset": "mangga",
+     "di": [
+      1.1,
+      -1.6,
+      -12,
+      1.13
+     ],
+     "skala": 1.15
+    },
+    "telur": {
+     "aset": "telur_rebus",
+     "di": [
+      1.42,
+      -1.64,
+      0,
+      1.14
+     ],
+     "skala": 1.25
+    }
+   }
+  },
+  {
+   "id": "18-tiga-camilan",
+   "kalimat": [
+    29,
+    30
+   ],
+   "cerita": "Kacamata tokoh kembali di tangannya, tiga camilan berderet di tembok: pisang, mangga, telur.",
+   "dunia": "uluwatu",
+   "cahaya": "pagi",
+   "cuaca": "cerah",
+   "figuran": 5,
+   "aktor": {
+    "aku": {
+     "pemeran": "dio",
+     "skala": 0.95,
+     "ubah": {
+      "baju": "adat_bali",
+      "warna": "#ffffff",
+      "saput": "#f2c93a",
+      "sabuk": "#c8322e",
+      "rok": "#6b3a22",
+      "motif": "#e2b765",
+      "topi": "udeng",
+      "wt": "#c8462e",
+      "sepatu": "#8a5a34"
+     },
+     "di": [
+      -0.75,
+      0.3,
+      45
+     ],
+     "wajah": "puas",
+     "aksi": [
+      [
+       0,
+       "pamer_tangan",
+       {
+        "lama": 2.0
+       }
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "t": 0,
+     "jenis": "sedang",
+     "target": [
+      "aku"
+     ],
+     "sudut": 25,
+     "tinggi": 8,
+     "gerak": "orbit_kanan+maju",
+     "bingkai": 2.9
+    },
+    {
+     "t": "@Three",
+     "jenis": "dekat",
+     "target": [
+      "monyet1"
+     ],
+     "sudut": -15,
+     "tinggi": 12,
+     "gerak": "maju",
+     "bingkai": 2.3
+    }
+   ],
+   "benda": {
+    "kacamata": {
+     "aset": "kacamata_hitam",
+     "di": "aku.r",
+     "skala": 1.25
+    },
+    "pisang": {
+     "aset": "pisang",
+     "di": [
+      0.35,
+      -1.62,
+      18,
+      1.1
+     ],
+     "skala": 1.2
+    },
+    "mangga": {
+     "aset": "mangga",
+     "di": [
+      0.95,
+      -1.64,
+      -10,
+      1.13
+     ],
+     "skala": 1.2
+    },
+    "telur": {
+     "aset": "telur_rebus",
+     "di": [
+      1.52,
+      -1.62,
+      0,
+      1.14
+     ],
+     "skala": 1.3
+    }
+   }
+  },
+  {
+   "id": "19-zip-pegang-ramai",
+   "kalimat": [
+    31,
+    32,
+    33,
+    34
+   ],
+   "cerita": "Zip tas, pegang HP erat, jangan negosiasi sendirian: tokoh+turis+penjaga jalan bersama melewati tembok monyet.",
+   "dunia": "uluwatu",
+   "cahaya": "pagi",
+   "cuaca": "cerah",
+   "figuran": 7,
+   "aktor": {
+    "aku": {
+     "pemeran": "dio",
+     "skala": 0.95,
+     "ubah": {
+      "baju": "adat_bali",
+      "warna": "#ffffff",
+      "saput": "#f2c93a",
+      "sabuk": "#c8322e",
+      "rok": "#6b3a22",
+      "motif": "#e2b765",
+      "topi": "udeng",
+      "wt": "#c8462e",
+      "sepatu": "#8a5a34"
+     },
+     "di": [
+      -1.35,
+      0.35,
+      60
+     ],
+     "wajah": "yakin",
      "aksi": [
       [
        0,
        "jalan",
        {
         "ke": [
-         0.9,
-         1.05
+         0.7,
+         1.15
+        ],
+        "cepat": 0.8
+       }
+      ]
+     ]
+    },
+    "turis": {
+     "pemeran": "wisatawan",
+     "di": [
+      -0.55,
+      0.75,
+      58
+     ],
+     "wajah": "tegang",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         1.45,
+         1.45
+        ],
+        "cepat": 0.8
+       }
+      ]
+     ]
+    },
+    "penjaga": {
+     "pemeran": "pemangku",
+     "di": [
+      -2.0,
+      -0.1,
+      62
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         -0.1,
+         0.75
         ],
         "cepat": 0.8
        }
@@ -2009,38 +2194,70 @@
      "target": [
       "aku"
      ],
-     "sudut": 24,
+     "sudut": 30,
      "tinggi": 9,
-     "gerak": "ikuti+orbit_kiri",
-     "bingkai": 3.0
+     "gerak": "ikuti+orbit_kanan",
+     "bingkai": 3.2
     },
     {
-     "t": "@Walk",
+     "t": "@Zip",
+     "jenis": "dekat",
+     "target": [
+      "aku"
+     ],
+     "sudut": 18,
+     "tinggi": 12,
+     "gerak": "maju",
+     "bingkai": 2.0
+    },
+    {
+     "t": "@Hold",
+     "jenis": "sedang",
+     "target": [
+      "turis"
+     ],
+     "sudut": -20,
+     "tinggi": 9,
+     "gerak": "ikuti+orbit_kiri",
+     "bingkai": 2.8
+    },
+    {
+     "t": "@never",
      "jenis": "lebar",
      "target": [
-      "aku",
-      "nenek"
+      "penjaga"
      ],
-     "sudut": -16,
+     "sudut": 16,
      "tinggi": 11,
-     "gerak": "orbit_kanan:1.2+maju",
-     "bingkai": 4.2,
-     "pinggir": 0.6
+     "gerak": "mundur+orbit_kanan",
+     "bingkai": 3.8
     }
-   ]
+   ],
+   "benda": {
+    "tas": {
+     "aset": "tas_zip",
+     "di": "aku.r",
+     "skala": 1.1
+    },
+    "hp": {
+     "aset": "hp",
+     "di": "turis.r",
+     "skala": 1.25
+    }
+   }
   },
   {
-   "id": "20-loop",
+   "id": "20-loop-penutup",
    "kalimat": [
-    42,
-    43,
-    44
+    35,
+    36,
+    37
    ],
-   "cerita": "Wide loop ke bingkai awal: tokoh menunduk tersenyum di atas canang, jalan Bali ramai, nenek+anjing di sisi.",
-   "dunia": "jalan_bali",
+   "cerita": "Loop ke bingkai hook: tokoh+monyet di tembok tebing laut, tokoh menunjuk ke bawah minta komentar.",
+   "dunia": "uluwatu",
    "cahaya": "pagi",
    "cuaca": "cerah",
-   "figuran": 8,
+   "figuran": 5,
    "aktor": {
     "aku": {
      "pemeran": "dio",
@@ -2057,9 +2274,9 @@
       "sepatu": "#8a5a34"
      },
      "di": [
-      -0.45,
-      0.55,
-      40
+      -0.55,
+      0.45,
+      38
      ],
      "wajah": "gembira",
      "aksi": [
@@ -2069,64 +2286,16 @@
        {
         "ke": [
          0.05,
-         0.6
+         0.35
         ],
-        "cepat": 0.5
+        "cepat": 0.45
        }
       ],
       [
-       "@down",
-       "lirik",
+       "@below",
+       "tunjuk",
        {
-        "ke": [
-         0,
-         -1
-        ]
-       }
-      ]
-     ]
-    },
-    "nenek": {
-     "pemeran": "nenek",
-     "ubah": {
-      "baju": "kebaya",
-      "warna": "#f4f0e4",
-      "wc": "#f2c93a",
-      "rok": "#a8462e",
-      "motif": "#ffd86a",
-      "sepatu": "#8a5a34"
-     },
-     "di": [
-      1.05,
-      -0.1,
-      -40
-     ],
-     "wajah": "gembira",
-     "aksi": [
-      [
-       0,
-       "lambai"
-      ]
-     ]
-    },
-    "turis": {
-     "pemeran": "wisatawan",
-     "di": [
-      -2.1,
-      0.5,
-      65
-     ],
-     "wajah": "gembira",
-     "aksi": [
-      [
-       0,
-       "jalan",
-       {
-        "ke": [
-         -1.2,
-         0.65
-        ],
-        "cepat": 0.55
+        "lama": 1.2
        }
       ]
      ]
@@ -2135,56 +2304,82 @@
    "kamera": [
     {
      "t": 0,
+     "jenis": "lebar",
+     "target": [
+      "aku"
+     ],
+     "sudut": 24,
+     "tinggi": 12,
+     "gerak": "mundur+orbit_kiri:1.2",
+     "bingkai": 4.6
+    },
+    {
+     "t": "@monkeys",
+     "jenis": "sedang",
+     "target": [
+      "monyet1"
+     ],
+     "sudut": -16,
+     "tinggi": 9,
+     "gerak": "orbit_kanan:1.2+maju",
+     "bingkai": 2.7
+    },
+    {
+     "t": "@know",
      "jenis": "sedang",
      "target": [
       "aku"
      ],
-     "sudut": 28,
+     "sudut": -22,
      "tinggi": 8,
-     "gerak": "orbit_kiri:1.1+mundur",
-     "bingkai": 3.2,
-     "zum": [
-      [
-       1.0,
-       1.15
-      ]
-     ]
+     "gerak": "orbit_kiri+maju",
+     "bingkai": 2.9
     },
     {
-     "t": "@remember",
-     "jenis": "dekat",
+     "t": "@charge",
+     "jenis": "sedang",
      "target": [
-      "canang1",
       "aku"
      ],
-     "sudut": 20,
-     "tinggi": 14,
+     "sudut": -18,
+     "tinggi": 8,
      "gerak": "maju+orbit_kanan",
-     "bingkai": 1.9,
-     "pinggir": 0.6
+     "bingkai": 2.9
+    },
+    {
+     "t": "@below",
+     "jenis": "dekat",
+     "target": [
+      "aku"
+     ],
+     "sudut": 14,
+     "tinggi": 8,
+     "gerak": "maju",
+     "bingkai": 2.2
     }
    ],
-   "gerak": {
-    "anjing1": [
-     [
-      0,
-      1.35,
-      1.25,
-      -60
+   "benda": {
+    "kacamata": {
+     "aset": "kacamata_hitam",
+     "di": "aku.r",
+     "skala": 1.15
+    },
+    "pisang": {
+     "aset": "pisang",
+     "di": [
+      0.72,
+      -1.4,
+      -15,
+      1.48
      ],
-     [
-      3.4,
-      0.8,
-      1.35,
-      -75
-     ]
-    ]
+     "skala": 1.15
+    }
    }
   }
  ],
  "thumbnail": {
   "t": 1.2,
-  "teks": "LOOK DOWN|FIRST!",
+  "teks": "THE MONKEY|PRICE",
   "posisi": "atas",
   "ukuran": 170
  }
