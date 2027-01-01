@@ -1,0 +1,93 @@
+TIMESTAMP TERUKUR DARI AUDIO
+NASKAH = kata yang diucapkan (jadi subtitle) · TAG = bunyi ekspresi, bukan kata (tidak jadi subtitle)
+
+0:00.04 - 0:02.98  NASKAH  If you go to Bali, don't step on the sidewalk before you look down.
+                       If 0.04 · you 0.14 · go 0.26 · to 0.36 · Bali, 0.46 · don't 1.04 · step 1.34 · on 1.56 · the 1.66 · sidewalk 1.76 · before 2.20 · you 2.42 · look 2.56 · down. 2.74
+0:03.34 - 0:05.28  NASKAH  In this town, everyone walks looking down.
+                       In 3.34 · this 3.44 · town, 3.62 · everyone 4.08 · walks 4.54 · looking 4.80 · down. 5.06
+0:05.56 - 0:06.68  NASKAH  The shopkeeper looks down.
+                       The 5.56 · shopkeeper 5.66 · looks 6.14 · down. 6.34
+0:06.80 - 0:08.02  NASKAH  The scooter driver looks down.
+                       The 6.80 · scooter 6.92 · driver 7.24 · looks 7.52 · down. 7.72
+0:08.20 - 0:09.12  NASKAH  Grandma looks down.
+                       Grandma 8.20 · looks 8.64 · down. 8.84
+0:09.32 - 0:10.52  NASKAH  Even the dog steps around.
+                       Even 9.32 · the 9.50 · dog 9.64 · steps 9.96 · around. 10.20
+0:10.90 - 0:11.23  NASKAH  Why?
+                       Why? 10.90
+0:11.52 - 0:13.80  NASKAH  Because the sidewalk is covered in tiny baskets.
+                       Because 11.52 · the 11.72 · sidewalk 11.84 · is 12.24 · covered 12.44 · in 12.82 · tiny 12.96 · baskets. 13.32
+0:14.06 - 0:14.65  NASKAH  Flowers.
+                       Flowers. 14.06
+0:14.72 - 0:15.26  NASKAH  Incense.
+                       Incense. 14.72
+0:15.36 - 0:15.74  NASKAH  Rice.
+                       Rice. 15.36 · A 15.74
+0:15.74 - 0:16.26  NASKAH  A coin.
+                       A 15.74 · coin. 15.84
+0:16.52 - 0:17.76  NASKAH  They're called canang sari.
+                       They're 16.52 · called 16.72 · canang 17.02 · sari. 17.46
+0:18.25 - 0:20.18  NASKAH  Every morning, Bali says thank you with them.
+                       Every 18.25 · morning, 18.52 · Bali 18.86 · says 19.16 · thank 19.50 · you 19.74 · with 19.88 · them. 20.02
+0:20.44 - 0:20.98  NASKAH  Not for luck.
+                       Not 20.44 · for 20.58 · luck. 20.78
+0:21.08 - 0:21.85  NASKAH  Not for a photo.
+                       Not 21.08 · for 21.22 · a 21.34 · photo. 21.42
+0:22.08 - 0:22.70  NASKAH  For balance.
+                       For 22.08 · balance. 22.26 · For 22.70
+0:22.70 - 0:23.40  NASKAH  For gratitude.
+                       For 22.70 · gratitude. 22.84
+0:23.62 - 0:24.17  NASKAH  For peace.
+                       For 23.62 · peace. 23.78
+0:24.54 - 0:24.92  NASKAH  And me?
+                       And 24.54 · me? 24.68
+0:25.22 - 0:26.18  NASKAH  I almost stepped on one.
+                       I 25.22 · almost 25.30 · stepped 25.56 · on 25.84 · one. 26.04
+0:26.40 - 0:28.36  NASKAH  My foot stopped one inch above the flowers.
+                       My 26.40 · foot 26.54 · stopped 26.72 · one 27.10 · inch 27.44 · above 27.66 · the 27.86 · flowers. 27.96
+0:28.68 - 0:29.58  NASKAH  Grandma grabbed my shirt.
+                       Grandma 28.68 · grabbed 28.96 · my 29.22 · shirt. 29.34
+0:29.82 - 0:30.58  NASKAH  "Look down first."
+                       Look 29.82 · down 30.02 · first. 30.26
+0:30.92 - 0:32.13  NASKAH  Then the shopkeeper stopped too.
+                       Then 30.92 · the 31.08 · shopkeeper 31.18 · stopped 31.62 · too. 31.90
+0:32.34 - 0:33.18  NASKAH  Then the scooter driver.
+                       Then 32.34 · the 32.48 · scooter 32.60 · driver. 32.88
+0:33.36 - 0:34.46  NASKAH  Even the dog sat down.
+                       Even 33.36 · the 33.52 · dog 33.68 · sat 34.00 · down. 34.22
+0:34.72 - 0:37.21  NASKAH  For three seconds, the whole busy street froze.
+                       For 34.72 · three 34.92 · seconds, 35.28 · the 35.66 · whole 35.80 · busy 36.26 · street 36.58 · froze. 36.84
+0:37.59 - 0:38.44  NASKAH  One tiny basket.
+                       One 37.59 · tiny 37.78 · basket. 38.06
+0:38.64 - 0:39.31  NASKAH  Twenty people.
+                       Twenty 38.64 · people. 38.98
+0:39.54 - 0:40.30  NASKAH  Zero steps.
+                       Zero 39.54 · steps. 39.94
+0:40.56 - 0:42.28  NASKAH  Then Grandma smiled and walked around it.
+                       Then 40.56 · Grandma 40.72 · smiled 41.04 · and 41.52 · walked 41.64 · around 41.86 · it. 42.18
+0:42.56 - 0:43.12  NASKAH  So did I.
+                       So 42.56 · did 42.68 · I. 42.98 · So 43.12
+0:43.12 - 0:43.82  NASKAH  So did everyone.
+                       So 43.12 · did 43.24 · everyone. 43.38
+0:44.18 - 0:45.90  NASKAH  Next morning, I watched her place a new one.
+                       Next 44.18 · morning, 44.38 · I 44.78 · watched 44.88 · her 45.10 · place 45.22 · a 45.40 · new 45.54 · one. 45.76
+0:46.20 - 0:46.76  NASKAH  Palm leaf.
+                       Palm 46.20 · leaf. 46.50
+0:46.90 - 0:47.47  NASKAH  Flowers.
+                       Flowers. 46.90
+0:47.54 - 0:48.58  NASKAH  Incense smoke rising.
+                       Incense 47.54 · smoke 47.94 · rising. 48.20
+0:48.92 - 0:50.30  NASKAH  She wasn't decorating the sidewalk.
+                       She 48.92 · wasn't 49.04 · decorating 49.30 · the 49.74 · sidewalk. 49.84
+0:50.56 - 0:52.24  NASKAH  She was starting the day with gratitude.
+                       She 50.56 · was 50.68 · starting 50.88 · the 51.20 · day 51.30 · with 51.44 · gratitude. 51.64
+0:52.60 - 0:53.40  NASKAH  So if you go to Bali...
+                       So 52.60 · if 52.70 · you 52.80 · go 52.92 · to 53.02 · Bali... 53.12
+0:53.74 - 0:54.97  NASKAH  Walk around the little baskets.
+                       Walk 53.74 · around 54.00 · the 54.24 · little 54.34 · baskets. 54.52
+0:55.22 - 0:56.01  NASKAH  Would you have noticed them?
+                       Would 55.22 · you 55.38 · have 55.48 · noticed 55.60 · them? 55.84
+0:56.36 - 0:56.84  NASKAH  Tell me below.
+                       Tell 56.36 · me 56.54 · below. 56.62
+0:57.18 - 1:00.16  NASKAH  And remember: in Bali, always look down first.
+                       And 57.18 · remember: 57.32 · in 57.76 · Bali, 57.92 · always 58.58 · look 59.12 · down 59.40 · first. 59.78

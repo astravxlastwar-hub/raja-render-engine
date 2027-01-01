@@ -1,0 +1,2191 @@
+{
+ "judul": "Look Down First — Bali",
+ "rasio": [
+  "9:16"
+ ],
+ "preview": {
+  "dari": 0,
+  "lama": 10
+ },
+ "subtitle": {
+  "on": true,
+  "maks": 5
+ },
+ "ekor": 0.7,
+ "efek": {
+  "pbr": 1.7,
+  "atmosfer": {
+   "kabut": [
+    "#d7e8e4",
+    4.2,
+    24
+   ],
+   "langit": [
+    "#ffedc8",
+    "#3d9db8"
+   ],
+   "mat": [
+    -46,
+    34
+   ],
+   "w": "#ffd9a3",
+   "k": 3.45,
+   "kl": 2.05,
+   "lng": "#cfe8f2",
+   "bumi": "#f2d9ae",
+   "nada": "#fff3e0"
+  },
+  "grade": {
+   "tint": "#fff1dd",
+   "sat": 1.12,
+   "vg": 0.22,
+   "kontras": 1.07,
+   "teal": 0.05,
+   "hangat": 0.04
+  }
+ },
+ "adegan": [
+  {
+   "id": "01-hook-kaki",
+   "kalimat": [
+    0
+   ],
+   "cerita": "Close kaki tokoh udeng berhenti di atas canang sari, ia menunduk kaget, warung+gapura+motor ramai di belakang.",
+   "dunia": "jalan_bali",
+   "cahaya": "pagi",
+   "cuaca": "cerah",
+   "figuran": 6,
+   "aktor": {
+    "aku": {
+     "pemeran": "dio",
+     "skala": 0.95,
+     "ubah": {
+      "baju": "adat_bali",
+      "warna": "#ffffff",
+      "saput": "#f2c93a",
+      "sabuk": "#c8322e",
+      "rok": "#6b3a22",
+      "motif": "#e2b765",
+      "topi": "udeng",
+      "wt": "#c8462e",
+      "sepatu": "#8a5a34"
+     },
+     "di": [
+      -0.45,
+      0.55,
+      55
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         0.1,
+         0.55
+        ],
+        "cepat": 0.55
+       }
+      ],
+      [
+       "@down",
+       "wajah",
+       "kaget"
+      ]
+     ]
+    },
+    "nenek": {
+     "pemeran": "nenek",
+     "ubah": {
+      "baju": "kebaya",
+      "warna": "#f4f0e4",
+      "wc": "#f2c93a",
+      "rok": "#a8462e",
+      "motif": "#ffd86a",
+      "sepatu": "#8a5a34"
+     },
+     "di": [
+      1.15,
+      -0.15,
+      -35
+     ],
+     "wajah": "yakin",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         0.75,
+         0.1
+        ],
+        "cepat": 0.5
+       }
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "t": 0,
+     "jenis": "sedang",
+     "target": [
+      "aku"
+     ],
+     "sudut": 28,
+     "tinggi": 6,
+     "gerak": "orbit_kiri:1.1+maju",
+     "bingkai": 2.5
+    },
+    {
+     "t": "@sidewalk",
+     "jenis": "dekat",
+     "target": [
+      "canang1"
+     ],
+     "sudut": 20,
+     "tinggi": 14,
+     "gerak": "maju",
+     "bingkai": 1.15
+    }
+   ]
+  },
+  {
+   "id": "02-semua-menunduk",
+   "kalimat": [
+    1
+   ],
+   "cerita": "Wide jalan Bali ramai: semua warga jalan sambil menunduk mengitari canang, tokoh di tengah.",
+   "dunia": "jalan_bali",
+   "cahaya": "pagi",
+   "cuaca": "cerah",
+   "figuran": 8,
+   "aktor": {
+    "aku": {
+     "pemeran": "dio",
+     "skala": 0.95,
+     "ubah": {
+      "baju": "adat_bali",
+      "warna": "#ffffff",
+      "saput": "#f2c93a",
+      "sabuk": "#c8322e",
+      "rok": "#6b3a22",
+      "motif": "#e2b765",
+      "topi": "udeng",
+      "wt": "#c8462e",
+      "sepatu": "#8a5a34"
+     },
+     "di": [
+      -1.6,
+      0.8,
+      80
+     ],
+     "wajah": "bingung",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         0.9,
+         0.8
+        ],
+        "cepat": 0.95
+       }
+      ]
+     ]
+    },
+    "gadis": {
+     "pemeran": "gadis_bali",
+     "di": [
+      2.2,
+      -0.5,
+      -80
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         -1.2,
+         -0.5
+        ],
+        "cepat": 0.9
+       }
+      ]
+     ]
+    },
+    "pria": {
+     "pemeran": "pria_bali",
+     "di": [
+      -2.6,
+      -1.0,
+      85
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         1.4,
+         -1.0
+        ],
+        "cepat": 0.9
+       }
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "t": 0,
+     "jenis": "lebar",
+     "target": [
+      "aku"
+     ],
+     "sudut": -18,
+     "tinggi": 10,
+     "gerak": "orbit_kanan:1.2+maju",
+     "bingkai": 4.6
+    }
+   ]
+  },
+  {
+   "id": "03-penjual-motor",
+   "kalimat": [
+    2,
+    3
+   ],
+   "cerita": "Penjual warung menunduk lihat canang depan warung, lalu pengendara motor pelan menunduk di jalan.",
+   "dunia": "jalan_bali",
+   "cahaya": "pagi",
+   "cuaca": "cerah",
+   "figuran": 6,
+   "aktor": {
+    "penjual": {
+     "pemeran": "penjual",
+     "di": "warung1.penjual",
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "membungkuk"
+      ]
+     ]
+    },
+    "rider": {
+     "pemeran": "bapak",
+     "ubah": {
+      "baju": "jaket",
+      "warna": "#2f6fd0",
+      "topi": "helm_motor",
+      "wt": "#c4262b"
+     },
+     "di": "motor1.pengemudi",
+     "wajah": "yakin",
+     "aksi": [
+      [
+       0,
+       "naik",
+       {
+        "benda": "motor1.pengemudi"
+       }
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "t": 0,
+     "jenis": "sedang",
+     "target": [
+      "penjual"
+     ],
+     "sudut": 16,
+     "tinggi": 8,
+     "gerak": "orbit_kiri+maju",
+     "bingkai": 3.0
+    },
+    {
+     "t": "@scooter",
+     "jenis": "sedang",
+     "target": [
+      "motor1"
+     ],
+     "sudut": -30,
+     "tinggi": 8,
+     "gerak": "ikuti",
+     "bingkai": 3.0
+    }
+   ],
+   "gerak": {
+    "motor1": [
+     [
+      0,
+      -3.4,
+      3.1,
+      90
+     ],
+     [
+      2.6,
+      2.8,
+      3.1,
+      90
+     ]
+    ]
+   }
+  },
+  {
+   "id": "04-nenek-anjing",
+   "kalimat": [
+    4,
+    5
+   ],
+   "cerita": "Nenek kebaya menunduk bawa canang, anjing Bali melangkah mengitari canang di trotoar.",
+   "dunia": "jalan_bali",
+   "cahaya": "pagi",
+   "cuaca": "cerah",
+   "figuran": 6,
+   "aktor": {
+    "nenek": {
+     "pemeran": "nenek",
+     "ubah": {
+      "baju": "kebaya",
+      "warna": "#f4f0e4",
+      "wc": "#f2c93a",
+      "rok": "#a8462e",
+      "motif": "#ffd86a",
+      "sepatu": "#8a5a34"
+     },
+     "di": [
+      -1.3,
+      0.2,
+      75
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         0.1,
+         0.15
+        ],
+        "cepat": 0.75
+       }
+      ]
+     ]
+    },
+    "aku": {
+     "pemeran": "dio",
+     "skala": 0.95,
+     "ubah": {
+      "baju": "adat_bali",
+      "warna": "#ffffff",
+      "saput": "#f2c93a",
+      "sabuk": "#c8322e",
+      "rok": "#6b3a22",
+      "motif": "#e2b765",
+      "topi": "udeng",
+      "wt": "#c8462e",
+      "sepatu": "#8a5a34"
+     },
+     "di": [
+      1.9,
+      0.9,
+      -60
+     ],
+     "wajah": "bingung",
+     "aksi": [
+      [
+       0,
+       "lirik",
+       {
+        "ke": [
+         0,
+         -1
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "t": 0,
+     "jenis": "sedang",
+     "target": [
+      "nenek"
+     ],
+     "sudut": 22,
+     "tinggi": 9,
+     "gerak": "orbit_kanan+maju",
+     "bingkai": 2.7
+    },
+    {
+     "t": "@dog",
+     "jenis": "dekat",
+     "target": [
+      "anjing1"
+     ],
+     "sudut": -24,
+     "tinggi": 12,
+     "gerak": "ikuti",
+     "bingkai": 1.9
+    }
+   ],
+   "gerak": {
+    "anjing1": [
+     [
+      0,
+      1.35,
+      1.25,
+      -70
+     ],
+     [
+      1.4,
+      0.35,
+      1.55,
+      -95
+     ],
+     [
+      2.4,
+      -0.7,
+      1.3,
+      -80
+     ]
+    ]
+   }
+  },
+  {
+   "id": "05-trotoar-penuh",
+   "kalimat": [
+    6,
+    7
+   ],
+   "cerita": "Overhead trotoar penuh canang berderet di antara kaki warga yang lalu-lalang.",
+   "dunia": "jalan_bali",
+   "cahaya": "pagi",
+   "cuaca": "cerah",
+   "figuran": 8,
+   "aktor": {
+    "aku": {
+     "pemeran": "dio",
+     "skala": 0.95,
+     "ubah": {
+      "baju": "adat_bali",
+      "warna": "#ffffff",
+      "saput": "#f2c93a",
+      "sabuk": "#c8322e",
+      "rok": "#6b3a22",
+      "motif": "#e2b765",
+      "topi": "udeng",
+      "wt": "#c8462e",
+      "sepatu": "#8a5a34"
+     },
+     "di": [
+      -0.8,
+      1.15,
+      65
+     ],
+     "wajah": "bingung",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         0.35,
+         1.05
+        ],
+        "cepat": 0.6
+       }
+      ]
+     ]
+    },
+    "gadis": {
+     "pemeran": "gadis_bali",
+     "di": [
+      1.6,
+      -0.7,
+      -75
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         -1.0,
+         -0.7
+        ],
+        "cepat": 0.9
+       }
+      ]
+     ]
+    },
+    "turis": {
+     "pemeran": "wisatawan",
+     "di": [
+      -2.4,
+      0.1,
+      80
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         -0.9,
+         0.25
+        ],
+        "cepat": 0.85
+       }
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "t": 0,
+     "jenis": "lebar",
+     "target": [
+      "aku"
+     ],
+     "sudut": 8,
+     "tinggi": 42,
+     "gerak": "orbit_kiri:1.3+turun",
+     "bingkai": 4.2,
+     "zum": [
+      [
+       1.1,
+       1.16
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "06-macro-canang",
+   "kalimat": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "cerita": "Macro canang sari: bunga warna-warni, dupa berasap, tokoh+nenek menunduk di sisi frame.",
+   "dunia": "jalan_bali",
+   "cahaya": "pagi",
+   "cuaca": "cerah",
+   "figuran": 4,
+   "aktor": {
+    "aku": {
+     "pemeran": "dio",
+     "skala": 0.95,
+     "ubah": {
+      "baju": "adat_bali",
+      "warna": "#ffffff",
+      "saput": "#f2c93a",
+      "sabuk": "#c8322e",
+      "rok": "#6b3a22",
+      "motif": "#e2b765",
+      "topi": "udeng",
+      "wt": "#c8462e",
+      "sepatu": "#8a5a34"
+     },
+     "di": [
+      -0.62,
+      0.5,
+      55
+     ],
+     "wajah": "pikir",
+     "aksi": [
+      [
+       0,
+       "jongkok"
+      ]
+     ]
+    },
+    "nenek": {
+     "pemeran": "nenek",
+     "ubah": {
+      "baju": "kebaya",
+      "warna": "#f4f0e4",
+      "wc": "#f2c93a",
+      "rok": "#a8462e",
+      "motif": "#ffd86a",
+      "sepatu": "#8a5a34"
+     },
+     "di": [
+      0.72,
+      0.35,
+      -50
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "jongkok"
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "t": 0,
+     "jenis": "detail",
+     "target": [
+      "canang1"
+     ],
+     "sudut": 18,
+     "tinggi": 26,
+     "gerak": "orbit_kanan:1.4+maju",
+     "bingkai": 0.85,
+     "zum": [
+      [
+       1.1,
+       1.16
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "07-canang-pagi",
+   "kalimat": [
+    12,
+    13
+   ],
+   "cerita": "Gadis Bali menaruh canang pagi di depan lapak, asap dupa naik, tokoh memperhatikan.",
+   "dunia": "jalan_bali",
+   "cahaya": "pagi",
+   "cuaca": "cerah",
+   "figuran": 6,
+   "aktor": {
+    "gadis": {
+     "pemeran": "gadis_bali",
+     "di": [
+      0.55,
+      -0.75,
+      -25
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "jongkok"
+      ],
+      [
+       "@morning",
+       "sembah",
+       {
+        "dada": 1,
+        "lama": 1.6
+       }
+      ]
+     ]
+    },
+    "aku": {
+     "pemeran": "dio",
+     "skala": 0.95,
+     "ubah": {
+      "baju": "adat_bali",
+      "warna": "#ffffff",
+      "saput": "#f2c93a",
+      "sabuk": "#c8322e",
+      "rok": "#6b3a22",
+      "motif": "#e2b765",
+      "topi": "udeng",
+      "wt": "#c8462e",
+      "sepatu": "#8a5a34"
+     },
+     "di": [
+      -0.75,
+      0.35,
+      45
+     ],
+     "wajah": "pikir",
+     "aksi": [
+      [
+       0,
+       "lirik",
+       {
+        "ke": [
+         0,
+         -1
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "t": 0,
+     "jenis": "sedang",
+     "target": [
+      "gadis",
+      "aku"
+     ],
+     "sudut": -20,
+     "tinggi": 10,
+     "gerak": "orbit_kiri+maju",
+     "bingkai": 2.9,
+     "pinggir": 0.6,
+     "zum": [
+      [
+       1.1,
+       1.16
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "08-turis-foto",
+   "kalimat": [
+    14,
+    15
+   ],
+   "cerita": "Turis angkat HP mau foto canang, lalu menurunkan HP dan jalan mengitari.",
+   "dunia": "jalan_bali",
+   "cahaya": "pagi",
+   "cuaca": "cerah",
+   "figuran": 6,
+   "aktor": {
+    "turis": {
+     "pemeran": "wisatawan",
+     "di": [
+      0.85,
+      0.75,
+      -55
+     ],
+     "wajah": "gembira",
+     "aksi": [
+      [
+       0,
+       "foto"
+      ],
+      [
+       "@photo",
+       "jalan",
+       {
+        "ke": [
+         -0.9,
+         0.95
+        ],
+        "cepat": 0.7
+       }
+      ]
+     ]
+    },
+    "aku": {
+     "pemeran": "dio",
+     "skala": 0.95,
+     "ubah": {
+      "baju": "adat_bali",
+      "warna": "#ffffff",
+      "saput": "#f2c93a",
+      "sabuk": "#c8322e",
+      "rok": "#6b3a22",
+      "motif": "#e2b765",
+      "topi": "udeng",
+      "wt": "#c8462e",
+      "sepatu": "#8a5a34"
+     },
+     "di": [
+      -1.15,
+      0.45,
+      60
+     ],
+     "wajah": "bingung",
+     "aksi": [
+      [
+       0,
+       "geleng"
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "t": 0,
+     "jenis": "sedang",
+     "target": [
+      "turis"
+     ],
+     "sudut": -38,
+     "tinggi": 9,
+     "gerak": "orbit_kanan+maju",
+     "bingkai": 2.8
+    }
+   ],
+   "benda": {
+    "hp": {
+     "aset": "hp",
+     "di": "turis.r",
+     "skala": 1
+    }
+   }
+  },
+  {
+   "id": "09-gapura-pura",
+   "kalimat": [
+    16,
+    17,
+    18
+   ],
+   "cerita": "Depan gapura bentar: pria+gadis Bali sembah, tokoh menunduk hormat, penjor berkibar.",
+   "dunia": "jalan_bali",
+   "cahaya": "pagi",
+   "cuaca": "cerah",
+   "figuran": 5,
+   "aktor": {
+    "pria": {
+     "pemeran": "pria_bali",
+     "di": [
+      -0.85,
+      -2.6,
+      180
+     ],
+     "wajah": "puas",
+     "aksi": [
+      [
+       0,
+       "duduk_lantai"
+      ],
+      [
+       0.1,
+       "sembah",
+       {
+        "lama": 2.4
+       }
+      ]
+     ]
+    },
+    "gadis": {
+     "pemeran": "gadis_bali",
+     "di": [
+      0.85,
+      -2.6,
+      180
+     ],
+     "wajah": "puas",
+     "aksi": [
+      [
+       0,
+       "duduk_lantai"
+      ],
+      [
+       0.1,
+       "sembah",
+       {
+        "lama": 2.4
+       }
+      ]
+     ]
+    },
+    "aku": {
+     "pemeran": "dio",
+     "skala": 0.95,
+     "ubah": {
+      "baju": "adat_bali",
+      "warna": "#ffffff",
+      "saput": "#f2c93a",
+      "sabuk": "#c8322e",
+      "rok": "#6b3a22",
+      "motif": "#e2b765",
+      "topi": "udeng",
+      "wt": "#c8462e",
+      "sepatu": "#8a5a34"
+     },
+     "di": [
+      0,
+      -0.9,
+      180
+     ],
+     "wajah": "puas",
+     "aksi": [
+      [
+       0,
+       "membungkuk"
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "t": 0,
+     "jenis": "lebar",
+     "target": [
+      "aku"
+     ],
+     "sudut": -14,
+     "tinggi": 12,
+     "gerak": "orbit_kiri:1.1+maju",
+     "bingkai": 4.4,
+     "zum": [
+      [
+       1.1,
+       1.16
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "10-aku-hampir",
+   "kalimat": [
+    19,
+    20
+   ],
+   "cerita": "Tokoh jalan sambil lihat turis, tidak lihat bawah, hampir menginjak canang.",
+   "dunia": "jalan_bali",
+   "cahaya": "pagi",
+   "cuaca": "cerah",
+   "figuran": 6,
+   "aktor": {
+    "aku": {
+     "pemeran": "dio",
+     "skala": 0.95,
+     "ubah": {
+      "baju": "adat_bali",
+      "warna": "#ffffff",
+      "saput": "#f2c93a",
+      "sabuk": "#c8322e",
+      "rok": "#6b3a22",
+      "motif": "#e2b765",
+      "topi": "udeng",
+      "wt": "#c8462e",
+      "sepatu": "#8a5a34"
+     },
+     "di": [
+      -1.7,
+      0.6,
+      85
+     ],
+     "wajah": "gembira",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         0.05,
+         0.58
+        ],
+        "cepat": 1.05
+       }
+      ]
+     ]
+    },
+    "turis": {
+     "pemeran": "wisatawan",
+     "di": [
+      1.8,
+      0.2,
+      -70
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         0.9,
+         0.35
+        ],
+        "cepat": 0.6
+       }
+      ]
+     ]
+    },
+    "nenek": {
+     "pemeran": "nenek",
+     "ubah": {
+      "baju": "kebaya",
+      "warna": "#f4f0e4",
+      "wc": "#f2c93a",
+      "rok": "#a8462e",
+      "motif": "#ffd86a",
+      "sepatu": "#8a5a34"
+     },
+     "di": [
+      1.25,
+      -0.55,
+      -45
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         0.8,
+         -0.1
+        ],
+        "cepat": 0.8
+       }
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "t": 0,
+     "jenis": "sedang",
+     "target": [
+      "aku"
+     ],
+     "sudut": -26,
+     "tinggi": 8,
+     "gerak": "ikuti+orbit_kanan",
+     "bingkai": 2.9
+    }
+   ]
+  },
+  {
+   "id": "11-kaki-beku",
+   "kalimat": [
+    21
+   ],
+   "cerita": "Freeze: kaki tokoh satu inci di atas bunga canang, wajah syok, semua menoleh.",
+   "dunia": "jalan_bali",
+   "cahaya": "pagi",
+   "cuaca": "cerah",
+   "figuran": 5,
+   "aktor": {
+    "aku": {
+     "pemeran": "dio",
+     "skala": 0.95,
+     "ubah": {
+      "baju": "adat_bali",
+      "warna": "#ffffff",
+      "saput": "#f2c93a",
+      "sabuk": "#c8322e",
+      "rok": "#6b3a22",
+      "motif": "#e2b765",
+      "topi": "udeng",
+      "wt": "#c8462e",
+      "sepatu": "#8a5a34"
+     },
+     "di": [
+      -0.42,
+      0.55,
+      55
+     ],
+     "wajah": "syok",
+     "aksi": [
+      [
+       0,
+       "kaget"
+      ]
+     ]
+    },
+    "nenek": {
+     "pemeran": "nenek",
+     "ubah": {
+      "baju": "kebaya",
+      "warna": "#f4f0e4",
+      "wc": "#f2c93a",
+      "rok": "#a8462e",
+      "motif": "#ffd86a",
+      "sepatu": "#8a5a34"
+     },
+     "di": [
+      0.85,
+      -0.05,
+      -50
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         0.55,
+         0.15
+        ],
+        "cepat": 0.9
+       }
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "t": 0,
+     "jenis": "dekat",
+     "target": [
+      "canang1",
+      "aku"
+     ],
+     "sudut": 24,
+     "tinggi": 7,
+     "gerak": "melesat",
+     "irama": "sentak",
+     "bingkai": 2.1,
+     "pinggir": 0.6,
+     "geser": [
+      0,
+      -0.3,
+      0
+     ],
+     "zum": [
+      [
+       1.1,
+       1.16
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "12-nenek-narik",
+   "kalimat": [
+    22,
+    23
+   ],
+   "cerita": "Nenek menarik baju tokoh menjauh dari canang sambil bilang Look down first.",
+   "dunia": "jalan_bali",
+   "cahaya": "pagi",
+   "cuaca": "cerah",
+   "figuran": 6,
+   "aktor": {
+    "nenek": {
+     "pemeran": "nenek",
+     "ubah": {
+      "baju": "kebaya",
+      "warna": "#f4f0e4",
+      "wc": "#f2c93a",
+      "rok": "#a8462e",
+      "motif": "#ffd86a",
+      "sepatu": "#8a5a34"
+     },
+     "di": [
+      0.32,
+      0.32,
+      -55
+     ],
+     "wajah": "yakin",
+     "aksi": [
+      [
+       0,
+       "sentuh",
+       {
+        "ke": "aku",
+        "lama": 1.8
+       }
+      ]
+     ]
+    },
+    "aku": {
+     "pemeran": "dio",
+     "skala": 0.95,
+     "ubah": {
+      "baju": "adat_bali",
+      "warna": "#ffffff",
+      "saput": "#f2c93a",
+      "sabuk": "#c8322e",
+      "rok": "#6b3a22",
+      "motif": "#e2b765",
+      "topi": "udeng",
+      "wt": "#c8462e",
+      "sepatu": "#8a5a34"
+     },
+     "di": [
+      -0.35,
+      0.55,
+      50
+     ],
+     "wajah": "syok",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         -0.85,
+         0.75
+        ],
+        "cepat": 0.8
+       }
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "t": 0,
+     "jenis": "sedang",
+     "target": [
+      "nenek",
+      "aku"
+     ],
+     "sudut": 20,
+     "tinggi": 9,
+     "gerak": "orbit_kiri+maju",
+     "bingkai": 3.1,
+     "pinggir": 0.6,
+     "zum": [
+      [
+       1.1,
+       1.16
+      ]
+     ]
+    }
+   ],
+   "dialog": [
+    {
+     "oleh": "nenek",
+     "teks": "Look down first.",
+     "t": "@Look",
+     "sampai": "@first",
+     "vo": 1
+    }
+   ]
+  },
+  {
+   "id": "13-semua-berhenti",
+   "kalimat": [
+    24,
+    25
+   ],
+   "cerita": "Penjual berhenti di warung, motor berhenti di jalan, semua menatap canang yang sama.",
+   "dunia": "jalan_bali",
+   "cahaya": "pagi",
+   "cuaca": "cerah",
+   "figuran": 6,
+   "aktor": {
+    "penjual": {
+     "pemeran": "penjual",
+     "di": [
+      -3.6,
+      -0.8,
+      35
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "kaget"
+      ]
+     ]
+    },
+    "rider": {
+     "pemeran": "bapak",
+     "ubah": {
+      "baju": "jaket",
+      "warna": "#2f6fd0",
+      "topi": "helm_motor",
+      "wt": "#c4262b"
+     },
+     "di": "motor1.pengemudi",
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "naik",
+       {
+        "benda": "motor1.pengemudi"
+       }
+      ]
+     ]
+    },
+    "aku": {
+     "pemeran": "dio",
+     "skala": 0.95,
+     "ubah": {
+      "baju": "adat_bali",
+      "warna": "#ffffff",
+      "saput": "#f2c93a",
+      "sabuk": "#c8322e",
+      "rok": "#6b3a22",
+      "motif": "#e2b765",
+      "topi": "udeng",
+      "wt": "#c8462e",
+      "sepatu": "#8a5a34"
+     },
+     "di": [
+      -0.7,
+      0.7,
+      40
+     ],
+     "wajah": "syok",
+     "aksi": [
+      [
+       0,
+       "diam"
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "t": 0,
+     "jenis": "lebar",
+     "target": [
+      "aku",
+      "motor1"
+     ],
+     "sudut": 32,
+     "tinggi": 17,
+     "gerak": "orbit_kanan:1.2",
+     "bingkai": 5.4,
+     "zum": [
+      [
+       1.1,
+       1.16
+      ]
+     ]
+    }
+   ],
+   "gerak": {
+    "motor1": [
+     [
+      0,
+      -1.2,
+      3.1,
+      90
+     ],
+     [
+      0.9,
+      0.6,
+      3.1,
+      90
+     ],
+     [
+      2.4,
+      0.6,
+      3.1,
+      90
+     ]
+    ]
+   }
+  },
+  {
+   "id": "14-jalan-beku",
+   "kalimat": [
+    26,
+    27
+   ],
+   "cerita": "Anjing berhenti duduk di trotoar, jalan ramai membeku tiga detik.",
+   "dunia": "jalan_bali",
+   "cahaya": "pagi",
+   "cuaca": "cerah",
+   "figuran": 8,
+   "aktor": {
+    "aku": {
+     "pemeran": "dio",
+     "skala": 0.95,
+     "ubah": {
+      "baju": "adat_bali",
+      "warna": "#ffffff",
+      "saput": "#f2c93a",
+      "sabuk": "#c8322e",
+      "rok": "#6b3a22",
+      "motif": "#e2b765",
+      "topi": "udeng",
+      "wt": "#c8462e",
+      "sepatu": "#8a5a34"
+     },
+     "di": [
+      -0.7,
+      0.7,
+      45
+     ],
+     "wajah": "syok",
+     "aksi": [
+      [
+       0,
+       "diam"
+      ]
+     ]
+    },
+    "nenek": {
+     "pemeran": "nenek",
+     "ubah": {
+      "baju": "kebaya",
+      "warna": "#f4f0e4",
+      "wc": "#f2c93a",
+      "rok": "#a8462e",
+      "motif": "#ffd86a",
+      "sepatu": "#8a5a34"
+     },
+     "di": [
+      0.65,
+      0.2,
+      -45
+     ],
+     "wajah": "yakin",
+     "aksi": [
+      [
+       0,
+       "diam"
+      ]
+     ]
+    },
+    "turis": {
+     "pemeran": "wisatawan",
+     "di": [
+      1.9,
+      0.8,
+      -60
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "diam"
+      ]
+     ]
+    },
+    "gadis": {
+     "pemeran": "gadis_bali",
+     "di": [
+      -2.0,
+      -0.4,
+      60
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "diam"
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "t": 0,
+     "jenis": "dekat",
+     "target": [
+      "anjing1"
+     ],
+     "sudut": -22,
+     "tinggi": 14,
+     "gerak": "maju+orbit_kanan:1.3",
+     "bingkai": 1.9
+    },
+    {
+     "t": "@street",
+     "jenis": "lebar",
+     "target": [
+      "aku"
+     ],
+     "sudut": 16,
+     "tinggi": 13,
+     "gerak": "mundur+orbit_kiri:1.4",
+     "bingkai": 4.8
+    }
+   ],
+   "gerak": {
+    "anjing1": [
+     [
+      0,
+      0.9,
+      1.35,
+      -80
+     ],
+     [
+      1.0,
+      0.55,
+      1.3,
+      -60
+     ],
+     [
+      3.2,
+      0.55,
+      1.3,
+      -60
+     ]
+    ]
+   }
+  },
+  {
+   "id": "15-satu-keranjang",
+   "kalimat": [
+    28,
+    29,
+    30
+   ],
+   "cerita": "Satu canang kecil di tengah, dua puluh orang berhenti mengitarinya, nol langkah.",
+   "dunia": "jalan_bali",
+   "cahaya": "pagi",
+   "cuaca": "cerah",
+   "figuran": 10,
+   "aktor": {
+    "aku": {
+     "pemeran": "dio",
+     "skala": 0.95,
+     "ubah": {
+      "baju": "adat_bali",
+      "warna": "#ffffff",
+      "saput": "#f2c93a",
+      "sabuk": "#c8322e",
+      "rok": "#6b3a22",
+      "motif": "#e2b765",
+      "topi": "udeng",
+      "wt": "#c8462e",
+      "sepatu": "#8a5a34"
+     },
+     "di": [
+      -0.75,
+      0.85,
+      50
+     ],
+     "wajah": "pikir",
+     "aksi": [
+      [
+       0,
+       "lirik",
+       {
+        "ke": [
+         0,
+         -1
+        ]
+       }
+      ]
+     ]
+    },
+    "nenek": {
+     "pemeran": "nenek",
+     "ubah": {
+      "baju": "kebaya",
+      "warna": "#f4f0e4",
+      "wc": "#f2c93a",
+      "rok": "#a8462e",
+      "motif": "#ffd86a",
+      "sepatu": "#8a5a34"
+     },
+     "di": [
+      0.8,
+      0.55,
+      -50
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "diam"
+      ]
+     ]
+    },
+    "pria": {
+     "pemeran": "pria_bali",
+     "di": [
+      -1.8,
+      -0.5,
+      70
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "diam"
+      ]
+     ]
+    },
+    "turis": {
+     "pemeran": "wisatawan",
+     "di": [
+      1.9,
+      0.9,
+      -65
+     ],
+     "wajah": "kaget",
+     "aksi": [
+      [
+       0,
+       "diam"
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "t": 0,
+     "jenis": "lebar",
+     "target": [
+      "canang1"
+     ],
+     "sudut": 10,
+     "tinggi": 30,
+     "gerak": "orbit_kanan:1.3+mundur",
+     "bingkai": 4.6,
+     "zum": [
+      [
+       1.1,
+       1.16
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "16-jalan-mengitari",
+   "kalimat": [
+    31,
+    32,
+    33
+   ],
+   "cerita": "Nenek tersenyum jalan mengitari canang, tokoh dan semua warga ikut mengitari.",
+   "dunia": "jalan_bali",
+   "cahaya": "pagi",
+   "cuaca": "cerah",
+   "figuran": 8,
+   "aktor": {
+    "nenek": {
+     "pemeran": "nenek",
+     "ubah": {
+      "baju": "kebaya",
+      "warna": "#f4f0e4",
+      "wc": "#f2c93a",
+      "rok": "#a8462e",
+      "motif": "#ffd86a",
+      "sepatu": "#8a5a34"
+     },
+     "di": [
+      0.8,
+      0.2,
+      -80
+     ],
+     "wajah": "gembira",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         -1.1,
+         0.35
+        ],
+        "cepat": 0.9
+       }
+      ]
+     ]
+    },
+    "aku": {
+     "pemeran": "dio",
+     "skala": 0.95,
+     "ubah": {
+      "baju": "adat_bali",
+      "warna": "#ffffff",
+      "saput": "#f2c93a",
+      "sabuk": "#c8322e",
+      "rok": "#6b3a22",
+      "motif": "#e2b765",
+      "topi": "udeng",
+      "wt": "#c8462e",
+      "sepatu": "#8a5a34"
+     },
+     "di": [
+      -0.8,
+      0.95,
+      80
+     ],
+     "wajah": "gembira",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         1.1,
+         1.0
+        ],
+        "cepat": 0.95
+       }
+      ]
+     ]
+    },
+    "gadis": {
+     "pemeran": "gadis_bali",
+     "di": [
+      1.9,
+      -0.6,
+      -80
+     ],
+     "wajah": "gembira",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         -1.2,
+         -0.55
+        ],
+        "cepat": 0.9
+       }
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "t": 0,
+     "jenis": "lebar",
+     "target": [
+      "aku"
+     ],
+     "sudut": -18,
+     "tinggi": 12,
+     "gerak": "orbit_kiri:1.2+maju",
+     "bingkai": 4.5,
+     "zum": [
+      [
+       1.1,
+       1.16
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "17-pagi-baru",
+   "kalimat": [
+    34
+   ],
+   "cerita": "Pagi berikutnya: nenek menaruh canang baru di trotoar, tokoh jongkok memperhatikan.",
+   "dunia": "jalan_bali",
+   "cahaya": "pagi",
+   "cuaca": "cerah",
+   "figuran": 3,
+   "aktor": {
+    "nenek": {
+     "pemeran": "nenek",
+     "ubah": {
+      "baju": "kebaya",
+      "warna": "#f4f0e4",
+      "wc": "#f2c93a",
+      "rok": "#a8462e",
+      "motif": "#ffd86a",
+      "sepatu": "#8a5a34"
+     },
+     "di": [
+      0.5,
+      -0.35,
+      -30
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "jongkok"
+      ],
+      [
+       "@place",
+       "sembah",
+       {
+        "dada": 1,
+        "lama": 1.4
+       }
+      ]
+     ]
+    },
+    "aku": {
+     "pemeran": "dio",
+     "skala": 0.95,
+     "ubah": {
+      "baju": "adat_bali",
+      "warna": "#ffffff",
+      "saput": "#f2c93a",
+      "sabuk": "#c8322e",
+      "rok": "#6b3a22",
+      "motif": "#e2b765",
+      "topi": "udeng",
+      "wt": "#c8462e",
+      "sepatu": "#8a5a34"
+     },
+     "di": [
+      -0.8,
+      0.45,
+      50
+     ],
+     "wajah": "puas",
+     "aksi": [
+      [
+       0,
+       "jongkok"
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "t": 0,
+     "jenis": "sedang",
+     "target": [
+      "nenek",
+      "aku"
+     ],
+     "sudut": 22,
+     "tinggi": 10,
+     "gerak": "orbit_kanan+maju",
+     "bingkai": 2.8,
+     "pinggir": 0.6
+    }
+   ]
+  },
+  {
+   "id": "18-macro-pagi",
+   "kalimat": [
+    35,
+    36,
+    37
+   ],
+   "cerita": "Macro canang baru: janur, bunga, asap dupa naik kena cahaya pagi.",
+   "dunia": "jalan_bali",
+   "cahaya": "pagi",
+   "cuaca": "cerah",
+   "figuran": 4,
+   "aktor": {
+    "nenek": {
+     "pemeran": "nenek",
+     "ubah": {
+      "baju": "kebaya",
+      "warna": "#f4f0e4",
+      "wc": "#f2c93a",
+      "rok": "#a8462e",
+      "motif": "#ffd86a",
+      "sepatu": "#8a5a34"
+     },
+     "di": [
+      0.68,
+      0.2,
+      -50
+     ],
+     "wajah": "senyum",
+     "aksi": [
+      [
+       0,
+       "jongkok"
+      ]
+     ]
+    },
+    "aku": {
+     "pemeran": "dio",
+     "skala": 0.95,
+     "ubah": {
+      "baju": "adat_bali",
+      "warna": "#ffffff",
+      "saput": "#f2c93a",
+      "sabuk": "#c8322e",
+      "rok": "#6b3a22",
+      "motif": "#e2b765",
+      "topi": "udeng",
+      "wt": "#c8462e",
+      "sepatu": "#8a5a34"
+     },
+     "di": [
+      -0.66,
+      0.42,
+      55
+     ],
+     "wajah": "puas",
+     "aksi": [
+      [
+       0,
+       "jongkok"
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "t": 0,
+     "jenis": "detail",
+     "target": [
+      "canang1"
+     ],
+     "sudut": -16,
+     "tinggi": 24,
+     "gerak": "orbit_kiri:1.4+maju",
+     "bingkai": 0.9,
+     "zum": [
+      [
+       1.1,
+       1.16
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "19-syukur",
+   "kalimat": [
+    38,
+    39,
+    40,
+    41
+   ],
+   "cerita": "Nenek berdiri tersenyum, tokoh jalan mengitari canang sambil melambai ke kamera.",
+   "dunia": "jalan_bali",
+   "cahaya": "pagi",
+   "cuaca": "cerah",
+   "figuran": 6,
+   "aktor": {
+    "nenek": {
+     "pemeran": "nenek",
+     "ubah": {
+      "baju": "kebaya",
+      "warna": "#f4f0e4",
+      "wc": "#f2c93a",
+      "rok": "#a8462e",
+      "motif": "#ffd86a",
+      "sepatu": "#8a5a34"
+     },
+     "di": [
+      0.75,
+      -0.2,
+      -35
+     ],
+     "wajah": "gembira",
+     "aksi": [
+      [
+       0,
+       "berdiri"
+      ],
+      [
+       "@gratitude",
+       "wajah",
+       "gembira"
+      ]
+     ]
+    },
+    "aku": {
+     "pemeran": "dio",
+     "skala": 0.95,
+     "ubah": {
+      "baju": "adat_bali",
+      "warna": "#ffffff",
+      "saput": "#f2c93a",
+      "sabuk": "#c8322e",
+      "rok": "#6b3a22",
+      "motif": "#e2b765",
+      "topi": "udeng",
+      "wt": "#c8462e",
+      "sepatu": "#8a5a34"
+     },
+     "di": [
+      -1.3,
+      0.85,
+      75
+     ],
+     "wajah": "gembira",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         0.9,
+         1.05
+        ],
+        "cepat": 0.8
+       }
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "t": 0,
+     "jenis": "sedang",
+     "target": [
+      "aku"
+     ],
+     "sudut": 24,
+     "tinggi": 9,
+     "gerak": "ikuti+orbit_kiri",
+     "bingkai": 3.0
+    },
+    {
+     "t": "@Walk",
+     "jenis": "lebar",
+     "target": [
+      "aku",
+      "nenek"
+     ],
+     "sudut": -16,
+     "tinggi": 11,
+     "gerak": "orbit_kanan:1.2+maju",
+     "bingkai": 4.2,
+     "pinggir": 0.6
+    }
+   ]
+  },
+  {
+   "id": "20-loop",
+   "kalimat": [
+    42,
+    43,
+    44
+   ],
+   "cerita": "Wide loop ke bingkai awal: tokoh menunduk tersenyum di atas canang, jalan Bali ramai, nenek+anjing di sisi.",
+   "dunia": "jalan_bali",
+   "cahaya": "pagi",
+   "cuaca": "cerah",
+   "figuran": 8,
+   "aktor": {
+    "aku": {
+     "pemeran": "dio",
+     "skala": 0.95,
+     "ubah": {
+      "baju": "adat_bali",
+      "warna": "#ffffff",
+      "saput": "#f2c93a",
+      "sabuk": "#c8322e",
+      "rok": "#6b3a22",
+      "motif": "#e2b765",
+      "topi": "udeng",
+      "wt": "#c8462e",
+      "sepatu": "#8a5a34"
+     },
+     "di": [
+      -0.45,
+      0.55,
+      40
+     ],
+     "wajah": "gembira",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         0.05,
+         0.6
+        ],
+        "cepat": 0.5
+       }
+      ],
+      [
+       "@down",
+       "lirik",
+       {
+        "ke": [
+         0,
+         -1
+        ]
+       }
+      ]
+     ]
+    },
+    "nenek": {
+     "pemeran": "nenek",
+     "ubah": {
+      "baju": "kebaya",
+      "warna": "#f4f0e4",
+      "wc": "#f2c93a",
+      "rok": "#a8462e",
+      "motif": "#ffd86a",
+      "sepatu": "#8a5a34"
+     },
+     "di": [
+      1.05,
+      -0.1,
+      -40
+     ],
+     "wajah": "gembira",
+     "aksi": [
+      [
+       0,
+       "lambai"
+      ]
+     ]
+    },
+    "turis": {
+     "pemeran": "wisatawan",
+     "di": [
+      -2.1,
+      0.5,
+      65
+     ],
+     "wajah": "gembira",
+     "aksi": [
+      [
+       0,
+       "jalan",
+       {
+        "ke": [
+         -1.2,
+         0.65
+        ],
+        "cepat": 0.55
+       }
+      ]
+     ]
+    }
+   },
+   "kamera": [
+    {
+     "t": 0,
+     "jenis": "sedang",
+     "target": [
+      "aku"
+     ],
+     "sudut": 28,
+     "tinggi": 8,
+     "gerak": "orbit_kiri:1.1+mundur",
+     "bingkai": 3.2,
+     "zum": [
+      [
+       1.0,
+       1.15
+      ]
+     ]
+    },
+    {
+     "t": "@remember",
+     "jenis": "dekat",
+     "target": [
+      "canang1",
+      "aku"
+     ],
+     "sudut": 20,
+     "tinggi": 14,
+     "gerak": "maju+orbit_kanan",
+     "bingkai": 1.9,
+     "pinggir": 0.6
+    }
+   ],
+   "gerak": {
+    "anjing1": [
+     [
+      0,
+      1.35,
+      1.25,
+      -60
+     ],
+     [
+      3.4,
+      0.8,
+      1.35,
+      -75
+     ]
+    ]
+   }
+  }
+ ],
+ "thumbnail": {
+  "t": 1.2,
+  "teks": "LOOK DOWN|FIRST!",
+  "posisi": "atas",
+  "ukuran": 170
+ }
+}
