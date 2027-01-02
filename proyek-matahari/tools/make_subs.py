@@ -3,10 +3,10 @@
 from pathlib import Path
 # (frame_mulai, frame_akhir_eksklusif, adegan, teks)
 CUES = [
- (15, 210, 1, "Gimana jadinya kalau besok pagi\nmatahari benar-benar terbit dari barat?"),
- (234, 300, 2, "Jam 05.47. Kereta belum datang."),
- (306, 378, 2, "Cahaya datang dari arah yang salah."),
- (384, 444, 2, "Tidak ada yang berteriak.\nKota cuma berhenti."),
+ (9, 186, 1, "Gimana jadinya kalau besok pagi\nmatahari benar-benar terbit dari barat?"),
+ (189, 288, 2, "Jam 05.47. Kereta belum datang."),
+ (291, 360, 2, "Cahaya datang dari arah yang salah."),
+ (363, 453, 2, "Tidak ada yang berteriak.\nKota cuma berhenti."),
  (462, 552, 3, "Kemarin matahari masih berjalan\nseperti biasa."),
  (564, 666, 3, "Dan matahari berjalan\ndi tempat peredarannya."),
  (684, 780, 4, "Kiamat tidak terjadi hingga\nmatahari terbit dari barat."),
