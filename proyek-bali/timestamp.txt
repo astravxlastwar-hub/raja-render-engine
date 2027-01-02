@@ -1,58 +1,57 @@
 TIMESTAMP TERUKUR DARI AUDIO
 NASKAH = kata yang diucapkan (jadi subtitle) · TAG = bunyi ekspresi, bukan kata (tidak jadi subtitle)
 
-0:00.06 - 0:04.30  NASKAH  If you go to Bali, don't trust the shortcut before you see Canggu traffic.
-                       If 0.06 · you 0.16 · go 0.32 · to 0.44 · Bali, 0.58 · don't 1.26 · trust 1.54 · the 1.86 · shortcut 2.00 · before 2.60 · you 2.90 · see 3.06 · Canggu 3.38 · traffic. 3.86
-0:04.76 - 0:08.02  NASKAH  In this town, everybody leaves at exactly the same time.
-                       In 4.76 · this 4.88 · town, 5.08 · everybody 5.64 · leaves 6.26 · at 6.54 · exactly 6.66 · the 7.34 · same 7.46 · time. 7.72
-0:08.42 - 0:10.23  NASKAH  The surfer rides toward the sunset.
-                       The 8.42 · surfer 8.58 · rides 9.02 · toward 9.32 · the 9.54 · sunset. 9.66
-0:10.50 - 0:12.05  NASKAH  The tourist rides toward dinner.
-                       The 10.50 · tourist 10.64 · rides 11.08 · toward 11.34 · dinner. 11.62
-0:12.30 - 0:14.22  NASKAH  The driver rides toward one more pickup.
-                       The 12.30 · driver 12.42 · rides 12.88 · toward 13.12 · one 13.44 · more 13.64 · pickup. 13.84
-0:14.76 - 0:17.78  NASKAH  Even I ride, because my map says fifteen minutes.
-                       Even 14.76 · I 15.06 · ride, 15.22 · because 15.62 · my 16.10 · map 16.26 · says 16.52 · fifteen 16.86 · minutes. 17.38
-0:18.18 - 0:19.19  NASKAH  Fifteen minutes!
-                       Fifteen 18.18 · minutes! 18.70
-0:19.50 - 0:20.74  NASKAH  On a road this small?
-                       On 19.50 · a 19.64 · road 19.74 · this 20.04 · small? 20.28
-0:21.20 - 0:24.15  NASKAH  The shortcut was once a farmer's path through rice fields.
-                       The 21.20 · shortcut 21.32 · was 21.84 · once 22.15 · a 22.36 · farmer's 22.48 · path 22.96 · through 23.22 · rice 23.48 · fields. 23.76
-0:24.52 - 0:28.17  NASKAH  Now scooters squeeze past cafes, villas, and construction trucks.
-                       Now 24.52 · scooters 24.80 · squeeze 25.30 · past 25.68 · cafes, 25.98 · villas, 26.72 · and 27.14 · construction 27.28 · trucks. 27.82
-0:28.61 - 0:29.65  NASKAH  One car enters.
-                       One 28.61 · car 28.88 · enters. 29.18
-0:29.92 - 0:31.08  NASKAH  Another car faces it.
-                       Another 29.92 · car 30.28 · faces 30.54 · it. 30.96
-0:31.38 - 0:31.53  TAG     [?]  (bunyi)
-0:31.56 - 0:32.44  NASKAH  Nobody can move.
-                       Nobody 31.56 · can 32.00 · move. 32.18
-0:32.68 - 0:33.79  NASKAH  Nobody can turn around.
-                       Nobody 32.68 · can 33.10 · turn 33.26 · around. 33.48
-0:34.26 - 0:35.50  NASKAH  A scooter slips through.
-                       A 34.26 · scooter 34.36 · slips 34.76 · through. 35.06
-0:35.76 - 0:36.62  NASKAH  Then another.
-                       Then 35.76 · another. 36.10 · Then 36.62
-0:36.62 - 0:37.73  NASKAH  Then fifty more.
-                       Then 36.62 · fifty 36.96 · more. 37.36
-0:38.16 - 0:40.80  NASKAH  The car driver smiles and waves us past.
-                       The 38.16 · car 38.32 · driver 38.64 · smiles 39.05 · and 39.68 · waves 39.86 · us 40.20 · past. 40.38
-0:41.24 - 0:43.22  NASKAH  That is the real traffic rule here.
-                       That 41.24 · is 41.56 · the 41.70 · real 41.98 · traffic 42.34 · rule 42.76 · here. 43.00
-0:43.58 - 0:44.24  NASKAH  Cars wait.
-                       Cars 43.58 · wait. 43.96
-0:44.66 - 0:46.18  NASKAH  Scooters flow like water.
-                       Scooters 44.66 · flow 45.24 · like 45.62 · water. 45.86
-0:46.66 - 0:49.00  NASKAH  My fifteen minutes became forty-five.
-                       My 46.66 · fifteen 46.92 · minutes 47.38 · became 47.82 · forty-five. 48.24
-0:49.34 - 0:52.23  NASKAH  But the rice fields were green, and the sky turned gold.
-                       But 49.34 · the 49.58 · rice 49.72 · fields 50.00 · were 50.26 · green, 50.44 · and 50.94 · the 51.06 · sky 51.20 · turned 51.52 · gold. 51.82
-0:52.58 - 0:53.83  NASKAH  So if you go to Canggu...
-                       So 52.58 · if 52.90 · you 52.98 · go 53.10 · to 53.22 · Canggu... 53.32
-0:54.20 - 0:57.88  NASKAH  Leave early, ride a scooter, and never trust the shortcut.
-                       Leave 54.20 · early, 54.48 · ride 55.08 · a 55.34 · scooter, 55.42 · and 56.06 · never 56.52 · trust 56.96 · the 57.26 · shortcut. 57.38
-0:58.40 - 0:59.36  NASKAH  How long were you stuck?
-                       How 58.40 · long 58.54 · were 58.72 · you 58.86 · stuck? 59.06
-0:59.64 - 1:00.32  NASKAH  Tell me below.
-                       Tell 59.64 · me 59.82 · below. 59.94
+0:00.06 - 0:03.93  NASKAH  If you go to Bali, don't enter the temple before you check your legs.
+                       If 0.06 · you 0.16 · go 0.28 · to 0.40 · Bali, 0.52 · don't 1.20 · enter 1.58 · the 1.86 · temple 2.02 · before 2.48 · you 2.80 · check 3.12 · your 3.36 · legs. 3.54
+0:04.34 - 0:06.48  NASKAH  In this town, everybody covers their knees.
+                       In 4.34 · this 4.46 · town, 4.66 · everybody 5.12 · covers 5.72 · their 6.02 · knees. 6.18
+0:06.86 - 0:08.35  NASKAH  Grandma wears her sarong.
+                       Grandma 6.86 · wears 7.26 · her 7.50 · sarong. 7.66
+0:08.52 - 0:09.94  NASKAH  The driver ties his sash.
+                       The 8.52 · driver 8.64 · ties 9.00 · his 9.26 · sash. 9.44
+0:10.16 - 0:11.92  NASKAH  The tourist rents a sarong at the gate.
+                       The 10.16 · tourist 10.30 · rents 10.74 · a 10.96 · sarong 11.04 · at 11.40 · the 11.50 · gate. 11.62
+0:12.34 - 0:14.16  NASKAH  Even I wear one, and I look great.
+                       Even 12.34 · I 12.60 · wear 12.72 · one, 13.02 · and 13.28 · I 13.42 · look 13.52 · great. 13.77
+0:14.72 - 0:15.09  NASKAH  Why?
+                       Why? 14.72
+0:15.46 - 0:17.54  NASKAH  Because this is not just a pretty building.
+                       Because 15.46 · this 15.82 · is 16.04 · not 16.19 · just 16.50 · a 16.70 · pretty 16.80 · building. 17.14
+0:17.86 - 0:21.06  NASKAH  This is a holy place, and people pray here every day.
+                       This 17.86 · is 18.02 · a 18.16 · holy 18.30 · place, 18.76 · and 19.14 · people 19.52 · pray 19.82 · here 20.10 · every 20.44 · day. 20.82
+0:21.66 - 0:23.40  NASKAH  I almost walked in wearing shorts.
+                       I 21.66 · almost 21.74 · walked 22.06 · in 22.36 · wearing 22.50 · shorts. 22.88
+0:23.70 - 0:26.17  NASKAH  The temple keeper smiled and stopped me gently.
+                       The 23.70 · temple 23.84 · keeper 24.10 · smiled 24.46 · and 24.98 · stopped 25.24 · me 25.58 · gently. 25.74
+0:26.60 - 0:28.42  NASKAH  "No sarong, no entry," he said.
+                       No 26.60 · sarong, 26.78 · no 27.50 · entry, 27.70 · he 28.02 · said. 28.18
+0:28.90 - 0:31.45  NASKAH  He handed me a purple sarong with golden patterns.
+                       He 28.90 · handed 29.04 · me 29.30 · a 29.44 · purple 29.58 · sarong 29.92 · with 30.38 · golden 30.58 · patterns. 30.96
+0:31.72 - 0:33.02  NASKAH  I wrapped it around my waist.
+                       I 31.72 · wrapped 31.86 · it 32.16 · around 32.24 · my 32.50 · waist. 32.68
+0:33.34 - 0:34.30  NASKAH  It felt like a skirt.
+                       It 33.34 · felt 33.44 · like 33.62 · a 33.76 · skirt. 33.90
+0:34.82 - 0:37.42  NASKAH  Then I stepped inside, and everything went quiet.
+                       Then 34.82 · I 34.98 · stepped 35.12 · inside, 35.40 · and 35.92 · everything 36.28 · went 36.82 · quiet. 37.02
+0:37.94 - 0:39.95  NASKAH  Incense floated through the stone gates.
+                       Incense 37.94 · floated 38.48 · through 38.82 · the 39.02 · stone 39.16 · gates. 39.52
+0:40.24 - 0:42.74  NASKAH  Women carried tall towers of fruit on their heads.
+                       Women 40.24 · carried 40.54 · tall 40.92 · towers 41.32 · of 41.70 · fruit 41.86 · on 42.12 · their 42.22 · heads. 42.40
+0:43.17 - 0:44.20  NASKAH  Nobody was rushing.
+                       Nobody 43.17 · was 43.66 · rushing. 43.86
+0:44.38 - 0:45.32  NASKAH  Nobody was loud.
+                       Nobody 44.38 · was 44.84 · loud. 45.02
+0:45.76 - 0:48.20  NASKAH  My purple sarong suddenly felt like a ticket.
+                       My 45.76 · purple 45.98 · sarong 46.34 · suddenly 46.86 · felt 47.26 · like 47.46 · a 47.64 · ticket. 47.80
+0:48.58 - 0:49.72  NASKAH  Not to a tourist spot.
+                       Not 48.58 · to 48.72 · a 48.86 · tourist 48.98 · spot. 49.42
+0:50.06 - 0:51.46  NASKAH  To somebody's sacred home.
+                       To 50.06 · somebody's 50.22 · sacred 50.66 · home. 51.10
+0:51.92 - 0:52.89  NASKAH  So if you go to Bali...
+                       So 51.92 · if 52.04 · you 52.14 · go 52.26 · to 52.38 · Bali... 52.50
+0:53.16 - 0:56.22  NASKAH  Cover your knees, tie your sash, and walk in slowly.
+                       Cover 53.16 · your 53.42 · knees, 53.56 · tie 54.12 · your 54.34 · sash, 54.50 · and 55.10 · walk 55.34 · in 55.64 · slowly. 55.82
+0:56.72 - 0:57.82  NASKAH  What color was your sarong?
+                       What 56.72 · color 56.88 · was 57.12 · your 57.26 · sarong? 57.44
+0:58.12 - 0:58.70  NASKAH  Tell me below.
+                       Tell 58.12 · me 58.28 · below. 58.42
