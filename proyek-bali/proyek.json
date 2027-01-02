@@ -495,10 +495,10 @@
      "target": [
       "aku"
      ],
-     "sudut": 26,
-     "tinggi": 8,
-     "gerak": "orbit_kiri:1.1+maju",
-     "bingkai": 2.9
+     "sudut": 18,
+     "tinggi": 6,
+     "gerak": "kiri:0.45+maju:0.4",
+     "bingkai": 3.1
     },
     {
      "t": "@temple",
@@ -506,10 +506,10 @@
      "target": [
       "aku"
      ],
-     "sudut": -28,
-     "tinggi": 10,
-     "gerak": "maju",
-     "bingkai": 2.3
+     "sudut": -14,
+     "tinggi": 4,
+     "gerak": "maju:0.45",
+     "bingkai": 2.4
     }
    ],
    "benda": {
@@ -523,7 +523,8 @@
      "di": "r12.r",
      "skala": 0.9
     }
-   }
+   },
+   "tenang": 1
   },
   {
    "id": "02-semua-tutup-lutut",
@@ -1020,10 +1021,10 @@
      "target": [
       "aku"
      ],
-     "sudut": -16,
-     "tinggi": 12,
-     "gerak": "orbit_kanan:1.2+maju",
-     "bingkai": 4.8
+     "sudut": -10,
+     "tinggi": 26,
+     "gerak": "mundur:0.5",
+     "bingkai": 5.2
     },
     {
      "t": "@knees",
@@ -1031,10 +1032,10 @@
      "target": [
       "gadis"
      ],
-     "sudut": 18,
-     "tinggi": 14,
-     "gerak": "orbit_kiri:1.1+maju",
-     "bingkai": 4.2
+     "sudut": 24,
+     "tinggi": 18,
+     "gerak": "kanan:0.5",
+     "bingkai": 4.6
     }
    ],
    "benda": {
@@ -1048,7 +1049,8 @@
      "di": "r12.r",
      "skala": 0.9
     }
-   }
+   },
+   "tenang": 1
   },
   {
    "id": "03-nenek-driver",
@@ -1508,10 +1510,10 @@
      "target": [
       "nenek"
      ],
-     "sudut": 22,
-     "tinggi": 8,
-     "gerak": "orbit_kanan+maju",
-     "bingkai": 2.7
+     "sudut": 14,
+     "tinggi": 5,
+     "gerak": "orbit_kiri:0.25+maju:0.35",
+     "bingkai": 2.8
     },
     {
      "t": "@driver",
@@ -1519,10 +1521,10 @@
      "target": [
       "driver"
      ],
-     "sudut": -26,
-     "tinggi": 8,
-     "gerak": "orbit_kiri+maju",
-     "bingkai": 2.7
+     "sudut": -34,
+     "tinggi": 7,
+     "gerak": "intip:0.5",
+     "bingkai": 2.8
     }
    ],
    "benda": {
@@ -1536,7 +1538,8 @@
      "di": "r12.r",
      "skala": 0.9
     }
-   }
+   },
+   "tenang": 1
   },
   {
    "id": "04-sewa-loket",
@@ -1996,10 +1999,10 @@
      "target": [
       "turis"
      ],
-     "sudut": -24,
+     "sudut": -30,
      "tinggi": 8,
-     "gerak": "orbit_kiri+maju",
-     "bingkai": 3.0
+     "gerak": "kanan:0.55",
+     "bingkai": 3.2
     },
     {
      "t": "@Even",
@@ -2007,9 +2010,9 @@
      "target": [
       "aku"
      ],
-     "sudut": 24,
-     "tinggi": 8,
-     "gerak": "orbit_kanan+maju",
+     "sudut": 16,
+     "tinggi": 5,
+     "gerak": "maju:0.4",
      "bingkai": 2.7
     }
    ],
@@ -2031,7 +2034,8 @@
      "warna": "#c8322e",
      "motif": "#e8b23a"
     }
-   }
+   },
+   "tenang": 1
   },
   {
    "id": "05-bukan-bangunan",
@@ -2477,10 +2481,10 @@
      "target": [
       "aku"
      ],
-     "sudut": 26,
-     "tinggi": 8,
-     "gerak": "orbit_kiri+maju",
-     "bingkai": 2.8
+     "sudut": 20,
+     "tinggi": 3,
+     "gerak": "tilt:0.7",
+     "bingkai": 2.9
     },
     {
      "t": "@pretty",
@@ -2488,10 +2492,10 @@
      "target": [
       "aku"
      ],
-     "sudut": -14,
-     "tinggi": 16,
-     "gerak": "mundur+orbit_kanan",
-     "bingkai": 4.6
+     "sudut": -8,
+     "tinggi": 20,
+     "gerak": "mundur:0.55",
+     "bingkai": 5.0
     }
    ],
    "benda": {
@@ -2505,7 +2509,8 @@
      "di": "r12.r",
      "skala": 0.9
     }
-   }
+   },
+   "tenang": 1
   },
   {
    "id": "06-tempat-suci",
@@ -2981,10 +2986,10 @@
      "target": [
       "penjaga"
      ],
-     "sudut": -16,
-     "tinggi": 11,
-     "gerak": "orbit_kanan:1.1+maju",
-     "bingkai": 4.2
+     "sudut": -12,
+     "tinggi": 24,
+     "gerak": "derek:0.5",
+     "bingkai": 4.6
     },
     {
      "t": "@pray",
@@ -2992,9 +2997,9 @@
      "target": [
       "gadis"
      ],
-     "sudut": 18,
-     "tinggi": 9,
-     "gerak": "orbit_kiri+maju",
+     "sudut": 12,
+     "tinggi": 6,
+     "gerak": "orbit_kanan:0.22",
      "bingkai": 2.9
     }
    ],
@@ -3009,7 +3014,8 @@
      "di": "r12.r",
      "skala": 0.9
     }
-   }
+   },
+   "tenang": 1
   },
   {
    "id": "07-hampir-celana-pendek",
@@ -3461,10 +3467,10 @@
      "target": [
       "aku"
      ],
-     "sudut": 28,
-     "tinggi": 8,
-     "gerak": "ikuti+orbit_kiri",
-     "bingkai": 3.0
+     "sudut": 34,
+     "tinggi": 6,
+     "gerak": "ikuti+kiri:0.4",
+     "bingkai": 3.1
     },
     {
      "t": "@shorts",
@@ -3472,9 +3478,9 @@
      "target": [
       "aku"
      ],
-     "sudut": -22,
-     "tinggi": 10,
-     "gerak": "maju",
+     "sudut": -16,
+     "tinggi": 4,
+     "gerak": "maju:0.5",
      "bingkai": 2.3
     }
    ],
@@ -3489,7 +3495,8 @@
      "di": "r12.r",
      "skala": 0.9
     }
-   }
+   },
+   "tenang": 1
   },
   {
    "id": "08-penjaga-hentikan",
@@ -3960,9 +3967,9 @@
      "target": [
       "aku"
      ],
-     "sudut": 24,
-     "tinggi": 8,
-     "gerak": "orbit_kanan+maju",
+     "sudut": 18,
+     "tinggi": 7,
+     "gerak": "orbit_kanan:0.25",
      "bingkai": 3.0
     },
     {
@@ -3971,10 +3978,10 @@
      "target": [
       "penjaga"
      ],
-     "sudut": -20,
-     "tinggi": 8,
-     "gerak": "orbit_kiri+maju",
-     "bingkai": 2.8
+     "sudut": -28,
+     "tinggi": 6,
+     "gerak": "kanan:0.45",
+     "bingkai": 2.9
     }
    ],
    "benda": {
@@ -3988,7 +3995,8 @@
      "di": "r12.r",
      "skala": 0.9
     }
-   }
+   },
+   "tenang": 1
   },
   {
    "id": "09-no-sarong-no-entry",
@@ -4443,9 +4451,9 @@
      "target": [
       "penjaga"
      ],
-     "sudut": -22,
-     "tinggi": 8,
-     "gerak": "orbit_kanan+maju",
+     "sudut": -18,
+     "tinggi": 5,
+     "gerak": "maju:0.35",
      "bingkai": 3.0
     },
     {
@@ -4454,10 +4462,10 @@
      "target": [
       "penjaga"
      ],
-     "sudut": -8,
-     "tinggi": 8,
-     "gerak": "maju",
-     "bingkai": 2.7
+     "sudut": -6,
+     "tinggi": 4,
+     "gerak": "maju:0.45",
+     "bingkai": 2.5
     }
    ],
    "benda": {
@@ -4480,7 +4488,8 @@
      "sampai": "@entry",
      "vo": 1
     }
-   ]
+   ],
+   "tenang": 1
   },
   {
    "id": "10-sarung-ungu",
@@ -4937,10 +4946,10 @@
      "target": [
       "aku"
      ],
-     "sudut": 25,
-     "tinggi": 8,
-     "gerak": "orbit_kiri+maju",
-     "bingkai": 3.0
+     "sudut": 20,
+     "tinggi": 7,
+     "gerak": "kiri:0.45",
+     "bingkai": 3.1
     },
     {
      "t": "@purple",
@@ -4948,9 +4957,9 @@
      "target": [
       "aku"
      ],
-     "sudut": -16,
-     "tinggi": 10,
-     "gerak": "maju",
+     "sudut": -12,
+     "tinggi": 7,
+     "gerak": "maju:0.5",
      "bingkai": 2.2
     }
    ],
@@ -4972,7 +4981,8 @@
      "warna": "#7a3fa0",
      "motif": "#e8b23a"
     }
-   }
+   },
+   "tenang": 1
   },
   {
    "id": "11-lilit-rok",
@@ -5421,21 +5431,21 @@
      "target": [
       "aku"
      ],
-     "sudut": 26,
-     "tinggi": 10,
-     "gerak": "orbit_kanan:1.3+maju",
-     "bingkai": 2.6
+     "sudut": 22,
+     "tinggi": 9,
+     "gerak": "orbit_kiri:0.28",
+     "bingkai": 2.7
     },
     {
      "t": "@skirt",
-     "jenis": "dekat",
+     "jenis": "detail",
      "target": [
       "aku"
      ],
-     "sudut": -20,
-     "tinggi": 12,
-     "gerak": "orbit_kiri:1.2+maju",
-     "bingkai": 2.2
+     "sudut": -14,
+     "tinggi": 6,
+     "gerak": "maju:0.45",
+     "bingkai": 1.9
     }
    ],
    "benda": {
@@ -5449,7 +5459,8 @@
      "di": "r12.r",
      "skala": 0.9
     }
-   }
+   },
+   "tenang": 1
   },
   {
    "id": "12-masuk-sunyi",
@@ -5894,10 +5905,10 @@
      "target": [
       "aku"
      ],
-     "sudut": 22,
-     "tinggi": 12,
-     "gerak": "ikuti+orbit_kiri",
-     "bingkai": 4.2
+     "sudut": 16,
+     "tinggi": 14,
+     "gerak": "ikuti+maju:0.4",
+     "bingkai": 4.4
     },
     {
      "t": "@quiet",
@@ -5905,10 +5916,10 @@
      "target": [
       "aku"
      ],
-     "sudut": -18,
-     "tinggi": 9,
-     "gerak": "ikuti+orbit_kanan",
-     "bingkai": 2.8
+     "sudut": -12,
+     "tinggi": 7,
+     "gerak": "ikuti+kanan:0.35",
+     "bingkai": 2.9
     }
    ],
    "benda": {
@@ -5922,7 +5933,8 @@
      "di": "r12.r",
      "skala": 0.9
     }
-   }
+   },
+   "tenang": 1
   },
   {
    "id": "13-dupa-gerbang",
@@ -6366,10 +6378,10 @@
      "target": [
       "aku"
      ],
-     "sudut": 24,
-     "tinggi": 9,
-     "gerak": "orbit_kiri+maju",
-     "bingkai": 2.9
+     "sudut": 18,
+     "tinggi": 4,
+     "gerak": "naik:0.5",
+     "bingkai": 3.0
     },
     {
      "t": "@stone",
@@ -6377,10 +6389,10 @@
      "target": [
       "aku"
      ],
-     "sudut": -12,
-     "tinggi": 14,
-     "gerak": "mundur+orbit_kanan",
-     "bingkai": 4.4
+     "sudut": -6,
+     "tinggi": 22,
+     "gerak": "mundur:0.5",
+     "bingkai": 4.8
     }
    ],
    "benda": {
@@ -6394,7 +6406,8 @@
      "di": "r12.r",
      "skala": 0.9
     }
-   }
+   },
+   "tenang": 1
   },
   {
    "id": "14-gebogan",
@@ -6865,10 +6878,10 @@
      "target": [
       "gadis"
      ],
-     "sudut": 26,
-     "tinggi": 10,
-     "gerak": "ikuti+orbit_kiri",
-     "bingkai": 3.1
+     "sudut": 30,
+     "tinggi": 3,
+     "gerak": "ikuti+kiri:0.45",
+     "bingkai": 3.2
     },
     {
      "t": "@towers",
@@ -6876,10 +6889,10 @@
      "target": [
       "gadis"
      ],
-     "sudut": -16,
-     "tinggi": 13,
-     "gerak": "mundur+orbit_kanan",
-     "bingkai": 4.3
+     "sudut": -14,
+     "tinggi": 16,
+     "gerak": "mundur:0.5",
+     "bingkai": 4.5
     }
    ],
    "benda": {
@@ -6903,7 +6916,8 @@
      "di": "gadis2.r",
      "skala": 0.9
     }
-   }
+   },
+   "tenang": 1
   },
   {
    "id": "15-tidak-buru-tidak-keras",
@@ -7379,10 +7393,10 @@
      "target": [
       "aku"
      ],
-     "sudut": -15,
-     "tinggi": 12,
-     "gerak": "orbit_kanan:1.1+maju",
-     "bingkai": 4.5
+     "sudut": -10,
+     "tinggi": 18,
+     "gerak": "orbit_kanan:0.22",
+     "bingkai": 4.8
     },
     {
      "t": "@loud",
@@ -7390,9 +7404,9 @@
      "target": [
       "nenek"
      ],
-     "sudut": 18,
-     "tinggi": 9,
-     "gerak": "orbit_kiri+maju",
+     "sudut": 12,
+     "tinggi": 6,
+     "gerak": "maju:0.35",
      "bingkai": 2.8
     }
    ],
@@ -7407,7 +7421,8 @@
      "di": "r12.r",
      "skala": 0.9
     }
-   }
+   },
+   "tenang": 1
   },
   {
    "id": "16-tiket",
@@ -7855,21 +7870,21 @@
      "target": [
       "aku"
      ],
-     "sudut": 25,
-     "tinggi": 9,
-     "gerak": "orbit_kanan+maju",
+     "sudut": 20,
+     "tinggi": 7,
+     "gerak": "kanan:0.4",
      "bingkai": 2.9
     },
     {
      "t": "@ticket",
-     "jenis": "dekat",
+     "jenis": "detail",
      "target": [
       "aku"
      ],
-     "sudut": -18,
-     "tinggi": 11,
-     "gerak": "maju",
-     "bingkai": 2.3
+     "sudut": -12,
+     "tinggi": 5,
+     "gerak": "maju:0.5",
+     "bingkai": 2.0
     }
    ],
    "benda": {
@@ -7883,7 +7898,8 @@
      "di": "r12.r",
      "skala": 0.9
     }
-   }
+   },
+   "tenang": 1
   },
   {
    "id": "17-rumah-suci",
@@ -8349,9 +8365,9 @@
      "target": [
       "aku"
      ],
-     "sudut": 24,
-     "tinggi": 9,
-     "gerak": "orbit_kiri+maju",
+     "sudut": 18,
+     "tinggi": 8,
+     "gerak": "orbit_kiri:0.22",
      "bingkai": 2.9
     },
     {
@@ -8360,10 +8376,10 @@
      "target": [
       "penjaga"
      ],
-     "sudut": -14,
-     "tinggi": 15,
-     "gerak": "mundur+orbit_kanan",
-     "bingkai": 4.7
+     "sudut": -8,
+     "tinggi": 24,
+     "gerak": "mundur:0.55",
+     "bingkai": 5.1
     }
    ],
    "benda": {
@@ -8377,7 +8393,8 @@
      "di": "r12.r",
      "skala": 0.9
     }
-   }
+   },
+   "tenang": 1
   },
   {
    "id": "18-jadi-ke-bali",
@@ -8822,10 +8839,10 @@
      "target": [
       "aku"
      ],
-     "sudut": 24,
-     "tinggi": 8,
-     "gerak": "orbit_kanan+maju",
-     "bingkai": 2.8
+     "sudut": 14,
+     "tinggi": 6,
+     "gerak": "maju:0.35",
+     "bingkai": 2.9
     }
    ],
    "benda": {
@@ -8839,7 +8856,8 @@
      "di": "r12.r",
      "skala": 0.9
     }
-   }
+   },
+   "tenang": 1
   },
   {
    "id": "19-tutup-lutut-jalan-pelan",
@@ -9336,10 +9354,10 @@
      "target": [
       "aku"
      ],
-     "sudut": 28,
-     "tinggi": 9,
-     "gerak": "ikuti+orbit_kanan",
-     "bingkai": 3.2
+     "sudut": 32,
+     "tinggi": 8,
+     "gerak": "ikuti+kanan:0.4",
+     "bingkai": 3.3
     },
     {
      "t": "@slowly",
@@ -9347,10 +9365,10 @@
      "target": [
       "aku"
      ],
-     "sudut": -16,
-     "tinggi": 13,
-     "gerak": "mundur+orbit_kiri",
-     "bingkai": 4.4
+     "sudut": -12,
+     "tinggi": 18,
+     "gerak": "mundur:0.5",
+     "bingkai": 4.6
     }
    ],
    "benda": {
@@ -9371,7 +9389,8 @@
      "warna": "#c8322e",
      "motif": "#e8b23a"
     }
-   }
+   },
+   "tenang": 1
   },
   {
    "id": "20-loop-warna",
@@ -9824,10 +9843,10 @@
      "target": [
       "aku"
      ],
-     "sudut": 24,
-     "tinggi": 12,
-     "gerak": "mundur+orbit_kiri:1.2",
-     "bingkai": 4.6
+     "sudut": 18,
+     "tinggi": 16,
+     "gerak": "mundur:0.45",
+     "bingkai": 4.8
     },
     {
      "t": "@color",
@@ -9835,9 +9854,9 @@
      "target": [
       "aku"
      ],
-     "sudut": -20,
-     "tinggi": 8,
-     "gerak": "orbit_kanan+maju",
+     "sudut": -16,
+     "tinggi": 6,
+     "gerak": "kiri:0.4",
      "bingkai": 2.8
     },
     {
@@ -9846,10 +9865,10 @@
      "target": [
       "aku"
      ],
-     "sudut": 14,
-     "tinggi": 8,
-     "gerak": "maju",
-     "bingkai": 2.2
+     "sudut": 10,
+     "tinggi": 5,
+     "gerak": "maju:0.45",
+     "bingkai": 2.3
     }
    ],
    "benda": {
@@ -9870,7 +9889,8 @@
      "warna": "#2f7f6a",
      "motif": "#e8b23a"
     }
-   }
+   },
+   "tenang": 1
   }
  ],
  "thumbnail": {
