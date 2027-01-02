@@ -58,3 +58,5 @@ Status: SELESAI
 ## 9. Langkah berikut
 Render satu shard (mis. tools/render_shard.sh 900 1124), tonton, beri catatan per nomor adegan.
 Catatan isi di bagian 6 (QS Al-Qiyamah 7-9 dan Al-An'am 158) masih perlu diputuskan.
+
+Render: workflow diperbaiki (bash), voice Arief + SFX dimix lokal, subtitle dibakar di gabung.
