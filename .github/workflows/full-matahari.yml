@@ -1,0 +1,85 @@
+name: full-matahari-barat-60dtk
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'proyek-matahari/**'
+
+permissions:
+  contents: write
+
+jobs:
+  shard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Siapkan ffmpeg, Pillow, dan font Gelasio
+        run: |
+          command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          python3 -c "import PIL" || (sudo apt-get update -qq && sudo apt-get install -y -qq python3-pil)
+          mkdir -p proyek-matahari/assets
+          curl -sL -o "proyek-matahari/assets/Gelasio[wght].ttf" "https://github.com/google/fonts/raw/main/ofl/gelasio/Gelasio%5Bwght%5D.ttf"
+          curl -sL -o "proyek-matahari/assets/Gelasio-Italic[wght].ttf" "https://github.com/google/fonts/raw/main/ofl/gelasio/Gelasio-Italic%5Bwght%5D.ttf"
+          cd proyek-matahari && python3 tools/make_assets.py && ls assets/phone_*.ppm | wc -l
+      - name: Build renderer
+        run: cd proyek-matahari && tools/build.sh
+      - name: Render shard ${{ matrix.shard }} dari 1800 frame bagi 16
+        run: |
+          MULAI=$(( ${{ matrix.shard }} * 113 ))
+          AKHIR=$(( MULAI + 112 ))
+          if [ $AKHIR -gt 1799 ]; then AKHIR=1799; fi
+          echo "shard ${{ matrix.shard }} frame $MULAI-$AKHIR"
+          cd proyek-matahari && tools/render_shard.sh $MULAI $AKHIR
+          mv out/shards/*.mp4 ../shard-matahari-${{ matrix.shard }}.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: shard-matahari-${{ matrix.shard }}
+          path: shard-matahari-${{ matrix.shard }}.mp4
+          retention-days: 3
+
+  gabung:
+    needs: shard
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: shard-matahari-*
+          merge-multiple: true
+      - name: Gabung 16 shard, bakar subtitle, pasang suara ambien
+        run: |
+          command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          mkdir -p proyek-matahari/assets proyek-matahari/out/shards hasil
+          curl -sL -o "proyek-matahari/assets/Gelasio[wght].ttf" "https://github.com/google/fonts/raw/main/ofl/gelasio/Gelasio%5Bwght%5D.ttf"
+          curl -sL -o "proyek-matahari/assets/Gelasio-Italic[wght].ttf" "https://github.com/google/fonts/raw/main/ofl/gelasio/Gelasio-Italic%5Bwght%5D.ttf"
+          for i in 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15; do
+            MULAI=$(( i * 113 )); AKHIR=$(( MULAI + 112 ))
+            if [ $AKHIR -gt 1799 ]; then AKHIR=1799; fi
+            printf -v NAMA "%04d_%04d.mp4" $MULAI $AKHIR
+            cp shard-matahari-$i.mp4 proyek-matahari/out/shards/$NAMA
+          done
+          cd proyek-matahari && tools/assemble.sh
+          cp out/final.mp4 ../hasil/matahari-terbit-barat-60dtk.mp4
+          ffprobe -v error -show_entries format=duration -show_entries stream=width,height,r_frame_rate,nb_frames -of default=noprint_wrappers=1 ../hasil/matahari-terbit-barat-60dtk.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: matahari-terbit-barat-60dtk
+          path: hasil/matahari-terbit-barat-60dtk.mp4
+          retention-days: 3
+      - name: Simpan hasil ke branch hasil-matahari-barat
+        run: |
+          git config user.name "raja-render"
+          git config user.email "raja-render@users.noreply.github.com"
+          git checkout --orphan hasil-matahari-barat
+          git rm -rf --cached . >/dev/null 2>&1 || true
+          git add -f hasil/matahari-terbit-barat-60dtk.mp4
+          git commit -m "Video penuh Matahari Terbit dari Barat (run ${{ github.run_id }})"
+          git push -f origin hasil-matahari-barat
