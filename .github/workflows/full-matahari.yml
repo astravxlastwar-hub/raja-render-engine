@@ -29,14 +29,14 @@ jobs:
           curl -sL -o "proyek-matahari/assets/Gelasio-Italic[wght].ttf" "https://github.com/google/fonts/raw/main/ofl/gelasio/Gelasio-Italic%5Bwght%5D.ttf"
           cd proyek-matahari && python3 tools/make_assets.py && ls assets/phone_*.ppm | wc -l
       - name: Build renderer
-        run: cd proyek-matahari && tools/build.sh
+        run: cd proyek-matahari && bash tools/build.sh
       - name: Render shard ${{ matrix.shard }} dari 1800 frame bagi 16
         run: |
           MULAI=$(( ${{ matrix.shard }} * 113 ))
           AKHIR=$(( MULAI + 112 ))
           if [ $AKHIR -gt 1799 ]; then AKHIR=1799; fi
           echo "shard ${{ matrix.shard }} frame $MULAI-$AKHIR"
-          cd proyek-matahari && tools/render_shard.sh $MULAI $AKHIR
+          cd proyek-matahari && bash tools/render_shard.sh $MULAI $AKHIR
           mv out/shards/*.mp4 ../shard-matahari-${{ matrix.shard }}.mp4
       - uses: actions/upload-artifact@v4
         with:
@@ -66,7 +66,7 @@ jobs:
             printf -v NAMA "%04d_%04d.mp4" $MULAI $AKHIR
             cp shard-matahari-$i.mp4 proyek-matahari/out/shards/$NAMA
           done
-          cd proyek-matahari && tools/assemble.sh
+          cd proyek-matahari && bash tools/assemble.sh
           cp out/final.mp4 ../hasil/matahari-terbit-barat-60dtk.mp4
           ffprobe -v error -show_entries format=duration -show_entries stream=width,height,r_frame_rate,nb_frames -of default=noprint_wrappers=1 ../hasil/matahari-terbit-barat-60dtk.mp4
       - uses: actions/upload-artifact@v4
